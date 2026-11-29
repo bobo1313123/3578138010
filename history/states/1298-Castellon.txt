@@ -1,0 +1,30 @@
+state={
+	id = 1298
+	name="STATE_1298"
+	manpower = 532274
+	
+	state_category = town
+	buildings_max_level_factor=1.000
+
+	history={
+		owner = SPR
+		victory_points = {
+			6817 6
+		}
+		victory_points = {
+			9896 2
+		}
+		buildings = {
+			infrastructure = 3 #was: 6
+			dockyard = 1
+			air_base = 1
+		}
+		add_core_of = SPR
+	}
+
+	provinces={
+		3873 6817 9896
+	}
+
+	local_supplies=0.0 
+}

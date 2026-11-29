@@ -7,6 +7,9 @@ state={
 		victory_points = {
 			3954 1 
 		}
+		victory_points = {
+			11821 1 
+		}
 		buildings = {
 			infrastructure = 3 #was: 6
 			industrial_complex = 3

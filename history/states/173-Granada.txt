@@ -1,6 +1,11 @@
 state={
 	id = 173
 	name="STATE_173"
+	manpower = 552803
+	
+	state_category = city
+	buildings_max_level_factor=1.000
+	
 	resources={
 		steel=8.000
 	}
@@ -8,32 +13,25 @@ state={
 	history={
 		owner = SPR
 		victory_points = {
-			9979 5
+			1176 10
 		}
 		victory_points = {
-			1176 3
+			10063 2
+		}
+		victory_points = {
+			747 1
 		}
 		buildings = {
 			infrastructure = 3 #was: 6
-			industrial_complex = 2
-			air_base = 4
-			dockyard = 1
-			9979 = {
-				naval_base = 2
-
-			}
-
+			industrial_complex = 1
+			air_base = 2
 		}
 		add_core_of = SPR
-
 	}
 
 	provinces={
-		747 1176 7068 7153 9979 10009 10063
+		1176 10063 747
 	}
-	manpower=1264705
-	buildings_max_level_factor=1.000
-	state_category=city
 
-	local_supplies=6.0 
+	local_supplies=2.6 
 }

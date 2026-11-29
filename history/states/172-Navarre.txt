@@ -6,8 +6,9 @@ state={
 		owner = SPR
 		add_core_of = NAV
 		victory_points = {
-			3933 1
+			3933 10 
 		}
+
 		buildings = {
 			infrastructure = 3 #was: 6
 		}

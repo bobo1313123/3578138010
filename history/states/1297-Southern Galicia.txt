@@ -11,7 +11,13 @@ state={
 		add_core_of = GLC
 		
 		victory_points = {
-			6734 3
+			6734 10 
+		}
+		victory_points = {
+			9689 3 
+		}
+		victory_points = {
+			11675 3 
 		}
 		buildings = {
 			infrastructure = 3 #was: 6

@@ -5,6 +5,9 @@ state={
 	history={
 		owner = SPR
 		victory_points = {
+			942 1 
+		}
+		victory_points = {
 			3945 3 
 		}
 		buildings = {

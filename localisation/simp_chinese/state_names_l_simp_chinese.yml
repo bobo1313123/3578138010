@@ -1297,6 +1297,15 @@
  STATE_1295: "阿尔梅里亚"
  STATE_1296: "昆卡"
  STATE_1297:"南加利西亚"
+ STATE_1298: "卡斯特利翁"
+ STATE_1299: "阿利坎特"
+ STATE_1300: "韦尔瓦"
+ STATE_1301: "加的斯"
+ STATE_1302: "哈恩"
+ STATE_1303: "马拉加"
+ STATE_1304: "坎塔布里亚"
+
+
  AUS_STATE_4: "下奥地利"
  GER_STATE_4: "下奥地利"
  BAY_STATE_4: "下奥地利"
@@ -1495,17 +1504,7 @@
  718_autenticite_name: "基桑加尼"
  890_autenticite_name: "布卡武"
  889_autenticite_name: "卢本巴希"
- STATE_1373: "福冈"
- STATE_1374: "西四国"
- STATE_1375: "山口"
- STATE_1376: "宫崎"
- STATE_1377: "三重"
- STATE_1378: "岛根"
- STATE_1379: "爱知"
- STATE_1380: "南关东"
- STATE_1381: "阿伊努地"
- STATE_1382: "岩手-宫城"
- STATE_1383: "福岛"
+
  STATE_1406: "南波希米亚"
  STATE_1407: "南摩拉维亚"
  STATE_1408: "布拉格"
@@ -1579,4 +1578,5 @@
  STATE_1497: "上格罗德诺"
  LIT_STATE_1497: "新格罗德诺"
  STATE_1498: "利达"
+ 
  

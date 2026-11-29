@@ -10,7 +10,16 @@ state={
 		owner = SPR
 		add_core_of = GLC
 		victory_points = {
-			758 5
+			729 3 
+		}
+		victory_points = {
+			758 10 
+		}
+		victory_points = {
+			3761 4 
+		}
+		victory_points = {
+			6955 3 
 		}
 		
 		buildings = {

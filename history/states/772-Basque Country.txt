@@ -10,8 +10,15 @@ state={
 		add_claim_by = SPR
 		add_core_of = NAV
 		victory_points = {
-			740 10
+			740 15 
 		}
+		victory_points = {
+			3735 3 
+		}
+		victory_points = {
+			6756 5 
+		}
+
 		
 		buildings = {
 			infrastructure = 3 #was: 6

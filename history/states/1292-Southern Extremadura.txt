@@ -5,14 +5,19 @@ state={
 	history={
 		owner = SPR
 		victory_points = {
-			11851 5 
-		}
-		victory_points = {
 			931 3 
 		}
 		victory_points = {
 			3930 3 
 		}
+		victory_points = {
+			6954 1 
+		}
+		victory_points = {
+			11851 9 
+		}
+
+
 		buildings = {
 			infrastructure = 3 #was: 5
 			industrial_complex = 1

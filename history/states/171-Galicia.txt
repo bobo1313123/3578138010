@@ -2,9 +2,9 @@
 state={
 	id = 171
 	name="STATE_171"
-	manpower = 2295085
+	manpower = 1195085
 	
-	state_category = city
+	state_category = large_town
 
 	history={
 		owner = SPR
@@ -12,14 +12,11 @@ state={
 		victory_points = {
 			758 5
 		}
-		victory_points = {
-			6734 3
-		}
+		
 		buildings = {
 			infrastructure = 3 #was: 6
 			dockyard = 2
-			industrial_complex = 3
-			arms_factory = 1
+			industrial_complex = 2
 			air_base = 2
 			
 			758 = {
@@ -30,7 +27,7 @@ state={
 	}
 
 	provinces={
-		729 758 3761 6734 6764 6955 9686 9689 11675 11677 11692 11710 11840 
+		729 758 3761 6764 6955 11692 11710
 	}
 
 	local_supplies=0.0 

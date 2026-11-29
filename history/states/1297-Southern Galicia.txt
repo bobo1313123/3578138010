@@ -1,0 +1,32 @@
+
+state={
+	id = 1297
+	name="STATE_1297"
+	manpower = 1195085
+	
+	state_category = town
+
+	history={
+		owner = SPR
+		add_core_of = GLC
+		
+		victory_points = {
+			6734 3
+		}
+		buildings = {
+			infrastructure = 3 #was: 6
+			dockyard = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 2
+			
+		}
+		add_core_of = SPR
+	}
+
+	provinces={
+		6734 9686 9689 11675 11677 11840
+	}
+
+	local_supplies=0.0 
+}

@@ -8,12 +8,18 @@ state={
 	history={
 		owner = SPR
 		victory_points = {
+			6866 5 
+		}
+		victory_points = {
 			6902 1 
+		}
+		victory_points = {
+			11756 3 
 		}
 		buildings = {
 			infrastructure = 3 #was: 5
-			industrial_complex = 3
-			arms_factory = 2
+			industrial_complex = 2
+			arms_factory = 1
 
 		}
 		add_core_of = SPR
@@ -21,9 +27,9 @@ state={
 	}
 
 	provinces={
-		809 931 985 3930 6866 6902 6948 6954 9839 9877 9917 9925 11756 11780 11798 11851 13230 
+		985 6866 6902 9839 9877 9917 9925 11756 11780 13230
 	}
-	manpower=1417652
+	manpower=717652
 	buildings_max_level_factor=1.000
 	state_category=town
 

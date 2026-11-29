@@ -3,7 +3,7 @@ ideas = {
 	country = {
 
 		LIB_shattered_land = { #饱受摧残的土地
-			picture = generic_production_bonus
+			#picture = generic_production_bonus
 
 			allowed = {
 				always = no
@@ -26,7 +26,7 @@ ideas = {
 		}
 
 		LIB_richmond_divide_and_rule = { #里士满的政策：以夷制夷
-			picture = generic_pp_unity_bonus
+			#picture = generic_pp_unity_bonus
 
 			allowed = {
 				always = no

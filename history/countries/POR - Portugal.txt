@@ -1,4 +1,4 @@
-﻿capital = 112
+﻿capital = 1294
 load_focus_tree = generic_focus
 oob = "POR_1936"
 add_ideas = {

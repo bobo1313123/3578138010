@@ -1,0 +1,30 @@
+state = {
+	id = 1289
+	name = "STATE_1289"
+	manpower = 67515
+	state_category = town
+	history = {
+		owner = SPR
+		add_core_of = CAT
+		add_claim_by = SPR
+		buildings = {
+			infrastructure = 1
+			arms_factory = 1
+			industrial_complex = 1
+		}
+		
+		victory_points = {
+			6966 3
+		}
+		victory_points = {
+			6812 3
+		}
+		start_resistance = yes 
+		set_compliance = 10
+		add_resistance = 30
+	}
+	provinces = {
+		6812 6966
+	}
+	
+}

@@ -1,0 +1,25 @@
+state = {
+	id = 1290
+	name = "STATE_1290"
+	manpower = 227515
+	state_category = rural
+	history = {
+		owner = SPR
+		add_core_of = CAT
+		add_claim_by = SPR
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = {
+			6836 3
+		}
+		start_resistance = yes 
+		set_compliance = 10
+		add_resistance = 30
+	}
+	provinces = {
+		872 897 3898 3899 6836 6865 9797
+	}
+	
+}

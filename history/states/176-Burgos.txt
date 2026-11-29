@@ -27,6 +27,9 @@ state={
 		victory_points = {
 			11854 4 
 		}
+		victory_points = {
+			13220 2
+		}
 		add_core_of = SPR
 
 	}

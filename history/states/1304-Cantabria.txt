@@ -11,9 +11,7 @@ state={
 		victory_points = {
 			11688 10
 		}
-		victory_points = {
-			738 2
-		}
+		
 		buildings = {
 			infrastructure = 3 #was: 6
 			dockyard = 1

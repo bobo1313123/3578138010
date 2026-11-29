@@ -8,10 +8,10 @@ state = {
 	history = {
 
 		victory_points = {
-			7114 1 
+			7114 3 
 		}
 		victory_points = {
-			9793 10 
+			9793 5 
 		}
 
 		owner = SPR

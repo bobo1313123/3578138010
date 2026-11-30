@@ -1,0 +1,24 @@
+state = {
+	id = 1307
+	name = "STATE_1307"
+	state_category = rural
+	manpower = 663549
+
+	history = {
+		owner = FWA
+		add_core_of = GHA
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			12787 3
+		}
+	}
+
+	provinces = {
+		12787 
+	}
+
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.0 
+}

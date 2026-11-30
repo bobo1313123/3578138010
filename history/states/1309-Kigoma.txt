@@ -1,0 +1,28 @@
+state={
+	id = 1309
+	name="STATE_1309"
+	
+	state_category = rural
+	history={
+		owner = KEN
+		add_core_of = KEN
+		add_core_of = TZN
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			8144 5
+		}
+		victory_points = {
+			10988 5
+		}
+	}
+
+	provinces={
+		8144 2281 2176 10988
+	}
+	manpower=1143540
+	buildings_max_level_factor=1.000
+
+	local_supplies=0.0 
+}

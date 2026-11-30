@@ -38,4 +38,8 @@ SpriteTypes = {
 		name = "GFX_goal_USA_Society_Mending_and_Tearing"
 		texturefile = "gfx/interface/goals/USA/USA_Society_Mending_and_Tearing.png"
 	}
+	spriteType = { #签署总统令
+		name = "GFX_goal_USA_Sign_Presidential_Decree"
+		texturefile = "gfx/interface/goals/USA/USA_Sign_Presidential_Decree.png"
+	}
 }

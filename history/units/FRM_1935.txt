@@ -1,0 +1,84 @@
+division_template = {
+	name = "为自由起义军"
+	regiments = {
+		irregular_infantry = { x = 0 y = 0 }
+		irregular_infantry = { x = 0 y = 1 }
+		irregular_infantry = { x = 0 y = 2 }
+		irregular_infantry = { x = 1 y = 0 }
+		irregular_infantry = { x = 1 y = 1 }
+	}
+}
+division_template = {
+	name = "骆驼队"
+	regiments = {
+		camelry = { x = 0 y = 0 }
+		camelry = { x = 0 y = 1 }
+		camelry = { x = 0 y = 2 }
+		camelry = { x = 0 y = 3 }
+	}
+}
+division_template = {
+	name = "倒戈军"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+units = {
+	division = {
+		name = "起义军"
+		location = 4924
+		division_template = "为自由起义军"
+		start_experience_factor = 0.65
+		start_equipment_factor = 0.8
+	}
+    division = {
+		name = "起义军"
+		location = 1973
+		division_template = "为自由起义军"
+		start_experience_factor = 0.65
+		start_equipment_factor = 0.8
+	}
+    division = {
+		name = "起义军"
+		location = 13374
+		division_template = "为自由起义军"
+		start_experience_factor = 0.65
+		start_equipment_factor = 0.8
+	}
+    division = {
+		name = "起义军"
+		location = 10752
+		division_template = "为自由起义军"
+		start_experience_factor = 0.65
+		start_equipment_factor = 0.8
+	}
+    division = {
+    	name = "骆驼队"
+    	location = 10840
+    	division_template = "骆驼队"
+    	start_experience_factor = 0.45
+    	start_equipment_factor = 1
+    }
+    division = {
+    	name = "骆驼队"
+    	location = 1920
+    	division_template = "骆驼队"
+    	start_experience_factor = 0.45
+    	start_equipment_factor = 1
+    }
+    division = {
+    	name = "倒戈步兵师"
+    	location = 10840
+    	division_template = "倒戈军"
+    	start_experience_factor = 0.75
+    	start_equipment_factor = 0.65
+    }
+}

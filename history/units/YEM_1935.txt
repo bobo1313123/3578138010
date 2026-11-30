@@ -1,0 +1,93 @@
+division_template = {
+	name = "临时征召兵"
+	regiments = {
+		irregular_infantry = { x = 0 y = 0 }
+		irregular_infantry = { x = 0 y = 1 }
+		irregular_infantry = { x = 0 y = 2 }
+		irregular_infantry = { x = 1 y = 0 }
+		irregular_infantry = { x = 1 y = 1 }
+	}
+}
+division_template = {
+	name = "骆驼队"
+	regiments = {
+		camelry = { x = 0 y = 0 }
+		camelry = { x = 0 y = 1 }
+		camelry = { x = 0 y = 2 }
+		camelry = { x = 0 y = 3 }
+	}
+}
+division_template = {
+	name = "王国军"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery_brigade = { x = 2 y = 0 }
+		artillery_brigade = { x = 2 y = 1 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+units = {
+	division = {
+		name = "征召兵"
+		location = 12821
+		division_template = "临时征召兵"
+		start_experience_factor = 0
+		start_equipment_factor = 0.85
+	}
+    division = {
+		name = "征召兵"
+		location = 4976
+		division_template = "临时征召兵"
+		start_experience_factor = 0
+		start_equipment_factor = 0.85
+	}
+    division = {
+		name = "征召兵"
+		location = 4976
+		division_template = "临时征召兵"
+		start_experience_factor = 0
+		start_equipment_factor = 0.85
+	}
+    division = {
+		name = "征召兵"
+		location = 12821
+		division_template = "临时征召兵"
+		start_experience_factor = 0
+		start_equipment_factor = 0.85
+	}
+    division = {
+    	name = "骆驼队"
+    	location = 2029
+    	division_template = "骆驼队"
+    	start_experience_factor = 0.35
+    	start_equipment_factor = 0.95
+    }
+    division = {
+    	name = "骆驼队"
+    	location = 12894
+    	division_template = "骆驼队"
+    	start_experience_factor = 0.35
+    	start_equipment_factor = 0.95
+    }
+    division = {
+    	name = "禁卫队"
+    	location = 8000
+    	division_template = "王国军"
+    	start_experience_factor = 0.9
+    	start_equipment_factor = 0.1
+    }
+    division = {
+    	name = "先遣"
+    	location = 12821
+    	division_template = "王国军"
+    	start_experience_factor = 0.6
+    	start_equipment_factor = 0.15
+    }
+}

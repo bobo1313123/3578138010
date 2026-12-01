@@ -2,7 +2,6 @@ state={
 	id = 1293
 	name="STATE_1293"
 	resources={
-		aluminium=1.000
 	}
 
 	history={
@@ -14,9 +13,9 @@ state={
 		buildings = {
 			infrastructure = 4
 			arms_factory = 1
-			industrial_complex = 1
-			air_base = 6
+			industrial_complex = 3
 
+			anti_air_building = 1
 		}
 		add_core_of = SPR
 

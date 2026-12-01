@@ -3,6 +3,10 @@ state = {
 	name = "STATE_1290"
 	manpower = 227515
 	state_category = rural
+	resources = {
+		coal = 3
+	}
+
 	history = {
 		owner = SPR
 		add_core_of = CAT
@@ -22,4 +26,6 @@ state = {
 		872 897 3898 3899 6836 6865 9797
 	}
 	
+	buildings_max_level_factor=1.000
+	local_supplies=1.0
 }

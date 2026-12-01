@@ -1,13 +1,25 @@
 state={
 	id = 1303
 	name="STATE_1303"
-	manpower = 711902
-	
 	state_category = large_town
-	buildings_max_level_factor=1.000
-
-	history={
+	manpower = 481902
+	resources={
+		steel = 12
+		coal = 8
+	}
+	
+	history = {
 		owner = SPR
+		add_core_of = SPR
+		buildings = {
+			infrastructure = 3
+			dockyard = 1
+			industrial_complex = 1
+			air_base = 2
+			9979 = {
+				naval_base = 2
+			}
+		}
 		victory_points = {
 			9979 15
 		}
@@ -17,21 +29,12 @@ state={
 		victory_points = {
 			7068 3
 		}
-		buildings = {
-			infrastructure = 3 #was: 6
-			dockyard = 1
-			industrial_complex = 1
-			air_base = 2
-			9979 = {
-				naval_base = 2
-			}
-		}
-		add_core_of = SPR
 	}
 
 	provinces={
 		9979 7153 10009 7068
 	}
 
+	buildings_max_level_factor=1.000
 	local_supplies=3.4 
 }

@@ -8,11 +8,11 @@ state = {
 		add_core_of = PRC
 		add_core_of = CHI
 		victory_points = {
-			1001 15
+			4001 10
 		}
 	}
 	provinces = {
-		1001 4005 4148 7181 13144
+		4001 4005 4148 7181 13144
 	}
 	local_supplies = 7
 }

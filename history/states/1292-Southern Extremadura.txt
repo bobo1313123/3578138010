@@ -36,4 +36,7 @@ state={
 	state_category=rural
 
 	local_supplies=1.0 
+	resources={
+		tungsten = 2
+	}
 }

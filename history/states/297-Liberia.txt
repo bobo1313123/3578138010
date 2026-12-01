@@ -1,17 +1,16 @@
-state=
-{
+state={
 	id = 297
 	name="STATE_297"
 	manpower = 745000
-	
 	state_category = rural
 	resources={
-		rubber=6 # was: 7
+		rubber=65
+		steel=8
 	}	
 	
-
 	history= {
 		owner = LIB
+		add_core_of = LIB
 		buildings = {
 			infrastructure = 1
 			arms_factory = 1
@@ -23,7 +22,6 @@ state=
 		victory_points = {
 			7959 5
 		}
-		add_core_of = LIB
 	}
 	provinces={
 		7959 8006

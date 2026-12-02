@@ -93,4 +93,70 @@ characters = {
 			traits = { POL_unyielding_national_hero }
 		}
 	}
+	#上将
+	#博列斯瓦夫·维尼亚瓦-德乌戈佐夫斯基
+	POL_Narcyz_Witczak_Witaczynski = {
+		name = POL_Narcyz_Witczak_Witaczynski
+		portraits = {
+			civilian = {
+				large = GFX_POL_Narcyz_Witczak_Witaczynski_large
+			}
+            army = {
+                large = GFX_POL_Narcyz_Witczak_Witaczynski_large
+			}
+		}
+		corps_commander = {
+            desc = POL_Narcyz_Witczak_Witaczynski_desc
+            skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+            traits = {
+                cavalry_officer
+				politically_connected
+            }
+        }
+	}
+	#安东尼·西林
+	POL_Antoni_Szylling = {
+		name = POL_Antoni_Szylling
+		portraits = {
+            army = {
+                large = GFX_POL_Antoni_Szylling_large
+			}
+		}
+		corps_commander = {
+            desc = POL_Antoni_Szylling_desc
+            skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 2
+            traits = {
+                hill_fighter
+				infantry_leader
+				brilliant_strategist
+				career_officer
+            }
+        }
+	}
+	#亨里克·多布然斯基
+	POL_Henryk_Dobrzanski = {
+		name = POL_Henryk_Dobrzanski
+		portraits = {
+            army = {
+                large = GFX_POL_Henryk_Dobrzanski_large
+			}
+		}
+		corps_commander = {
+			desc = POL_Henryk_Dobrzanski_desc
+			traits = { trait_reckless cavalry_officer trickster }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
 }

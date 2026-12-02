@@ -1,3 +1,14 @@
+#瑟姆恐慌
+POL_Sejm_panic = {
+	icon = GFX_idea_Sejm_panic
+	#enable = {  }
+	political_power_cost = POL_political_power_cost
+	improve_relations_maintain_cost_factor = POL_improve_relations_maintain_cost_factor
+	trade_opinion_factor = POL_trade_opinion_factor
+	mobilization_laws_cost_factor = POL_mobilization_laws_cost_factor
+	trade_laws_cost_factor = POL_trade_laws_cost_factor
+	economy_cost_factor = POL_economy_cost_factor
+}
 #人心欲壑
 POL_trench_desire = {
 	icon = GFX_modifier_POL_trench_desire

@@ -1,19 +1,19 @@
 state = {
 	id = 1065
 	name = "STATE_1065"
-	manpower = 1020367
+	manpower = 1452874
 	state_category = rural
 	history = {
-		owner = CHI
-		add_core_of = PRC
-		add_core_of = CHI
+		add_core_of = CAM
+		owner = FRA
 		add_extra_state_shared_building_slots = 1
+			
 		victory_points = {
-			1627 3
+			10177 5 
 		}
 	}
 	provinces = {
-		1558 1627 7812 10429 12469
+		1353 4251 4302 5236 10134 10177 10467 12447 12460
 	}
-	local_supplies = 7
+	local_supplies = 1
 }

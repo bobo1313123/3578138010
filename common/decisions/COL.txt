@@ -2,9 +2,6 @@
 	COL_Colombian_Civil_War = { #哥伦比亚内战测试
 		complete_effect = {
 		hidden_effect = {
-			BOL = {
-				transfer_state = 489
-			}
 			ECU = {
 				set_cosmetic_tag = ECU_CCW
 				transfer_state = 304

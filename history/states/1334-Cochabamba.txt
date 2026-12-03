@@ -1,0 +1,37 @@
+state = {
+	id = 1334
+	name = "STATE_1334"
+	manpower = 381000
+
+	resources = {
+		tungsten = 4
+	}
+
+	state_category = rural
+
+	history = {
+
+		owner = BOL
+		add_core_of = BOL
+
+		buildings = {
+			infrastructure = 1
+		}
+
+
+		victory_points = {
+			10938 12 
+		}
+		victory_points = {
+			8240 8 
+		}
+
+	}
+
+	provinces = {
+		8240 10938
+	}
+	
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.0 
+}

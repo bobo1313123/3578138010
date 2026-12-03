@@ -1,8 +1,8 @@
 state = {
 	id = 612
 	name = "STATE_612"
-	manpower = 1658123
-	state_category = pastoral
+	manpower = 2369609
+	state_category = rural
 	history = {
 		owner = CHI
 		add_core_of = SHX
@@ -32,7 +32,7 @@ state = {
 		}
 	}
 	provinces = {
-		2087 4525 7158 7631 10424 10629 12403 12609
+		2087 4525 7048 7158 7631 10424 10629 12331 12403 12609 12880
 	}
 	local_supplies = 7
 	buildings_max_level_factor = 1.000

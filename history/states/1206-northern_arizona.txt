@@ -23,7 +23,7 @@ state={
 		add_core_of = ARI
 		add_claim_by = USA
 		victory_points = {
-			853 3 
+			850 3
 		}
 
 	}

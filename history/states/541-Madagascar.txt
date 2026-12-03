@@ -2,17 +2,14 @@
 state={
 	id = 541
 	name="STATE_541"
-	manpower = 3694611
+	manpower = 1696745
 	
 	state_category = rural
 	
 	history={
 		add_core_of = MAD
 		owner = FRA
-		victory_points = {
-			5128 1
-		}
-		buildings = {
+				buildings = {
 			infrastructure = 1
 			air_base = 1
 			5222 = {
@@ -20,10 +17,13 @@ state={
 			}
 		}
 
+		victory_points = {
+			12956 3 
+		}
 	}
 
 	provinces={
-		2200 5128 5185 5222 8180 8188 8246 10993 11015 12956 
+		2200 8180 8246 10993 12956
 	}
 
 	local_supplies=0.0 

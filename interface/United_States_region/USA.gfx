@@ -42,4 +42,16 @@ SpriteTypes = {
 		name = "GFX_goal_USA_Sign_Presidential_Decree"
 		texturefile = "gfx/interface/goals/USA/USA_Sign_Presidential_Decree.png"
 	}
+	spriteType = { #遏制寡头与投机客
+		name = "GFX_goal_USA_Restrain_Oligarchs_and_Speculators"
+		texturefile = "gfx/interface/goals/USA/USA_Restrain_Oligarchs_and_Speculators.png"
+	}
+	spriteType = { #华尔街投资基金
+		name = "GFX_goal_USA_Wall_Street_Investment_Fund"
+		texturefile = "gfx/interface/goals/USA/USA_Wall_Street_Investment_Fund.png"
+	}
+	spriteType = { #梅隆减税法案落地
+		name = "GFX_goal_USA_Mellon_Tax_Cut_Act_Enacted"
+		texturefile = "gfx/interface/goals/USA/USA_Mellon_Tax_Cut_Act_Enacted.png"
+	}
 }

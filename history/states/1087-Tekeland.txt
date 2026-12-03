@@ -1,0 +1,22 @@
+state = {
+	id = 1087
+	name = "STATE_1087"
+	manpower = 258947
+	state_category = pastoral
+	history = {
+		owner = FWA
+		add_core_of = RCG
+		add_extra_state_shared_building_slots = 3
+		buildings = {
+			infrastructure = 2
+		}
+				
+		victory_points = {
+			3109 1 
+		}
+	}
+	provinces = {
+		3109 6008
+	}
+	local_supplies = 7
+}

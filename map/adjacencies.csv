@@ -142,7 +142,6 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
 10825;8029;impassable;-1;-1;-1;-1;-1;;Himalayas
 10910;1991;impassable;-1;-1;-1;-1;-1;;Himalayas
 10910;12807;impassable;-1;-1;-1;-1;-1;;Himalayas
-12730;2098;impassable;-1;-1;-1;-1;-1;;Himalayas
 12730;5018;impassable;-1;-1;-1;-1;-1;;Himalayas
 10810;5018;impassable;-1;-1;-1;-1;-1;;Himalayas
 1996;5018;impassable;-1;-1;-1;-1;-1;;Himalayas
@@ -167,8 +166,6 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
 8044;8090;impassable;-1;-1;-1;-1;-1;;peshawar mountains
 8044;5064;impassable;-1;-1;-1;-1;-1;;peshawar mountains
 12805;7519;impassable;-1;-1;-1;-1;-1;;stalinabad mountains
-12805;5087;impassable;-1;-1;-1;-1;-1;;stalinabad mountains
-12805;1766;impassable;-1;-1;-1;-1;-1;;stalinabad mountains
 10417;7519;impassable;-1;-1;-1;-1;-1;;stalinabad mountains
 10417;12653;impassable;-1;-1;-1;-1;-1;;stalinabad mountains
 8027;12653;impassable;-1;-1;-1;-1;-1;;stalinabad mountains
@@ -234,6 +231,26 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
 10011;4056;sea;7932;-1;-1;-1;-1;;Tsushima-Kaikyo
 5864;5838;;-1;-1;-1;-1;-1;OTRANTO_STRAIT;Otranto Strait
 13397;4196;sea;5322;-1;-1;-1;-1;;I-DON'T KNOW
+5016;7949;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+5016;8112;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+5016;4973;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+5016;4682;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+7790;2015;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+7790;1970;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+7790;8112;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+7790;7949;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+8042;4973;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+8042;10911;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+8086;4682;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+8086;7702;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+10885;7702;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+10885;10911;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+10885;7792;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+10885;1943;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+12864;7792;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+12864;1943;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+12864;5736;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
+12864;2074;impassable;-1;-1;-1;-1;-1;;Taklamakan ring
 
 -1;-1;;-1;-1;-1;-1;-1;-1 
 #Start province ID;End province ID;Adjacency type;Through province ID;Starting X position;Starting Y position;Ending X position;Ending Y position;Adjacency rule;Comment

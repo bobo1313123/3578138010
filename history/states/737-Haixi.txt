@@ -1,7 +1,7 @@
 state = {
 	id = 737
 	name = "STATE_737"
-	manpower = 1001526
+	manpower = 584618
 	state_category = pastoral
 	history = {
 		owner = CHI
@@ -31,9 +31,12 @@ state = {
 		victory_points = {
 			10834 3
 		}
+		victory_points = {
+			2053 3
+		}
 	}
 	provinces = {
-		4914 7940 7997 10315 10796 10834 10865 12890
+		2053 2099 4914 7940 7997 8018 10315 10750 10796 10834 10865 12846 12890 13146
 	}
 	local_supplies = 0
 	buildings_max_level_factor = 1.000

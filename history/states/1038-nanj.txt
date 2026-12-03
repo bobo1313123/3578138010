@@ -2,7 +2,7 @@ state = {
 	id = 1038
 	name = "STATE_1038"
 	manpower = 1821589
-	state_category = megalopolis
+	state_category = large_city
 	history = {
 		owner = JSU
 		add_core_of = JSU
@@ -19,6 +19,9 @@ state = {
 					level = 1
 				}
 			}
+		}
+		victory_points = {
+			11913 30
 		}
 	}
 	provinces = {

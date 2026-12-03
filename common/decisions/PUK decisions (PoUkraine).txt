@@ -76,7 +76,6 @@ PUK_Reintegrate_Ukrainian_territory = { #整合乌克兰故土
 			hidden_effect = {
 				91 = { add_core_of = ROOT }
 				93 = { add_core_of = ROOT }
-				95 = { add_core_of = ROOT }
 				137 = { add_core_of = ROOT }
 				192 = { add_core_of = ROOT }
 				193 = { add_core_of = ROOT }

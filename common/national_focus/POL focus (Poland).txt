@@ -23,9 +23,6 @@ focus_tree={
 		cost = 2
 		x = 12
 		y = 0
-		ai_will_do = {
-			factor = 10
-		}
 		allow_branch = {
 			has_government = Progressivism
 		}
@@ -50,18 +47,23 @@ focus_tree={
 		cost = 2
 		x = -4
 		y = 1
-		ai_will_do = {
-			factor = 10
-		}
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
-			add_to_variable = {
-				POL_consumer_goods_expected_value = 0.03
-				tooltip = consumer_goods_expected_value_tt
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = POL_trench_desire_template
+					add_idea = POL_reward_the_base_idea
+				}
 			}
-			add_to_variable = {
-				POL_political_power_factor = 0.10
-				tooltip = political_power_factor_tt
+			hidden_effect = {
+				add_to_variable = {
+					var = POL_consumer_goods_expected_value
+					value = 0.03
+				}
+				add_to_variable = {
+					var = POL_political_power_factor
+					value = 0.10
+				}
 			}
 		}
 	}
@@ -72,15 +74,94 @@ focus_tree={
 		prerequisite = { focus = POL_refuse_to_compromise }
 		relative_position_id = POL_refuse_to_compromise
 		cost = 3
-		x =0
+		x = 0
 		y = 1
-		ai_will_do = {
-			factor = 10
-		}
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = {
 			add_political_power = -25
-
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = POL_Street_brawl_template
+					add_idea = POL_Lobbying_onlookers_idea
+				}
+				swap_ideas = {
+					remove_idea = POL_trench_desire_template
+					add_idea = POL_Lobbying_onlookers_idea_2
+				}
+			}
+			hidden_effect = {
+				add_to_variable = {
+					var = POL_civilian_factory_use
+					value = -3
+				}
+				add_to_variable = {
+					var = POL_stability_factor
+					value = 0.05
+				}
+				add_to_variable = {
+					var = POL_mobilization_speed
+					value = 0.15
+				}
+				add_to_variable = {
+					var = POL_consumer_goods_expected_value
+					value = -0.05
+				}
+			}
+		}
+	}
+	#驱离示威者
+	focus = {
+		id = POL_Disperse_protesters
+		icon = GFX_goal_POL_Disperse_protesters
+		prerequisite = { focus = POL_refuse_to_compromise }
+		relative_position_id = POL_refuse_to_compromise
+		cost = 2
+		x = 4
+		y = 1
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_manpower = -1528
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = POL_Sejm_panic_template
+					add_idea = POL_Disperse_protesters_idea
+				}
+			}
+			hidden_effect = {
+				add_to_variable = {
+					var = POL_political_power_cost
+					value = -0.1
+				}
+			}
+			country_event = {
+				id = tfe_poland_focus.2
+				days = 2
+			}
+		}
+	}
+	#赎地分发
+	focus = {
+		id = POL_Distribution_of_redeemed_land
+		icon = GFX_goal_POL_Distribution_of_redeemed_land
+		prerequisite = { focus = POL_reward_the_base }
+		relative_position_id = POL_refuse_to_compromise
+		cost = 2
+		x = -6
+		y = 2
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			BLR = {
+				add_stability = -0.08
+			}
+			PUK = {
+				add_stability = -0.08
+			}
+			add_political_power = -15
+			add_popularity = {
+				ideology = Progressivism
+				popularity = 0.06
+			}
+			add_stability = 0.08
 		}
 	}
 }

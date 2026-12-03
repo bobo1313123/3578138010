@@ -13,3 +13,39 @@ country_event = {
 		add_political_power = -15
 	}
 }
+#铁棍
+country_event = {
+	id = tfe_poland_focus.2
+	title = tfe_poland_focus.2.t
+	desc = tfe_poland_focus.2.d
+	is_triggered_only = yes
+	immediate = { log = "[GetDateText]: [Root.GetName]: event tfe_poland_focus.2" }
+	option = {
+		name = tfe_poland_focus.2.a
+		effect_tooltip = {
+			swap_ideas = {
+				remove_idea = POL_Street_brawl_template
+				add_idea = POL_Disperse_protesters_idea_2
+			}
+		}
+		hidden_effect = {
+			add_to_variable = {
+				var = POL_monthly_population
+				value = -0.10
+			}
+			add_to_variable = {
+				var = POL_industrial_capacity_factory
+				value = 0.05
+			}
+			add_to_variable = {
+				var = POL_industrial_capacity_dockyard
+				value = 0.05
+			}
+			add_to_variable = {
+				var = POL_production_speed_buildings_factor
+				value = 0.08
+			}
+		}
+		add_stability = 0.10
+	}
+}

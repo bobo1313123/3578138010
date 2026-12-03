@@ -1,29 +1,26 @@
 state = {
-	id = 1091
-	name = "STATE_1091"
-	manpower = 669502
+	id = 741
+	name = "STATE_741"
+	manpower = 228548
 	state_category = rural
 	history = {
 		owner = CHI
+		add_core_of = SIK
 		add_core_of = CHI
 		add_core_of = PRC
 		add_extra_state_shared_building_slots = 3
 		buildings = {
-			8127 = {
-				landmark_great_wall_section = {
-					level = 1
-					allowed = {
-						has_dlc = "No Compromise, No Surrender"
-					}
-				}
-			}
+			arms_factory = 1
+			industrial_complex = 1
+			infrastructure = 3
 		}
 		victory_points = {
-			10724 10
+			4704 5
 		}
 	}
 	provinces = {
-		8055 8127 10724 12880
+		1838 4704 4843 7732 10839 12524 12598
 	}
 	local_supplies = 7
+	buildings_max_level_factor = 1.000
 }

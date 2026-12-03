@@ -219,8 +219,8 @@ areas = {
 		strategic_regions = {
 			76 	#Okinawa et al
 			154 # Central Japan 
-			299 # Northern Japan  
-			300 # Southern Japan 
+			#299 # Northern Japan  
+			#300 # Southern Japan 
 			160 #Phillipines - we care about these too!
 		}
 	}
@@ -355,8 +355,8 @@ areas = {
 	japan = {
 		strategic_regions = {
 			154 # Central Japan 
-			299 # Northern Japan  
-			300 # Southern Japan  
+			#299 # Northern Japan  
+			#300 # Southern Japan  
 		}
 	}
 	

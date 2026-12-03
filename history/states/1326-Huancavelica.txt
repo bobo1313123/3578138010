@@ -1,0 +1,25 @@
+state = {
+	id = 1326
+	name = "STATE_1326"
+	manpower = 302804
+
+	state_category = pastoral
+
+	history = {
+
+		owner = PRU
+		add_core_of = PRU
+		add_core_of = BOL
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			13519 1
+		}
+	}
+
+	provinces = {
+		13519 13523 13524
+	}
+	local_supplies = 0.0
+}

@@ -1,0 +1,34 @@
+state = {
+	id = 1315
+	name = "STATE_1315"
+	manpower = 15400
+
+	resources = {
+		tungsten = 2
+	}
+
+	state_category = rural
+
+	history = {
+
+		owner = CMD
+		add_core_of = CMD
+
+		buildings = {
+			infrastructure = 1
+		}
+
+
+		victory_points = {
+			8203 1 
+		}
+
+	}
+
+	provinces = {
+		8203
+	}
+	
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.0 
+}

@@ -1,29 +1,25 @@
-
 state = {
 	id = 1211
 	name = "STATE_1211"
-	manpower = 50269
+	manpower = 45000
 
 	state_category = pastoral
 
 	history = {
 
-		owner = COL
+		owner = PRU
+		add_core_of = PRU
 		add_core_of = COL
-
 		buildings = {
 			infrastructure = 2
 		}
-
 		victory_points = {
-			 13291 3
+			8213 4
 		}
-		
 	}
 
 	provinces = {
-		12869 13291
+		8213 10970 13290 13507
 	}
-
-	local_supplies = 0.0 
+	local_supplies = 0.0
 }

@@ -3,7 +3,6 @@ state = {
 	id = 812
 	name = "STATE_812"
 	manpower = 183748
-	
 	state_category = rural
 
 	history = {

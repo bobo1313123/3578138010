@@ -21,7 +21,7 @@ ideas = {
 			picture = Street_brawl
 			allowed = { always = no }
 			modifier = {
-                civilian_factory_use = 5
+                civilian_factory_use = 3
 				stability_factor = -0.25
 				conscription_factor = -0.45
 				monthly_population = -0.12
@@ -54,6 +54,66 @@ ideas = {
 				max_planning_factor = -0.25
 				max_dig_in_factor = 0.35
 				resistance_growth_on_our_occupied_states = 0.50
+			}
+		}
+		### 提示用民族精神 ###
+		#瑟姆恐慌
+		POL_Sejm_panic_template = {
+			name = POL_Sejm_panic_dynamic
+			allowed = { tag = POL }
+			modifier = { }
+		}
+		POL_Disperse_protesters_idea = {
+			name = POL_Sejm_panic_dynamic
+			allowed = { tag = POL }
+			modifier = {
+				political_power_cost = -0.1
+			}
+		}
+		#街头斗殴
+		POL_Street_brawl_template = {
+			name = POL_Street_brawl_dynamic
+			allowed = { tag = POL }
+			modifier = { }
+		}
+		POL_Lobbying_onlookers_idea = {
+			name = POL_Street_brawl_dynamic
+			allowed = { tag = POL }
+			modifier = {
+				civilian_factory_use = -3
+				stability_factor = 0.05
+				mobilization_speed = 0.15
+			}
+		}
+		POL_Disperse_protesters_idea_2 = {
+			name = POL_Street_brawl_dynamic
+			allowed = { tag = POL }
+			modifier = {
+				monthly_population = -0.10
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				production_speed_buildings_factor = 0.08
+			}
+		}
+		#人心欲壑
+		POL_trench_desire_template = {
+			name = POL_trench_desire_dynamic
+			allowed = { tag = POL }
+			modifier = { }
+		}
+		POL_reward_the_base_idea = {
+			name = POL_trench_desire_dynamic
+			allowed = { tag = POL }
+			modifier = {
+				consumer_goods_expected_value = 0.03
+				political_power_factor = 0.10
+			}
+		}
+		POL_Lobbying_onlookers_idea_2 = {
+			name = POL_trench_desire_dynamic
+			allowed = { tag = POL }
+			modifier = {
+				consumer_goods_expected_value = -0.05
 			}
 		}
 	}

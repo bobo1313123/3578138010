@@ -1,13 +1,14 @@
 state = {
-	id = 1332
-	name = "STATE_1332"
-	manpower = 90000
+	id = 596
+	name = "STATE_596"
+	manpower = 59000
 
 	resources = {
-		tungsten = 7
+		tungsten = 10
+		steel = 1
 	}
 
-	state_category = rural
+	state_category = large_town
 
 	history = {
 
@@ -19,10 +20,15 @@ state = {
 			industrial_complex = 1
 		}
 
+
+		victory_points = {
+			13488 1 
+		}
+
 	}
 
 	provinces = {
-		12902
+		5230 8211 10996 13488 13526
 	}
 	
 	buildings_max_level_factor = 1.000

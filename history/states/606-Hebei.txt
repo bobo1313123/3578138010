@@ -1,7 +1,7 @@
 state = {
 	id = 606
 	name = "STATE_606"
-	manpower = 11695436
+	manpower = 17042458
 	state_category = town
 	history = {
 		owner = CHI
@@ -16,9 +16,12 @@ state = {
 		victory_points = {
 			7109 15
 		}
+		victory_points = {
+			1188 15
+		}
 	}
 	provinces = {
-		4032 4093 4137 4190 7000 7109 9969 10003 10022 11944 11980 11996
+		1169 1188 4032 4058 4093 4137 4190 7000 7092 7109 9969 10003 10022 11944 11980 11996 12062
 	}
 	local_supplies = 0
 }

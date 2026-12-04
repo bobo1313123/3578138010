@@ -1,10 +1,10 @@
 state = {
-	id = 1336
-	name = "STATE_1336"
-	manpower = 238000
+	id = 1063
+	name = "STATE_1063"
+	manpower = 100000
 
 	resources = {
-		tungsten = 2
+		tungsten = 4
 	}
 
 	state_category = rural
@@ -21,7 +21,7 @@ state = {
 	}
 
 	provinces = {
-		12917
+		10982 12973 13525 13527
 	}
 	
 	buildings_max_level_factor = 1.000

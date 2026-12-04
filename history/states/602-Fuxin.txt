@@ -1,8 +1,8 @@
 state = {
 	id = 602
 	name = "STATE_602"
-	manpower = 3241629
-	state_category = pastoral
+	manpower = 2077455
+	state_category = large_island
 	history = {
 		owner = CHI
 		add_core_of = CHI
@@ -15,9 +15,9 @@ state = {
 		victory_points = {
 			934 3
 		}
-	}
+			}
 	provinces = {
-		846 934 3934 6837 6852 6893 6898 6951 9788 9831 9835 11815 11836 11886
+		934 1508 3828 3877 3934 3978 4514 6852 6898 9788 9927 10426 11855 11903 12478
 	}
 	local_supplies = 7
 }

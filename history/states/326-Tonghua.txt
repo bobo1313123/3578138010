@@ -1,8 +1,8 @@
 state = {
 	id = 326
 	name = "STATE_326"
-	manpower = 2495995
-	state_category = rural
+	manpower = 3075228
+	state_category = large_island
 	resources = {
 		aluminium = 7
 	}
@@ -18,9 +18,12 @@ state = {
 		victory_points = {
 			9803 3
 		}
+		victory_points = {
+			6981 10
+		}
 	}
 	provinces = {
-		800 861 887 927 945 3888 3913 3929 3949 6868 9759 9803 9841 9848 11781 11823 11862
+		800 861 927 945 3839 3929 3949 3970 6860 6868 6910 6981 9759 9803 9841 9848 11781 11823 11862
 	}
 	local_supplies = 7
 }

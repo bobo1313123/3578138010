@@ -1,7 +1,7 @@
 state = {
 	id = 603
 	name = "STATE_603"
-	manpower = 625618
+	manpower = 752367
 	state_category = rural
 	history = {
 		owner = CHI
@@ -21,7 +21,7 @@ state = {
 		}
 	}
 	provinces = {
-		1551 1608 1796 4222 4495 4612 7545 7648 7674 10372 11752 12348 12448
+		828 952 1489 1551 1608 1796 4222 4612 7545 7648 7674 10372 10397 11752 12348 12448
 	}
 	local_supplies = 7
 }

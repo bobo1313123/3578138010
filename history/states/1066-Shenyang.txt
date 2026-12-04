@@ -1,8 +1,8 @@
 state = {
 	id = 1066
 	name = "STATE_1066"
-	manpower = 4231009
-	state_category = city
+	manpower = 6007186
+	state_category = large_island
 	resources = {
 		steel = 27
 	}
@@ -35,9 +35,15 @@ state = {
 		victory_points = {
 			9885 3
 		}
+		victory_points = {
+			1638 3
+		}
+		victory_points = {
+			12337 3
+		}
 	}
 	provinces = {
-		916 987 3839 3849 3895 4642 6804 6860 6910 9885 11771 11808
+		846 916 930 987 1499 1638 3849 3895 4561 4633 4642 6804 6893 6951 9831 9885 11771 11808 11836 12337
 	}
 	local_supplies = 7
 	buildings_max_level_factor = 1.000

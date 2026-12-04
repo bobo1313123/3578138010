@@ -1,0 +1,15 @@
+state = {
+	id = 1126
+	name = "STATE_1126"
+	manpower = 5641
+	state_category = wasteland
+	history = {
+		owner = INS
+		add_core_of = INS
+		add_extra_state_shared_building_slots = 3
+			}
+	provinces = {
+		2047 2170 2184 2222 5176 5226 7299 7424
+	}
+	local_supplies = 7
+}

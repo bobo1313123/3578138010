@@ -49,3 +49,31 @@ country_event = {
 		add_stability = 0.10
 	}
 }
+#空洞的神坛
+country_event = {
+	id = tfe_poland_focus.3
+	title = tfe_poland_focus.3.t
+	desc = tfe_poland_focus.3.d
+	is_triggered_only = yes
+	immediate = { log = "[GetDateText]: [Root.GetName]: event tfe_poland_focus.3" }
+	option = {
+		name = tfe_poland_focus.3.a
+		effect_tooltip = {
+			swap_ideas = {
+				remove_idea = POL_trench_desire_template
+				add_idea = POL_Mythologizing_Marshal_Again_idea_2
+			}
+		}
+		hidden_effect = {
+			add_to_variable = {
+				var = POL_consumer_goods_factor
+				value = 0.07
+			}
+		}
+		add_popularity = {
+			ideology = tttt
+			popularity = 0.12
+		}
+		add_war_support = 0.08
+	}
+}

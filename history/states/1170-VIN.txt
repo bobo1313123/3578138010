@@ -1,18 +1,27 @@
 state={
 	id = 1170
 	name="STATE_1170"
-	manpower = 1839396
-
+	manpower = 1139396
 	state_category = rural
+	resources={
+		chromium=9
+	}
 
 	history={
 		owner = VIN
 		add_core_of = VIN
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			10016 3
+		}
 	}
 
 	provinces={
 		9961 1185 10129 11909 11936 9988 10016
 	}
 
-	local_supplies=7.0 
+	buildings_max_level_factor = 1.000
+	local_supplies=0.0 
 }

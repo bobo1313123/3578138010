@@ -95,6 +95,22 @@ ideas = {
 				production_speed_buildings_factor = 0.08
 			}
 		}
+		#腐烂生蛆的血肉长城
+		POL_Ramparts_of_Rotting_Flesh_template = {
+			name = POL_Ramparts_of_Rotting_Flesh_dynamic
+			allowed = { tag = POL }
+			modifier = { }
+		}
+		POL_Mythologizing_Marshal_Again_idea = {
+			name = POL_Ramparts_of_Rotting_Flesh_dynamic
+			allowed = { tag = POL }
+			modifier = {
+				training_time_army_factor = -0.15
+				army_org_factor = 0.05
+				planning_speed = 0.10
+				max_planning_factor = 0.05
+			}
+		}
 		#人心欲壑
 		POL_trench_desire_template = {
 			name = POL_trench_desire_dynamic
@@ -114,6 +130,13 @@ ideas = {
 			allowed = { tag = POL }
 			modifier = {
 				consumer_goods_expected_value = -0.05
+			}
+		}
+		POL_Mythologizing_Marshal_Again_idea_2 = {
+			name = POL_trench_desire_dynamic
+			allowed = { tag = POL }
+			modifier = {
+				consumer_goods_factor = 0.07
 			}
 		}
 	}

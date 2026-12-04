@@ -3,17 +3,26 @@ state = {
 	name = "STATE_1067"
 	manpower = 2194336
 	state_category = rural
+	resources={
+		rubber = 28
+	}
+
 	history = {
+		owner = VIN
 		add_core_of = CAM
-		owner = FRA
-		add_extra_state_shared_building_slots = 1
-			
+		add_claim_by = VIN
+		buildings = {
+			infrastructure = 1
+		}
 		victory_points = {
 			7645 5 
 		}
 	}
+
 	provinces = {
 		1620 4330 4596 7645 10204 12167 12260
 	}
-	local_supplies = 7
+	
+	buildings_max_level_factor=1.000
+	local_supplies=0.0 
 }

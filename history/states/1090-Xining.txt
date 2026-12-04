@@ -1,7 +1,7 @@
 state = {
 	id = 1090
 	name = "STATE_1090"
-	manpower = 1255964
+	manpower = 1041610
 	state_category = pastoral
 	history = {
 		owner = CHI
@@ -16,7 +16,7 @@ state = {
 		}
 	}
 	provinces = {
-		1630 1882 4536 4888 5057 7270 7511 10490 10817 11448 12732 12815
+		1630 4888 5057 7511 12732
 	}
 	local_supplies = 7
 }

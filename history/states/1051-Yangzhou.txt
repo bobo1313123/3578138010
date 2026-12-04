@@ -1,8 +1,8 @@
 state = {
 	id = 1051
 	name = "STATE_1051"
-	manpower = 6670676
-	state_category = rural
+	manpower = 6009888
+	state_category = large_island
 	history = {
 		owner = JSU
 		add_core_of = JSU
@@ -11,9 +11,12 @@ state = {
 		victory_points = {
 			4001 10
 		}
+		victory_points = {
+			12067 5
+		}
 	}
 	provinces = {
-		4001 4005 4148 7181 13144
+		4001 4005 4031 4082 4123 4148 7142 7181 12067 13144
 	}
 	local_supplies = 7
 }

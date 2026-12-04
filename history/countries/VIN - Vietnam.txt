@@ -1,8 +1,11 @@
-﻿capital = 662 #Hanoi
-
-oob = "VIN_1936"
-
+﻿capital = 662
+oob = "VIN_1935"
+set_stability = 0.34
+set_war_support = 0.41
+set_convoys = 89
 set_research_slots = 3
+starting_train_buffer = 0.75
+set_fuel_ratio = 0.7
 
 ### 初始科技 ###
 set_technology = {
@@ -92,6 +95,13 @@ if = {
 
 ### 领导人 ###
 recruit_character = VIN_Vua_Bao_Dai #保大帝
+
+add_ideas = {
+	### 初始民族精神 ###
+	VIN_new_phase_of_imperial_army #帝国陆军“新阶段”
+	VIN_shadow_government #影子政府
+	VIN_independence_movement #独立运动
+}
 
 set_politics = {
 	ruling_party = tttt

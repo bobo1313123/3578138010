@@ -16,7 +16,7 @@ state = {
 			air_base = 5
 		}
 		victory_points = {
-			10155 10 
+			10155 15 
 		}
 	}
 	provinces = {

@@ -50,6 +50,18 @@ SpriteTypes = {
 		name = "GFX_goal_USA_Wall_Street_Investment_Fund"
 		texturefile = "gfx/interface/goals/USA/USA_Wall_Street_Investment_Fund.png"
 	}
+	spriteType = { #国防军司令部
+		name = "GFX_goal_USA_National_Defense_Command"
+		texturefile = "gfx/interface/goals/USA/USA_National_Defense_Command.png"
+	}
+	spriteType = { #政治轮换结束
+		name = "GFX_goal_USA_Political_rotation_end"
+		texturefile = "gfx/interface/goals/USA/USA_Political_rotation_end.png"
+	}
+	spriteType = { #整合西部部队
+		name = "GFX_goal_USA_Integrate_Western_Forces"
+		texturefile = "gfx/interface/goals/USA/USA_Integrate_Western_Forces.png"
+	}
 	spriteType = { #梅隆减税法案落地
 		name = "GFX_goal_USA_Mellon_Tax_Cut_Act_Enacted"
 		texturefile = "gfx/interface/goals/USA/USA_Mellon_Tax_Cut_Act_Enacted.png"

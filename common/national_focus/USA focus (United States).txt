@@ -26,13 +26,13 @@ focus_tree={
 			add_stability = 0.03
 			add_political_power = 30
 			add_command_power = 20
-			country_event = { id = tfe_usa_focus.1 days = 2 }
+			country_event = { id = tfe_usa_focus.1 days = 3 }
 			hidden_effect = {
 				mark_focus_tree_layout_dirty = yes
 			}
 		}
 	}
-	#柯立芝总统的任期
+	#柯立芝任期
 	focus = {
 		id = USA_President_Coolidges_Term
 		icon = GFX_goal_USA_President_Coolidges_Term
@@ -51,8 +51,8 @@ focus_tree={
 		}
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = { 
-			add_political_power = 10
-			country_event = { id = tfe_usa_focus.2 days = 2 }
+			add_political_power = 50
+			country_event = { id = tfe_usa_focus.2 days = 3 }
 		}
 	}
 	#坚守共和传统

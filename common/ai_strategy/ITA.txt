@@ -275,7 +275,7 @@ ITA_shore_up_against_france = {
 
 		# savoy piedmont
 		state = 158
-		state = 735
+		state = 1098
 
 		value = 10
 	}

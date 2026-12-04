@@ -7,6 +7,11 @@ state = {
 		owner = FRA
 		add_core_of = MAD
 		add_extra_state_shared_building_slots = 1
+		buildings = {
+			5222 = {
+				naval_base = 1
+			}
+		}
 		victory_points = {
 			5128 1
 		}

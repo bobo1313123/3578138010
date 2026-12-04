@@ -689,11 +689,11 @@ types = {
 			   		set_state_flag = PRC_probe_border_defenses_state_flag
 			   		if = {
 							limit = {
-								state = 1045
+								state = 1048
 							}
 							damage_units = {
 							    province = 3745
-							    state = 1045
+							    state = 1048
 							    region = 144
 							   # damage = 0.25
 							    org_damage = 0.5
@@ -704,7 +704,7 @@ types = {
 							}
 							damage_units = {
 							    province = 5025
-							    state = 1045
+							    state = 1048
 							    region = 144
 							    #damage = 0.5
 							    org_damage = 0.5
@@ -811,11 +811,11 @@ types = {
 						}
 						if = {
 							limit = {
-								state = 1045
+								state = 1048
 							}
 							damage_units = {
 							    province = 3745
-							    state = 1045
+							    state = 1048
 							    region = 144
 							   # damage = 0.25
 							    org_damage = 0.7
@@ -826,7 +826,7 @@ types = {
 							}
 							damage_units = {
 							    province = 5025
-							    state = 1045
+							    state = 1048
 							    region = 144
 							    #damage = 0.5
 							    org_damage = 0.7
@@ -934,11 +934,11 @@ types = {
 
 						if = {
 							limit = {
-								state = 1045
+								state = 1048
 							}
 							damage_units = {
 							    province = 3745
-							    state = 1045
+							    state = 1048
 							    region = 144
 							   # damage = 0.25
 							    org_damage = 0.8
@@ -949,7 +949,7 @@ types = {
 							}
 							damage_units = {
 							    province = 5025
-							    state = 1045
+							    state = 1048
 							    region = 144
 							   # damage = 0.5
 							    org_damage = 0.8

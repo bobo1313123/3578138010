@@ -11,7 +11,7 @@ state={
 			industrial_complex = 1
 		}
 		victory_points = {
-			4872 10 
+			4872 15 
 		}
 	}
 

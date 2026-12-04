@@ -10,7 +10,7 @@ state={
 
 		}
 		victory_points = {
-			3010 3 
+			3010 5 
 		}
 		add_core_of = CAN
 

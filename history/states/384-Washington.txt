@@ -18,7 +18,7 @@ state = {
 			10327 = { dam = 1 }
 		}
 		victory_points = {
-			1690 10 # Spokane
+			1690 12 # Spokane
 		}
 	}
 

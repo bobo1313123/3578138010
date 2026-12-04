@@ -1,8 +1,8 @@
 state = {
 	id = 613
 	name = "STATE_613"
-	manpower = 1992872
-	state_category = city
+	manpower = 2200000
+	state_category = large_town
 	resources = {
 		steel = 3
 		tungsten = 3
@@ -22,7 +22,7 @@ state = {
 		}
 	}
 	provinces = {
-		1458 7314 7659 10880 12356
+		1458 7208 7314 7659 8049 10880 12356
 	}
 	local_supplies = 7
 	buildings_max_level_factor = 1.000

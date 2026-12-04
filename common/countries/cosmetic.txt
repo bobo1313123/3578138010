@@ -105,10 +105,6 @@ BOG_color = {
 	color = rgb { 157 43 45 }
 	color_ui = rgb { 80  165  10 }
 }
-FNA_color = {
-	color = rgb { 56 92 168 }
-	color_ui = rgb { 72 110 184 }
-}
 FNA_MOR_color = {
 	color = rgb { 47 74 163 }
 	color_ui = rgb { 47 74 163 }

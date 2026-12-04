@@ -1,0 +1,17 @@
+characters={
+	#领导人
+	#皮埃尔·布瓦松
+	FWA_Pierre_Boisson = { 
+		name = FWA_Pierre_Boisson
+		portraits={
+			civilian={
+				large = GFX_FWA_Pierre_Boisson_large
+			}
+		}
+		country_leader={
+			#desc = FWA_Pierre_Boisson_desc
+			ideology = tttt_small
+			traits={  }
+		}
+	}
+}

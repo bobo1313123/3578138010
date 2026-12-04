@@ -148,8 +148,6 @@ set_politics = {
 	elections_allowed = yes
 }
 
-set_cosmetic_tag = FNA_color
-
 set_popularities = {
 	tttt = 100
 }

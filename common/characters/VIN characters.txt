@@ -9,7 +9,7 @@ characters={
 			}
 		}
 		country_leader={
-			desc = VIN_Vua_Bao_Dai_desc
+			#desc = VIN_Vua_Bao_Dai_desc
 			ideology = tttt_small
 			traits={  }
 		}

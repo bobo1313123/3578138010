@@ -1,0 +1,47 @@
+ideas = {
+	country = {
+		### 初始民族精神 ###
+		#帝国陆军“新阶段”
+		VIN_new_phase_of_imperial_army = {
+			on_add = { log = "[GetLogRoot]: add idea VIN_new_phase_of_imperial_army" }
+			picture = new_phase_of_imperial_army
+			allowed = { always = no }
+			modifier = {
+				army_org_factor = -0.2
+				army_core_defence_factor = 0.075
+				army_attack_factor = -0.15
+				training_time_factor = -0.10
+				custom_modifier_tooltip = VIN_new_phase_of_imperial_army_tt
+			}
+		}
+		#影子政府
+		VIN_shadow_government = {
+			on_add = { log = "[GetLogRoot]: add idea VIN_shadow_government" }
+			picture = shadow_government
+			allowed = { always = no }
+			targeted_modifier = {
+				tag = FRA
+				cic_to_target_factor = 0.25
+				mic_to_target_factor = 0.25
+				extra_trade_to_target_factor = 0.50
+			}
+			modifier = {
+				stability_factor = 0.175
+				political_power_gain = -0.2
+			}
+		}
+		#独立运动
+		VIN_independence_movement = {
+			on_add = { log = "[GetLogRoot]: add idea VIN_independence_movement" }
+			picture = independence_movement
+			allowed = { always = no }
+			modifier = {
+				industrial_capacity_factory = -0.4
+				consumer_goods_factor = 0.3
+				production_factory_efficiency_gain_factor = -0.3
+				war_support_factor = -0.2
+				monthly_population = -0.075
+			}
+		}
+	}
+}

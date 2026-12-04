@@ -1,0 +1,17 @@
+characters={
+	#领导人
+	#保大帝
+	VIN_Vua_Bao_Dai = { 
+		name = VIN_Vua_Bao_Dai
+		portraits={
+			civilian={
+				large = GFX_VIN_Vua_Bao_Dai_large
+			}
+		}
+		country_leader={
+			desc = VIN_Vua_Bao_Dai_desc
+			ideology = tttt_small
+			traits={  }
+		}
+	}
+}

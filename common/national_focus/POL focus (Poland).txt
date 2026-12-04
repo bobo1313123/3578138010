@@ -145,6 +145,7 @@ focus_tree={
 		icon = GFX_goal_POL_Distribution_of_redeemed_land
 		prerequisite = { focus = POL_reward_the_base }
 		relative_position_id = POL_refuse_to_compromise
+		mutually_exclusive = { focus = POL_Mythologizing_Marshal_Again }
 		cost = 2
 		x = -6
 		y = 2
@@ -164,4 +165,48 @@ focus_tree={
 			add_stability = 0.08
 		}
 	}
+	#再冠元帅
+	focus = {
+		id = POL_Mythologizing_Marshal_Again
+		icon = GFX_goal_POL_Mythologizing_Marshal_Again
+		prerequisite = { focus = POL_reward_the_base focus = POL_Disperse_protesters }
+		relative_position_id = POL_refuse_to_compromise
+		mutually_exclusive = { focus = POL_Distribution_of_redeemed_land }
+		cost = 3
+		x = -2
+		y = 2
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = POL_Ramparts_of_Rotting_Flesh_template
+					add_idea = POL_Mythologizing_Marshal_Again_idea
+				}
+			}
+			hidden_effect = {
+				add_to_variable = {
+					var = POL_training_time_army_factor
+					value = -0.15
+				}
+				add_to_variable = {
+					var = POL_army_org_factor
+					value = 0.05
+				}
+				add_to_variable = {
+					var = POL_planning_speed
+					value = 0.10
+				}
+				add_to_variable = {
+					var = POL_max_planning_factor
+					value = 0.05
+				}
+			}
+			country_event = {
+				id = tfe_poland_focus.3
+				days = 2
+			}
+		}
+	}
+	#联合人民党派系
+
 }

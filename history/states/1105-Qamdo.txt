@@ -1,16 +1,19 @@
 state = {
 	id = 1105
 	name = "STATE_1105"
-	manpower = 396444
+	manpower = 316444
 	state_category = pastoral
+	resources = {
+		steel = 4
+		oil = 2
+	}
+	
 	history = {
-		owner = CHI
-		add_core_of = CHI
-		add_core_of = PRC
+		owner = TIB
 		add_core_of = TIB
-		add_extra_state_shared_building_slots = 2
+		add_core_of = CHI
 		buildings = {
-			infrastructure = 0
+			infrastructure = 1
 		}
 		victory_points = {
 			4407 3
@@ -22,8 +25,11 @@ state = {
 			8059 3
 		}
 	}
+
 	provinces = {
 		4407 4964 5080 5102 8059 10856 12899
 	}
-	local_supplies = 7
+
+	buildings_max_level_factor = 1.000
+	local_supplies=0.0 
 }

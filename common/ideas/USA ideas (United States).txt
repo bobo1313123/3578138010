@@ -122,6 +122,7 @@ ideas = {
 				infantry_defence_factor = 0.05
 				initiative_factor = 0.05
 				land_reinforce_rate = 0.05
+				grand_battleplan_mastery_gain_factor = 0.1
 			}
 		}
 		#巴顿改革计划
@@ -134,8 +135,25 @@ ideas = {
 				armor_attack_factor = 0.05
 				armor_defence_factor = 0.05
 				breakthrough_factor = 0.05
+				new_mobile_warfare_mastery_gain_factor = 0.1
 			}
 		}
 
+
+
+
+
+
+		#国际贸易恢复
+		USA_Recovery_of_international_trade = {
+			on_add = { log = "[GetLogRoot]: add idea USA_Recovery_of_international_trade" }
+			#picture = generic_armor
+			allowed = { always = no }
+			modifier = {
+				trade_opinion_factor = 0.1
+				consumer_goods_factor = -0.035
+				stability_factor = 0.03
+			}
+		}
 	}
 }

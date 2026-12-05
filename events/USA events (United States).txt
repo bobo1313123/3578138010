@@ -25,6 +25,26 @@ country_event = {
 	fire_only_once = yes
 	option = {
 		name = tfe_usa_focus.2.a
+		add_ideas = USA_Recovery_of_international_trade
+	}
+}
+#新一任联邦国防军总司令
+country_event = {
+	id = tfe_usa_focus.3
+	immediate = { log = "[GetDateText]: [Root.GetName]: event tfe_usa_focus.3" }
+	title = tfe_usa_focus.3.t
+	desc = tfe_usa_focus.3.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = tfe_usa_focus.3.a
+		add_political_power = 50
+		add_ideas = USA_Stilwell_Reforms
+	}
+	option = {
+		name = tfe_usa_focus.3.b
+		add_political_power = 50
+		add_ideas = USA_Patton_Reforms
 	}
 }
 
@@ -97,15 +117,16 @@ news_event = { #新英格兰州戒严状态结束
 		name = tfe_usa_news.1.a
 		custom_effect_tooltip = tfe_usa_news.1_effect
 		hidden_effect = {
-			every_controlled_state = {
-				set_demilitarized_zone = no
+			USA = {
+				every_controlled_state = {
+					set_demilitarized_zone = no
+				}
 			}
 		}
 	}
 }
 
 news_event = { #联邦法院判处胡佛贪污：无期徒刑
-	# 用国策触发
 	immediate = { log = "[GetDateText]: [Root.GetName]: event tfe_usa_news.2" }
 	id = tfe_usa_news.2
 	title = tfe_usa_news.2.t

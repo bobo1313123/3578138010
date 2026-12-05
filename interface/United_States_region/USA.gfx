@@ -66,4 +66,8 @@ SpriteTypes = {
 		name = "GFX_goal_USA_Mellon_Tax_Cut_Act_Enacted"
 		texturefile = "gfx/interface/goals/USA/USA_Mellon_Tax_Cut_Act_Enacted.png"
 	}
+	spriteType = { #宪兵队
+		name = "GFX_goal_USA_Military_Police_Corps"
+		texturefile = "gfx/interface/goals/USA/USA_Military_Police_Corps.png"
+	}
 }

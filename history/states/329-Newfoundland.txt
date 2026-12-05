@@ -20,6 +20,12 @@ state = {
 			12505 15 
 		}
 		
+		victory_points = {
+			7758 1
+		}
+		victory_points = {
+			7788 1
+		}
 	}
 
 	provinces = {

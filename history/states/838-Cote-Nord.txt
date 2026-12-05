@@ -13,7 +13,12 @@ state = {
 		buildings = {
 			infrastructure = 1
 		}
-
+		victory_points = {
+			10715 5 
+		}
+		victory_points = {
+			7807 3 
+		}
 	}
 	
 	provinces = {

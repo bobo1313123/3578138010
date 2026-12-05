@@ -23,9 +23,56 @@ state = {
 		
 		
 		victory_points = {
-			3775 35 # Toronto
+			3775 40 # Toronto
 		}
-
+		victory_points = {
+			722 10
+		}
+		victory_points = {
+			749 15
+		}
+		victory_points = {
+			774 7
+		}
+		victory_points = {
+			779 1
+		}
+		victory_points = {
+			3661 1
+		}
+		victory_points = {
+			3763 10
+		}
+		victory_points = {
+			6676 2
+		}
+		victory_points = {
+			6797 7
+		}
+		victory_points = {
+			9580 5
+		}
+		victory_points = {
+			9583 2
+		}
+		victory_points = {
+			9585 1
+		}
+		victory_points = {
+			9667 4
+		}
+		victory_points = {
+			9711 5
+		}
+		victory_points = {
+			11567 3
+		}
+		victory_points = {
+			11695 5
+		}
+		victory_points = {
+			11725 2
+		}
 	}
 
 	provinces = {

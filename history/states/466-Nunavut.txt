@@ -23,13 +23,34 @@ state = {
 			}
 		}
 		victory_points = {
-			4345 25
+			4345 20
 		}
 		victory_points = {
-			12149 15
+			12149 10
 		}
 		victory_points = {
-			10230 15
+			10230 5
+		}
+		victory_points = {
+			4417 2
+		}
+		victory_points = {
+			4422 1
+		}
+		victory_points = {
+			7289 3
+		}
+		victory_points = {
+			7291 5
+		}
+		victory_points = {
+			7345 3
+		}
+		victory_points = {
+			10174 1
+		}
+		victory_points = {
+			12291 2
 		}
 	}
 

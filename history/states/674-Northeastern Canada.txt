@@ -12,7 +12,9 @@ state={
 
 		}
 		add_core_of = CAN
-
+		victory_points = {
+			10721 1
+		}
 	}
 
 	provinces={

@@ -9,9 +9,7 @@ state={
 	history={
 		owner = CAN
 		add_core_of = CAN
-		victory_points = {
-			7361 15
-		}
+		
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1
@@ -21,8 +19,22 @@ state={
 
 			}
 		}
+		victory_points = {
+			4360 5
+		}
+		victory_points = {
+			4623 1
+		}
+		victory_points = {
+			7304 1
+		}
+		victory_points = {
+			7644 1
+		}
+		victory_points = {
+			7361 8
+		}
 	}
-
 	provinces={
 		1354 4360 4430 4623 7304 7361 7644 10244 
 	}

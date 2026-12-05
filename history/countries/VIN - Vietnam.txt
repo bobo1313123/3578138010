@@ -1,7 +1,7 @@
 ﻿capital = 662
 oob = "VIN_1935"
-set_stability = 0.34
-set_war_support = 0.41
+set_stability = 0.57
+set_war_support = 0.44
 set_convoys = 89
 set_research_slots = 3
 starting_train_buffer = 0.75

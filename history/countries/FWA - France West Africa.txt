@@ -1,7 +1,7 @@
 capital = 272
-#oob = "FWA_1935"
-set_stability = 0.47
-set_war_support = 0.31
+oob = "FWA_1935"
+set_stability = 0.40
+set_war_support = 0.43
 set_convoys = 216
 set_research_slots = 3
 starting_train_buffer = 0.7
@@ -93,6 +93,13 @@ if = {
 		mtg_transport = 1
 		basic_battery = 1
 		basic_torpedo = 1
+	}
+}
+
+FRA = {
+	set_autonomy = {
+		target = FWA
+		autonomous_state = autonomy_colony
 	}
 }
 

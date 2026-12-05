@@ -1,0 +1,66 @@
+division_template = {
+	name = "殖民军"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "治安军"
+	regiments = {
+		irregular_infantry = { x = 0 y = 0 }
+		irregular_infantry = { x = 0 y = 1 }
+		irregular_infantry = { x = 1 y = 0 }
+		irregular_infantry = { x = 1 y = 1 }
+	}
+	support = {
+		military_police = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "法兰西骑警"
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+	}
+}
+units = {
+	division = {
+		name = "法兰西殖民部队"
+		location = 8122
+		division_template = "殖民军"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1
+	}
+	division = {
+		name = "治安部队"
+		location = 8034
+		division_template = "治安军"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+    division = {
+		name = "治安部队"
+		location = 2025
+		division_template = "治安军"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+    division = {
+		name = "治安部队"
+		location = 2094
+		division_template = "治安军"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+    division = {
+    	name = "骑警"
+    	location = 1909
+    	division_template = "法兰西骑警"
+    	start_experience_factor = 0.7
+    	start_equipment_factor = 1
+    }
+}

@@ -1,0 +1,466 @@
+scripted_gui = {
+	TFE_intro = {
+		context_type = player_context
+		window_name = "TFE_intro_window"
+		ai_enabled = { always = no }
+		dirty = TFE_intro_dirty
+		visible = {
+			NOT = { has_country_flag = TFE_introduction_over }
+		}
+		triggers = {
+			TFE_intro_tab_1_visible = { NOT = { check_variable = { TFE_intro_tab = 1 } } }
+			TFE_intro_tab_1_on_visible = { check_variable = { TFE_intro_tab = 1 } }
+			TFE_intro_tab_2_visible = { NOT = { check_variable = { TFE_intro_tab = 2 } } }
+			TFE_intro_tab_2_on_visible = { check_variable = { TFE_intro_tab = 2 } }
+			TFE_intro_tab_3_visible = { NOT = { check_variable = { TFE_intro_tab = 3 } } }
+			TFE_intro_tab_3_on_visible = { check_variable = { TFE_intro_tab = 3 } }
+			TFE_intro_tab_4_visible = { NOT = { check_variable = { TFE_intro_tab = 4 } } }
+			TFE_intro_tab_4_on_visible = { check_variable = { TFE_intro_tab = 4 } }
+			TFE_intro_tab_5_visible = { NOT = { check_variable = { TFE_intro_tab = 5 } } }
+			TFE_intro_tab_5_on_visible = { check_variable = { TFE_intro_tab = 5 } }
+			TFE_intro_ch_1_1_visible = { check_variable = { TFE_intro_tab = 1 } OR = { check_variable = { TFE_intro_chapter = 1 } check_variable = { TFE_intro_chapter = 2 } check_variable = { TFE_intro_chapter = 3 } check_variable = { TFE_intro_chapter = 4 } } NOT = { check_variable = { TFE_intro_chapter = 1 } } OR = { tag = USA tag = AUS tag = POL tag = SPR tag = CSA tag = SOV } }
+			TFE_intro_ch_1_1_on_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 1 } OR = { tag = USA tag = AUS tag = POL tag = SPR tag = CSA tag = SOV } }
+			TFE_intro_pic_1_1_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 1 } OR = { tag = USA tag = AUS tag = POL tag = SPR tag = CSA tag = SOV } }
+			TFE_intro_cap_1_1_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 1 } OR = { tag = USA tag = AUS tag = POL tag = SPR tag = CSA tag = SOV } }
+			TFE_intro_body_1_1_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 1 } OR = { tag = USA tag = AUS tag = POL tag = SPR tag = CSA tag = SOV } }
+			TFE_intro_btitle_1_1_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 1 } OR = { tag = USA tag = AUS tag = POL tag = SPR tag = CSA tag = SOV } }
+			TFE_intro_chtxt_1_1_visible = { check_variable = { TFE_intro_tab = 1 } OR = { check_variable = { TFE_intro_chapter = 1 } check_variable = { TFE_intro_chapter = 2 } check_variable = { TFE_intro_chapter = 3 } check_variable = { TFE_intro_chapter = 4 } } OR = { tag = USA tag = AUS tag = POL tag = SPR tag = CSA tag = SOV } }
+			TFE_intro_ch_1_2_visible = { check_variable = { TFE_intro_tab = 1 } OR = { check_variable = { TFE_intro_chapter = 1 } check_variable = { TFE_intro_chapter = 2 } check_variable = { TFE_intro_chapter = 3 } check_variable = { TFE_intro_chapter = 4 } } NOT = { check_variable = { TFE_intro_chapter = 2 } } OR = { tag = USA } }
+			TFE_intro_ch_1_2_on_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 2 } OR = { tag = USA } }
+			TFE_intro_pic_1_2_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 2 } OR = { tag = USA } }
+			TFE_intro_cap_1_2_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 2 } OR = { tag = USA } }
+			TFE_intro_body_1_2_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 2 } OR = { tag = USA } }
+			TFE_intro_btitle_1_2_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 2 } OR = { tag = USA } }
+			TFE_intro_chtxt_1_2_visible = { check_variable = { TFE_intro_tab = 1 } OR = { check_variable = { TFE_intro_chapter = 1 } check_variable = { TFE_intro_chapter = 2 } check_variable = { TFE_intro_chapter = 3 } check_variable = { TFE_intro_chapter = 4 } } OR = { tag = USA } }
+			TFE_intro_ch_1_3_visible = { check_variable = { TFE_intro_tab = 1 } OR = { check_variable = { TFE_intro_chapter = 1 } check_variable = { TFE_intro_chapter = 2 } check_variable = { TFE_intro_chapter = 3 } check_variable = { TFE_intro_chapter = 4 } } NOT = { check_variable = { TFE_intro_chapter = 3 } } OR = { tag = USA } }
+			TFE_intro_ch_1_3_on_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 3 } OR = { tag = USA } }
+			TFE_intro_pic_1_3_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 3 } OR = { tag = USA } }
+			TFE_intro_cap_1_3_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 3 } OR = { tag = USA } }
+			TFE_intro_body_1_3_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 3 } OR = { tag = USA } }
+			TFE_intro_btitle_1_3_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 3 } OR = { tag = USA } }
+			TFE_intro_chtxt_1_3_visible = { check_variable = { TFE_intro_tab = 1 } OR = { check_variable = { TFE_intro_chapter = 1 } check_variable = { TFE_intro_chapter = 2 } check_variable = { TFE_intro_chapter = 3 } check_variable = { TFE_intro_chapter = 4 } } OR = { tag = USA } }
+			TFE_intro_ch_1_4_visible = { check_variable = { TFE_intro_tab = 1 } OR = { check_variable = { TFE_intro_chapter = 1 } check_variable = { TFE_intro_chapter = 2 } check_variable = { TFE_intro_chapter = 3 } check_variable = { TFE_intro_chapter = 4 } } NOT = { check_variable = { TFE_intro_chapter = 4 } } OR = { tag = USA } }
+			TFE_intro_ch_1_4_on_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 4 } OR = { tag = USA } }
+			TFE_intro_pic_1_4_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 4 } OR = { tag = USA } }
+			TFE_intro_cap_1_4_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 4 } OR = { tag = USA } }
+			TFE_intro_body_1_4_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 4 } OR = { tag = USA } }
+			TFE_intro_btitle_1_4_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 4 } OR = { tag = USA } }
+			TFE_intro_chtxt_1_4_visible = { check_variable = { TFE_intro_tab = 1 } OR = { check_variable = { TFE_intro_chapter = 1 } check_variable = { TFE_intro_chapter = 2 } check_variable = { TFE_intro_chapter = 3 } check_variable = { TFE_intro_chapter = 4 } } OR = { tag = USA } }
+			TFE_intro_ch_1_5_visible = { check_variable = { TFE_intro_tab = 1 } OR = { check_variable = { TFE_intro_chapter = 5 } check_variable = { TFE_intro_chapter = 6 } check_variable = { TFE_intro_chapter = 7 } } NOT = { check_variable = { TFE_intro_chapter = 5 } } OR = { tag = USA } }
+			TFE_intro_ch_1_5_on_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 5 } OR = { tag = USA } }
+			TFE_intro_pic_1_5_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 5 } OR = { tag = USA } }
+			TFE_intro_cap_1_5_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 5 } OR = { tag = USA } }
+			TFE_intro_body_1_5_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 5 } OR = { tag = USA } }
+			TFE_intro_btitle_1_5_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 5 } OR = { tag = USA } }
+			TFE_intro_chtxt_1_5_visible = { check_variable = { TFE_intro_tab = 1 } OR = { check_variable = { TFE_intro_chapter = 5 } check_variable = { TFE_intro_chapter = 6 } check_variable = { TFE_intro_chapter = 7 } } OR = { tag = USA } }
+			TFE_intro_ch_1_6_visible = { check_variable = { TFE_intro_tab = 1 } OR = { check_variable = { TFE_intro_chapter = 5 } check_variable = { TFE_intro_chapter = 6 } check_variable = { TFE_intro_chapter = 7 } } NOT = { check_variable = { TFE_intro_chapter = 6 } } OR = { tag = USA } }
+			TFE_intro_ch_1_6_on_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 6 } OR = { tag = USA } }
+			TFE_intro_pic_1_6_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 6 } OR = { tag = USA } }
+			TFE_intro_cap_1_6_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 6 } OR = { tag = USA } }
+			TFE_intro_body_1_6_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 6 } OR = { tag = USA } }
+			TFE_intro_btitle_1_6_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 6 } OR = { tag = USA } }
+			TFE_intro_chtxt_1_6_visible = { check_variable = { TFE_intro_tab = 1 } OR = { check_variable = { TFE_intro_chapter = 5 } check_variable = { TFE_intro_chapter = 6 } check_variable = { TFE_intro_chapter = 7 } } OR = { tag = USA } }
+			TFE_intro_ch_1_7_visible = { check_variable = { TFE_intro_tab = 1 } OR = { check_variable = { TFE_intro_chapter = 5 } check_variable = { TFE_intro_chapter = 6 } check_variable = { TFE_intro_chapter = 7 } } NOT = { check_variable = { TFE_intro_chapter = 7 } } OR = { tag = USA } }
+			TFE_intro_ch_1_7_on_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 7 } OR = { tag = USA } }
+			TFE_intro_pic_1_7_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 7 } OR = { tag = USA } }
+			TFE_intro_cap_1_7_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 7 } OR = { tag = USA } }
+			TFE_intro_body_1_7_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 7 } OR = { tag = USA } }
+			TFE_intro_btitle_1_7_visible = { check_variable = { TFE_intro_tab = 1 } check_variable = { TFE_intro_chapter = 7 } OR = { tag = USA } }
+			TFE_intro_chtxt_1_7_visible = { check_variable = { TFE_intro_tab = 1 } OR = { check_variable = { TFE_intro_chapter = 5 } check_variable = { TFE_intro_chapter = 6 } check_variable = { TFE_intro_chapter = 7 } } OR = { tag = USA } }
+			TFE_intro_page_1_down_visible = { check_variable = { TFE_intro_tab = 1 } OR = { check_variable = { TFE_intro_chapter = 1 } check_variable = { TFE_intro_chapter = 2 } check_variable = { TFE_intro_chapter = 3 } check_variable = { TFE_intro_chapter = 4 } } tag = USA }
+			TFE_intro_page_1_up_visible = { check_variable = { TFE_intro_tab = 1 } OR = { check_variable = { TFE_intro_chapter = 5 } check_variable = { TFE_intro_chapter = 6 } check_variable = { TFE_intro_chapter = 7 } } tag = USA }
+			TFE_intro_ch_2_1_visible = { check_variable = { TFE_intro_tab = 2 } NOT = { check_variable = { TFE_intro_chapter = 1 } } always = no }
+			TFE_intro_ch_2_1_on_visible = { check_variable = { TFE_intro_tab = 2 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_pic_2_1_visible = { check_variable = { TFE_intro_tab = 2 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_cap_2_1_visible = { check_variable = { TFE_intro_tab = 2 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_body_2_1_visible = { check_variable = { TFE_intro_tab = 2 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_btitle_2_1_visible = { check_variable = { TFE_intro_tab = 2 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_chtxt_2_1_visible = { check_variable = { TFE_intro_tab = 2 } always = no }
+			TFE_intro_ch_2_2_visible = { check_variable = { TFE_intro_tab = 2 } NOT = { check_variable = { TFE_intro_chapter = 2 } } always = no }
+			TFE_intro_ch_2_2_on_visible = { check_variable = { TFE_intro_tab = 2 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_pic_2_2_visible = { check_variable = { TFE_intro_tab = 2 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_cap_2_2_visible = { check_variable = { TFE_intro_tab = 2 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_body_2_2_visible = { check_variable = { TFE_intro_tab = 2 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_btitle_2_2_visible = { check_variable = { TFE_intro_tab = 2 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_chtxt_2_2_visible = { check_variable = { TFE_intro_tab = 2 } always = no }
+			TFE_intro_ch_2_3_visible = { check_variable = { TFE_intro_tab = 2 } NOT = { check_variable = { TFE_intro_chapter = 3 } } always = no }
+			TFE_intro_ch_2_3_on_visible = { check_variable = { TFE_intro_tab = 2 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_pic_2_3_visible = { check_variable = { TFE_intro_tab = 2 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_cap_2_3_visible = { check_variable = { TFE_intro_tab = 2 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_body_2_3_visible = { check_variable = { TFE_intro_tab = 2 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_btitle_2_3_visible = { check_variable = { TFE_intro_tab = 2 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_chtxt_2_3_visible = { check_variable = { TFE_intro_tab = 2 } always = no }
+			TFE_intro_ch_3_1_visible = { check_variable = { TFE_intro_tab = 3 } NOT = { check_variable = { TFE_intro_chapter = 1 } } always = no }
+			TFE_intro_ch_3_1_on_visible = { check_variable = { TFE_intro_tab = 3 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_pic_3_1_visible = { check_variable = { TFE_intro_tab = 3 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_cap_3_1_visible = { check_variable = { TFE_intro_tab = 3 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_body_3_1_visible = { check_variable = { TFE_intro_tab = 3 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_btitle_3_1_visible = { check_variable = { TFE_intro_tab = 3 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_chtxt_3_1_visible = { check_variable = { TFE_intro_tab = 3 } always = no }
+			TFE_intro_ch_3_2_visible = { check_variable = { TFE_intro_tab = 3 } NOT = { check_variable = { TFE_intro_chapter = 2 } } always = no }
+			TFE_intro_ch_3_2_on_visible = { check_variable = { TFE_intro_tab = 3 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_pic_3_2_visible = { check_variable = { TFE_intro_tab = 3 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_cap_3_2_visible = { check_variable = { TFE_intro_tab = 3 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_body_3_2_visible = { check_variable = { TFE_intro_tab = 3 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_btitle_3_2_visible = { check_variable = { TFE_intro_tab = 3 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_chtxt_3_2_visible = { check_variable = { TFE_intro_tab = 3 } always = no }
+			TFE_intro_ch_3_3_visible = { check_variable = { TFE_intro_tab = 3 } NOT = { check_variable = { TFE_intro_chapter = 3 } } always = no }
+			TFE_intro_ch_3_3_on_visible = { check_variable = { TFE_intro_tab = 3 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_pic_3_3_visible = { check_variable = { TFE_intro_tab = 3 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_cap_3_3_visible = { check_variable = { TFE_intro_tab = 3 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_body_3_3_visible = { check_variable = { TFE_intro_tab = 3 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_btitle_3_3_visible = { check_variable = { TFE_intro_tab = 3 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_chtxt_3_3_visible = { check_variable = { TFE_intro_tab = 3 } always = no }
+			TFE_intro_ch_4_1_visible = { check_variable = { TFE_intro_tab = 4 } NOT = { check_variable = { TFE_intro_chapter = 1 } } always = no }
+			TFE_intro_ch_4_1_on_visible = { check_variable = { TFE_intro_tab = 4 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_pic_4_1_visible = { check_variable = { TFE_intro_tab = 4 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_cap_4_1_visible = { check_variable = { TFE_intro_tab = 4 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_body_4_1_visible = { check_variable = { TFE_intro_tab = 4 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_btitle_4_1_visible = { check_variable = { TFE_intro_tab = 4 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_chtxt_4_1_visible = { check_variable = { TFE_intro_tab = 4 } always = no }
+			TFE_intro_ch_4_2_visible = { check_variable = { TFE_intro_tab = 4 } NOT = { check_variable = { TFE_intro_chapter = 2 } } always = no }
+			TFE_intro_ch_4_2_on_visible = { check_variable = { TFE_intro_tab = 4 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_pic_4_2_visible = { check_variable = { TFE_intro_tab = 4 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_cap_4_2_visible = { check_variable = { TFE_intro_tab = 4 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_body_4_2_visible = { check_variable = { TFE_intro_tab = 4 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_btitle_4_2_visible = { check_variable = { TFE_intro_tab = 4 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_chtxt_4_2_visible = { check_variable = { TFE_intro_tab = 4 } always = no }
+			TFE_intro_ch_4_3_visible = { check_variable = { TFE_intro_tab = 4 } NOT = { check_variable = { TFE_intro_chapter = 3 } } always = no }
+			TFE_intro_ch_4_3_on_visible = { check_variable = { TFE_intro_tab = 4 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_pic_4_3_visible = { check_variable = { TFE_intro_tab = 4 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_cap_4_3_visible = { check_variable = { TFE_intro_tab = 4 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_body_4_3_visible = { check_variable = { TFE_intro_tab = 4 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_btitle_4_3_visible = { check_variable = { TFE_intro_tab = 4 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_chtxt_4_3_visible = { check_variable = { TFE_intro_tab = 4 } always = no }
+			TFE_intro_ch_5_1_visible = { check_variable = { TFE_intro_tab = 5 } NOT = { check_variable = { TFE_intro_chapter = 1 } } always = no }
+			TFE_intro_ch_5_1_on_visible = { check_variable = { TFE_intro_tab = 5 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_pic_5_1_visible = { check_variable = { TFE_intro_tab = 5 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_cap_5_1_visible = { check_variable = { TFE_intro_tab = 5 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_body_5_1_visible = { check_variable = { TFE_intro_tab = 5 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_btitle_5_1_visible = { check_variable = { TFE_intro_tab = 5 } check_variable = { TFE_intro_chapter = 1 } always = no }
+			TFE_intro_chtxt_5_1_visible = { check_variable = { TFE_intro_tab = 5 } always = no }
+			TFE_intro_ch_5_2_visible = { check_variable = { TFE_intro_tab = 5 } NOT = { check_variable = { TFE_intro_chapter = 2 } } always = no }
+			TFE_intro_ch_5_2_on_visible = { check_variable = { TFE_intro_tab = 5 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_pic_5_2_visible = { check_variable = { TFE_intro_tab = 5 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_cap_5_2_visible = { check_variable = { TFE_intro_tab = 5 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_body_5_2_visible = { check_variable = { TFE_intro_tab = 5 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_btitle_5_2_visible = { check_variable = { TFE_intro_tab = 5 } check_variable = { TFE_intro_chapter = 2 } always = no }
+			TFE_intro_chtxt_5_2_visible = { check_variable = { TFE_intro_tab = 5 } always = no }
+			TFE_intro_ch_5_3_visible = { check_variable = { TFE_intro_tab = 5 } NOT = { check_variable = { TFE_intro_chapter = 3 } } always = no }
+			TFE_intro_ch_5_3_on_visible = { check_variable = { TFE_intro_tab = 5 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_pic_5_3_visible = { check_variable = { TFE_intro_tab = 5 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_cap_5_3_visible = { check_variable = { TFE_intro_tab = 5 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_body_5_3_visible = { check_variable = { TFE_intro_tab = 5 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_btitle_5_3_visible = { check_variable = { TFE_intro_tab = 5 } check_variable = { TFE_intro_chapter = 3 } always = no }
+			TFE_intro_chtxt_5_3_visible = { check_variable = { TFE_intro_tab = 5 } always = no }
+		}
+		effects = {
+			TFE_intro_tab_1_click = {
+				set_variable = { TFE_intro_tab = 1 }
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_tab_1_on_click = {
+				set_variable = { TFE_intro_tab = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_tab_2_click = {
+				set_variable = { TFE_intro_tab = 2 }
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_tab_2_on_click = {
+				set_variable = { TFE_intro_tab = 2 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_tab_3_click = {
+				set_variable = { TFE_intro_tab = 3 }
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_tab_3_on_click = {
+				set_variable = { TFE_intro_tab = 3 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_tab_4_click = {
+				set_variable = { TFE_intro_tab = 4 }
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_tab_4_on_click = {
+				set_variable = { TFE_intro_tab = 4 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_tab_5_click = {
+				set_variable = { TFE_intro_tab = 5 }
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_tab_5_on_click = {
+				set_variable = { TFE_intro_tab = 5 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_1_1_click = {
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_1_1_on_click = {
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_1_1_click = {
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_1_2_click = {
+				set_variable = { TFE_intro_chapter = 2 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_1_2_on_click = {
+				set_variable = { TFE_intro_chapter = 2 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_1_2_click = {
+				set_variable = { TFE_intro_chapter = 2 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_1_3_click = {
+				set_variable = { TFE_intro_chapter = 3 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_1_3_on_click = {
+				set_variable = { TFE_intro_chapter = 3 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_1_3_click = {
+				set_variable = { TFE_intro_chapter = 3 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_1_4_click = {
+				set_variable = { TFE_intro_chapter = 4 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_1_4_on_click = {
+				set_variable = { TFE_intro_chapter = 4 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_1_4_click = {
+				set_variable = { TFE_intro_chapter = 4 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_1_5_click = {
+				set_variable = { TFE_intro_chapter = 5 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_1_5_on_click = {
+				set_variable = { TFE_intro_chapter = 5 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_1_5_click = {
+				set_variable = { TFE_intro_chapter = 5 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_1_6_click = {
+				set_variable = { TFE_intro_chapter = 6 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_1_6_on_click = {
+				set_variable = { TFE_intro_chapter = 6 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_1_6_click = {
+				set_variable = { TFE_intro_chapter = 6 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_1_7_click = {
+				set_variable = { TFE_intro_chapter = 7 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_1_7_on_click = {
+				set_variable = { TFE_intro_chapter = 7 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_1_7_click = {
+				set_variable = { TFE_intro_chapter = 7 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_page_1_down_click = {
+				set_variable = { TFE_intro_chapter = 5 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_page_1_up_click = {
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_2_1_click = {
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_2_1_on_click = {
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_2_1_click = {
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_2_2_click = {
+				set_variable = { TFE_intro_chapter = 2 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_2_2_on_click = {
+				set_variable = { TFE_intro_chapter = 2 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_2_2_click = {
+				set_variable = { TFE_intro_chapter = 2 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_2_3_click = {
+				set_variable = { TFE_intro_chapter = 3 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_2_3_on_click = {
+				set_variable = { TFE_intro_chapter = 3 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_2_3_click = {
+				set_variable = { TFE_intro_chapter = 3 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_3_1_click = {
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_3_1_on_click = {
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_3_1_click = {
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_3_2_click = {
+				set_variable = { TFE_intro_chapter = 2 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_3_2_on_click = {
+				set_variable = { TFE_intro_chapter = 2 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_3_2_click = {
+				set_variable = { TFE_intro_chapter = 2 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_3_3_click = {
+				set_variable = { TFE_intro_chapter = 3 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_3_3_on_click = {
+				set_variable = { TFE_intro_chapter = 3 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_3_3_click = {
+				set_variable = { TFE_intro_chapter = 3 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_4_1_click = {
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_4_1_on_click = {
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_4_1_click = {
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_4_2_click = {
+				set_variable = { TFE_intro_chapter = 2 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_4_2_on_click = {
+				set_variable = { TFE_intro_chapter = 2 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_4_2_click = {
+				set_variable = { TFE_intro_chapter = 2 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_4_3_click = {
+				set_variable = { TFE_intro_chapter = 3 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_4_3_on_click = {
+				set_variable = { TFE_intro_chapter = 3 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_4_3_click = {
+				set_variable = { TFE_intro_chapter = 3 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_5_1_click = {
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_5_1_on_click = {
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_5_1_click = {
+				set_variable = { TFE_intro_chapter = 1 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_5_2_click = {
+				set_variable = { TFE_intro_chapter = 2 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_5_2_on_click = {
+				set_variable = { TFE_intro_chapter = 2 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_5_2_click = {
+				set_variable = { TFE_intro_chapter = 2 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_5_3_click = {
+				set_variable = { TFE_intro_chapter = 3 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_ch_5_3_on_click = {
+				set_variable = { TFE_intro_chapter = 3 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_chtxt_5_3_click = {
+				set_variable = { TFE_intro_chapter = 3 }
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+			TFE_intro_continue_click = {
+				set_country_flag = TFE_introduction_over
+				add_to_variable = { TFE_intro_dirty = 1 }
+			}
+		}
+		properties = {
+			TFE_intro_pic_1_1 = { image = "[TFE_intro_pic_1_1_loc]" }
+			TFE_intro_pic_1_2 = { image = "[TFE_intro_pic_1_2_loc]" }
+			TFE_intro_pic_1_3 = { image = "[TFE_intro_pic_1_3_loc]" }
+			TFE_intro_pic_1_4 = { image = "[TFE_intro_pic_1_4_loc]" }
+			TFE_intro_pic_1_5 = { image = "[TFE_intro_pic_1_5_loc]" }
+			TFE_intro_pic_1_6 = { image = "[TFE_intro_pic_1_6_loc]" }
+			TFE_intro_pic_1_7 = { image = "[TFE_intro_pic_1_7_loc]" }
+			TFE_intro_pic_2_1 = { image = "[TFE_intro_pic_2_1_loc]" }
+			TFE_intro_pic_2_2 = { image = "[TFE_intro_pic_2_2_loc]" }
+			TFE_intro_pic_2_3 = { image = "[TFE_intro_pic_2_3_loc]" }
+			TFE_intro_pic_3_1 = { image = "[TFE_intro_pic_3_1_loc]" }
+			TFE_intro_pic_3_2 = { image = "[TFE_intro_pic_3_2_loc]" }
+			TFE_intro_pic_3_3 = { image = "[TFE_intro_pic_3_3_loc]" }
+			TFE_intro_pic_4_1 = { image = "[TFE_intro_pic_4_1_loc]" }
+			TFE_intro_pic_4_2 = { image = "[TFE_intro_pic_4_2_loc]" }
+			TFE_intro_pic_4_3 = { image = "[TFE_intro_pic_4_3_loc]" }
+			TFE_intro_pic_5_1 = { image = "[TFE_intro_pic_5_1_loc]" }
+			TFE_intro_pic_5_2 = { image = "[TFE_intro_pic_5_2_loc]" }
+			TFE_intro_pic_5_3 = { image = "[TFE_intro_pic_5_3_loc]" }
+		}
+	}
+}

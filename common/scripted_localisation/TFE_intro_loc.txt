@@ -1,0 +1,714 @@
+defined_text = {
+	name = TFE_intro_ch_1_1_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_ch_1_1"
+	}
+	text = {
+		trigger = { tag = AUS }
+		localization_key = "TFE_title_loc_AUS"
+	}
+	text = {
+		trigger = { tag = POL }
+		localization_key = "TFE_title_loc_POL"
+	}
+	text = {
+		trigger = { tag = SPR }
+		localization_key = "TFE_title_loc_SPR"
+	}
+	text = {
+		trigger = { tag = CSA }
+		localization_key = "TFE_title_loc_CSA"
+	}
+	text = {
+		trigger = { tag = SOV }
+		localization_key = "TFE_title_loc_SOV"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_1_1_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_btitle_1_1"
+	}
+	text = {
+		trigger = { tag = AUS }
+		localization_key = "TFE_title_loc_AUS"
+	}
+	text = {
+		trigger = { tag = POL }
+		localization_key = "TFE_title_loc_POL"
+	}
+	text = {
+		trigger = { tag = SPR }
+		localization_key = "TFE_title_loc_SPR"
+	}
+	text = {
+		trigger = { tag = CSA }
+		localization_key = "TFE_title_loc_CSA"
+	}
+	text = {
+		trigger = { tag = SOV }
+		localization_key = "TFE_title_loc_SOV"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_1_1_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_body_1_1"
+	}
+	text = {
+		trigger = { tag = AUS }
+		localization_key = "TVE_desc_loc_AUS"
+	}
+	text = {
+		trigger = { tag = POL }
+		localization_key = "TVE_desc_loc_POL"
+	}
+	text = {
+		trigger = { tag = SPR }
+		localization_key = "TVE_desc_loc_SPR"
+	}
+	text = {
+		trigger = { tag = CSA }
+		localization_key = "TFE_desc_loc_CSA"
+	}
+	text = {
+		trigger = { tag = SOV }
+		localization_key = "TFE_desc_loc_SOV"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_1_1_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_1_1_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_1_2_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_ch_1_2"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_1_2_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_btitle_1_2"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_1_2_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_body_1_2"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_1_2_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_1_2_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_1_3_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_ch_1_3"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_1_3_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_btitle_1_3"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_1_3_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_body_1_3"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_1_3_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_1_3_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_1_4_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_ch_1_4"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_1_4_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_btitle_1_4"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_1_4_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_body_1_4"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_1_4_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_1_4_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_1_5_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_ch_1_5"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_1_5_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_btitle_1_5"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_1_5_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_body_1_5"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_1_5_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_1_5_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_1_6_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_ch_1_6"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_1_6_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_btitle_1_6"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_1_6_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_body_1_6"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_1_6_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_1_6_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_1_7_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_ch_1_7"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_1_7_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_btitle_1_7"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_1_7_loc
+	text = {
+		trigger = { tag = USA }
+		localization_key = "TFE_intro_USA_body_1_7"
+	}
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_1_7_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_1_7_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_2_1_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_2_1_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_2_1_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_2_1_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_2_1_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_2_2_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_2_2_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_2_2_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_2_2_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_2_2_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_2_3_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_2_3_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_2_3_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_2_3_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_2_3_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_3_1_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_3_1_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_3_1_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_3_1_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_3_1_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_3_2_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_3_2_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_3_2_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_3_2_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_3_2_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_3_3_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_3_3_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_3_3_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_3_3_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_3_3_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_4_1_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_4_1_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_4_1_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_4_1_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_4_1_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_4_2_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_4_2_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_4_2_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_4_2_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_4_2_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_4_3_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_4_3_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_4_3_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_4_3_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_4_3_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_5_1_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_5_1_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_5_1_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_5_1_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_5_1_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_5_2_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_5_2_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_5_2_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_5_2_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_5_2_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}
+defined_text = {
+	name = TFE_intro_ch_5_3_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_btitle_5_3_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_body_5_3_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_cap_5_3_loc
+	text = {
+		localization_key = ""
+	}
+}
+defined_text = {
+	name = TFE_intro_pic_5_3_loc
+	text = {
+		localization_key = "GFX_TFE_intro_empty"
+	}
+}

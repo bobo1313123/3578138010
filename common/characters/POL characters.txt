@@ -93,6 +93,25 @@ characters = {
 			traits = { POL_unyielding_national_hero }
 		}
 	}
+	#元帅
+	#瓦茨瓦夫·斯塔切维奇
+	POL_Waclaw_Stachiewicz = {
+		name = POL_Waclaw_Stachiewicz
+		portraits = {
+            army = {
+                large = GFX_POL_Waclaw_Stachiewicz_large
+			}
+		}
+		field_marshal = {
+			desc = POL_Waclaw_Stachiewicz_desc
+			traits = { career_officer infantry_officer skilled_staffer organizer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 6
+			logistics_skill = 3
+		}
+	}
 	#上将
 	#博列斯瓦夫·维尼亚瓦-德乌戈佐夫斯基
 	POL_Narcyz_Witczak_Witaczynski = {
@@ -107,11 +126,11 @@ characters = {
 		}
 		corps_commander = {
             desc = POL_Narcyz_Witczak_Witaczynski_desc
-            skill = 2
-			attack_skill = 2
-			defense_skill = 3
-			planning_skill = 2
-			logistics_skill = 2
+            skill = 4
+			attack_skill = 4
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 3
             traits = {
                 cavalry_officer
 				politically_connected
@@ -128,10 +147,10 @@ characters = {
 		}
 		corps_commander = {
             desc = POL_Antoni_Szylling_desc
-            skill = 3
+            skill = 4
 			attack_skill = 3
 			defense_skill = 4
-			planning_skill = 4
+			planning_skill = 6
 			logistics_skill = 2
             traits = {
                 hill_fighter
@@ -152,11 +171,29 @@ characters = {
 		corps_commander = {
 			desc = POL_Henryk_Dobrzanski_desc
 			traits = { trait_reckless cavalry_officer trickster }
-			skill = 2
+			skill = 3
 			attack_skill = 3
-			defense_skill = 1
-			planning_skill = 1
-			logistics_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	#塔德乌什·皮斯科尔
+	POL_Tadeusz_Piskor = {
+		name = POL_Tadeusz_Piskor
+		portraits = {
+            army = {
+                large = GFX_POL_Tadeusz_Piskor_large
+			}
+		}
+		corps_commander = {
+			desc = POL_Tadeusz_Piskor_desc
+			traits = { career_officer infantry_officer politically_connected skilled_staffer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 4
 		}
 	}
 }

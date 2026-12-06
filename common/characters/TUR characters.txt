@@ -1,4 +1,18 @@
-characters={
+characters = {
+	#领导人
+	#阿卜杜勒·迈吉德二世
+	TUR_II_Abdvlmecid = {
+		name = TUR_II_Abdvlmecid
+		portraits = {
+			civilian={
+				large = GFX_TUR_II_Abdvlmecid_large
+			}
+		}
+		country_leader={
+			ideology=progressivism_small
+			traits={ }
+		}
+	}
 	TUR_mustafa_kemal_ataturk={
 		instance = {
 			allowed = {
@@ -40,22 +54,7 @@ characters={
 			}
 		}
 	}
-	II.Abdvlmecid={
-		name=II.Abdvlmecid
-		portraits={
-			civilian={
-				large=GFX_II_Abdvlmecid
-			}
-		}
-		
-		country_leader={
-			ideology=progressivism_small
-			traits={ }
-			expire="1965.1.1.1"
-			id=-1
-		}
-		
-	}
+	
 
 	TUR_sefik_husnu={
 		instance = {

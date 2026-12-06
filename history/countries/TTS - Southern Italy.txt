@@ -3,6 +3,7 @@ oob = "TTS_1935"
 set_stability = 0.42
 set_war_support = 0.48
 starting_train_buffer = 1
+set_fuel_ratio = 0.9
 load_focus_tree = generic_focus
 set_research_slots = 3
 

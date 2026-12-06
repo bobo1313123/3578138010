@@ -14,6 +14,12 @@ spriteTypes = {
 		name = "GFX_ENT_Ungern_Sternberg_large"
 		texturefile = "gfx/leaders/ENT/ENT_Ungern_Sternberg.dds"
 	}
+	#奥斯曼帝国
+	#领导人
+	spriteType = {
+		name = "GFX_TUR_II_Abdvlmecid_large"
+		texturefile = "gfx/leaders/TUR/TUR_II_Abdvlmecid.png"
+	}
 	#伊拉克
 	spriteType = {
 		name = "GFX_IRQ_Bakr_Sidqi_large"
@@ -643,10 +649,7 @@ spriteTypes = {
 		name = "GFX_TUR_Mustafa_Kemal_Ataturk"
 		texturefile = "gfx/leaders/TUR/TUR_Mustafa_Kemal_Ataturk.dds"
 	}
-	spriteType = {
-		name = "GFX_II_Abdvlmecid"
-		texturefile = "gfx/leaders/TUR/II_Abdvlmecid.png"
-	}
+	
 	spriteType = {
 		name = "GFX_USA_George_William_Norris"
 		texturefile = "gfx/leaders/USA/USA_George_William_Norris.dds"

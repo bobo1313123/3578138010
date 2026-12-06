@@ -208,5 +208,93 @@ focus_tree={
 		}
 	}
 	#联合人民党派系
-
+	focus = {
+		id = POL_Unite_Peoples_Party
+		icon = GFX_goal_POL_Unite_Peoples_Party
+		prerequisite = { focus = POL_Lobbying_onlookers }
+		relative_position_id = POL_refuse_to_compromise
+		cost = 2
+		x = 0
+		y = 2
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			custom_effect_tooltip = Democracy_add_to_coalition
+			hidden_effect = {
+				POL = {
+					set_temp_variable = { coalition_partner_var = token:Democracy }
+					add_to_coalition = yes
+				}
+				add_to_variable = {
+					var = POL_weekly_manpower
+					value = 45
+				}
+				add_to_variable = {
+					var = POL_monthly_population
+					value = 0.07
+				}
+				add_to_variable = {
+					var = POL_political_power_cost
+					value = -0.05
+				}
+				add_to_variable = {
+					var = POL_mobilization_laws_cost_factor
+					value = -0.10
+				}
+				add_to_variable = {
+					var = POL_trade_laws_cost_factor
+					value = -0.10
+				}
+				add_to_variable = {
+					var = POL_economy_cost_factor
+					value = -0.10
+				}
+			}
+			add_popularity = {
+				ideology = Progressivism
+				popularity = 0.05
+			}
+			add_political_power = 45
+			add_stability = -0.10
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = POL_Street_brawl_template
+					add_idea = POL_Unite_Peoples_Party_idea
+				}
+				swap_ideas = {
+					remove_idea = POL_Sejm_panic_template
+					add_idea = POL_Unite_Peoples_Party_idea_2
+				}
+			}
+		}
+	}
+	#认同部分诉求…
+	focus = {
+		id = POL_Agree_with_some_of_demands
+		icon = GFX_goal_POL_Agree_with_some_of_demands
+		prerequisite = { focus = POL_Lobbying_onlookers focus = POL_Disperse_protesters }
+		relative_position_id = POL_refuse_to_compromise
+		mutually_exclusive = { focus = POL_Fortifying_Piekna_Street }
+		cost = 2
+		x = 2
+		y = 2
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			
+		}
+	}
+	#在皮克纳街设防
+	focus = {
+		id = POL_Fortifying_Piekna_Street
+		icon = GFX_goal_POL_Fortifying_Piekna_Street
+		prerequisite = { focus = POL_Disperse_protesters }
+		relative_position_id = POL_refuse_to_compromise
+		mutually_exclusive = { focus = POL_Agree_with_some_of_demands }
+		cost = 2
+		x = 6
+		y = 2
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			
+		}
+	}
 }

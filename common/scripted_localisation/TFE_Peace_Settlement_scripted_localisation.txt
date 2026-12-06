@@ -32,7 +32,19 @@ defined_text = {
 				tag = RAS
 			}
 		}
-		localization_key = TFR_PEACE_POPUP_FLAVOR_HYD_RAS
+		localization_key = TFE_PEACE_POPUP_FLAVOR_HYD_RAS
+	}
+	name = GetFlavor
+	text = {
+		trigger = {
+			event_target:winning_country = {
+				tag = HYD
+			}
+			event_target:losing_country = {
+				tag = KOL
+			}
+		}
+		localization_key = TFE_PEACE_POPUP_FLAVOR_HYD_KOL
 	}
 	text = {
 		trigger = {
@@ -43,7 +55,7 @@ defined_text = {
 				tag = TTS
 			}
 		}
-		localization_key = TFR_PEACE_POPUP_FLAVOR_LBV_TTS
+		localization_key = TFE_PEACE_POPUP_FLAVOR_LBV_TTS
 	}
 	text = {
 		trigger = {
@@ -54,7 +66,7 @@ defined_text = {
 				tag = ITA
 			}
 		}
-		localization_key = TFR_PEACE_POPUP_FLAVOR_LBV_ITA
+		localization_key = TFE_PEACE_POPUP_FLAVOR_LBV_ITA
 	}
 	text = {
 		localization_key = TFE_PEACE_POPUP_FLAVOR_DEFAULT

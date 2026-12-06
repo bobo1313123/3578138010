@@ -15,6 +15,14 @@ country_event = {
 				target = RAS
 				type = civil_war
 			}
+			declare_war_on = {
+				target = KOL
+				type = civil_war
+			}
+			declare_war_on = {
+				target = MYS
+				type = civil_war
+			}
 		}
 	}
 }

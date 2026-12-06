@@ -70,6 +70,16 @@ ideas = {
 				political_power_cost = -0.1
 			}
 		}
+		POL_Unite_Peoples_Party_idea_2 = {
+			name = POL_Sejm_panic_dynamic
+			allowed = { tag = POL }
+			modifier = {
+				political_power_cost = -0.05
+				mobilization_laws_cost_factor = -0.10
+				trade_laws_cost_factor = -0.10
+				economy_cost_factor = -0.10
+			}
+		}
 		#街头斗殴
 		POL_Street_brawl_template = {
 			name = POL_Street_brawl_dynamic
@@ -93,6 +103,14 @@ ideas = {
 				industrial_capacity_factory = 0.05
 				industrial_capacity_dockyard = 0.05
 				production_speed_buildings_factor = 0.08
+			}
+		}
+		POL_Unite_Peoples_Party_idea = {
+			name = POL_Street_brawl_dynamic
+			allowed = { tag = POL }
+			modifier = {
+				weekly_manpower = 45
+				monthly_population = 0.07
 			}
 		}
 		#腐烂生蛆的血肉长城

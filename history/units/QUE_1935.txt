@@ -1,0 +1,160 @@
+division_template = {#四步兵营
+	name = "Quebec Infantry"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	priority = 1
+}
+division_template = {#四民兵营
+	name = "Quebec Militia"
+	role = militias
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 1 y = 0 }
+		militia = { x = 1 y = 1 }
+	}
+	priority = 1
+}
+
+units = {
+	division = {
+		name = "第1魁北克步兵团"
+		location = 7810
+		division_template = "Quebec Infantry"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第2魁北克步兵团"
+		location = 7683
+		division_template = "Quebec Infantry"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第3魁北克步兵团"
+		location = 7807
+		division_template = "Quebec Infantry"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第4魁北克步兵团"
+		location = 1657
+		division_template = "Quebec Infantry"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第5魁北克步兵团"
+		location = 4666
+		division_template = "Quebec Infantry"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第6魁北克步兵团"
+		location = 1657
+		division_template = "Quebec Infantry"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第7魁北克步兵团"
+		location = 983
+		division_template = "Quebec Infantry"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第8魁北克步兵团"
+		location = 3911
+		division_template = "Quebec Infantry"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第9魁北克步兵团"
+		location = 10249
+		division_template = "Quebec Infantry"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第10魁北克步兵团"
+		location = 4345
+		division_template = "Quebec Infantry"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第11魁北克步兵团"
+		location = 12149
+		division_template = "Quebec Infantry"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第1魁北克民兵团"
+		location = 10715
+		division_template = "Quebec Militia"
+		start_experience_factor = 0.0
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "第2魁北克民兵团"
+		location = 12600
+		division_template = "Quebec Militia"
+		start_experience_factor = 0.0
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "第3魁北克民兵团"
+		location = 4666
+		division_template = "Quebec Militia"
+		start_experience_factor = 0.0
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "第4魁北克民兵团"
+		location = 12276
+		division_template = "Quebec Militia"
+		start_experience_factor = 0.0
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "第5魁北克民兵团"
+		location = 7291
+		division_template = "Quebec Militia"
+		start_experience_factor = 0.0
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+}
+
+instant_effect = {
+	add_equipment_to_stockpile = {
+		type = train_equipment
+		amount = 30
+		producer = QUE
+	}
+}

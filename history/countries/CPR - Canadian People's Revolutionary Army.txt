@@ -1,0 +1,47 @@
+capital = 465 
+set_stability = 0.55
+set_war_support = 0.70
+set_research_slots = 3
+set_convoys = 20
+starting_train_buffer = 1
+set_fuel_ratio = 0.9
+
+
+set_technology = {
+	infantry_weapons = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_recon = 1
+	tech_trucks = 1
+	gw_artillery = 1
+	basic_train = 1
+}
+
+
+add_ideas = {
+	CPR_russian_revolution_experience
+	CPR_red_army_spirit
+}
+
+
+recruit_character = CPR_Leon_Trotsky #列夫·托洛茨基
+
+set_politics = {
+	ruling_party = communism
+	last_election = "1935.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	Communism = 62
+	Socialism = 14
+	Progressivism = 6
+	Liberalism = 4
+	Democracy = 2
+	Conservatism = 3
+	Authoritarianism = 2
+	tttt = 4
+	fascism = 0
+	nazism = 0
+}

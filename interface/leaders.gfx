@@ -220,6 +220,11 @@ spriteTypes = {
 		name = "GFX_POL_Edward_Rydz_Smigly_large"
 		texturefile = "gfx/leaders/POL/POL_Edward_Rydz_Smigly.png"
 	}
+	#元帅
+	spriteType = {
+		name = "GFX_POL_Waclaw_Stachiewicz_large"
+		texturefile = "gfx/leaders/POL/POL_Waclaw_Stachiewicz.png"
+	}
 	#上将
 	spriteType = {
 		name = "GFX_POL_Antoni_Szylling_large"
@@ -232,6 +237,10 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_POL_Henryk_Dobrzanski_large"
 		texturefile = "gfx/leaders/POL/POL_Henryk_Dobrzanski.png"
+	}
+	spriteType = {
+		name = "GFX_POL_Tadeusz_Piskor_large"
+		texturefile = "gfx/leaders/POL/POL_Tadeusz_Piskor.png"
 	}
 	#白俄罗斯
 	#领导人

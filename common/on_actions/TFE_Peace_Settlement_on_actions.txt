@@ -115,13 +115,17 @@ on_actions = {
 					set_global_flag = skip_default_capitulation
 				}
 				if = {
-					#海德拉巴战胜马德拉斯
+					#海德拉巴战胜南印度各邦
 					limit = {
 						FROM = {
 							original_tag = HYD
 						}
 						ROOT = {
-							original_tag = RAS
+							OR = {
+								original_tag = RAS
+								original_tag = KOL
+								original_tag = MYS
+							}
 						}
 					}
 					FROM = {
@@ -158,8 +162,20 @@ on_actions = {
 							limit = {
 								original_tag = RAS
 							}
+							set_cosmetic_tag = HYD_Madras_State
 						}
-						set_cosmetic_tag = HYD_Madras_State
+						if = {
+							limit = {
+								original_tag = KOL
+							}
+							set_cosmetic_tag = HYD_Bombay_State
+						}
+						if = {
+							limit = {
+								original_tag = MYS
+							}
+							set_cosmetic_tag = HYD_Mysore_State
+						}
 					}
 					set_global_flag = skip_default_capitulation
 				}

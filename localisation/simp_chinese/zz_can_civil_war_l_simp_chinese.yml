@@ -1,0 +1,35 @@
+﻿l_simp_chinese:
+
+ QUE_Authoritarianism:0 "英属魁北克国民自治国"
+ QUE_Authoritarianism_DEF:0 "英属魁北克国民自治国"
+ QUE_Authoritarianism_ADJ:0 "魁北克"
+ CAN_Liberalism:0 "加拿大国民政府"
+ CAN_Liberalism_DEF:0 "加拿大国民政府"
+ CAN_Liberalism_ADJ:0 "加拿大"
+ CPR:0 "加拿大人民革命军"
+ CPR_DEF:0 "加拿大人民革命军"
+ CPR_ADJ:0 "加拿大"
+ CPR_communism:0 "加拿大人民革命军"
+ CPR_communism_DEF:0 "加拿大人民革命军"
+ CPR_communism_ADJ:0 "加拿大"
+
+ QUE_Authoritarianism_party:0 "加拿大自治委员会-保守派"
+ QUE_Authoritarianism_party_long:0 "加拿大自治委员会-保守派"
+ CAN_Liberalism_party:0 "加拿大自由联盟"
+ CAN_Liberalism_party_long:0 "加拿大自由联盟"
+ CPR_communism_party:0 "人民革命委员会"
+ CPR_communism_party_long:0 "人民革命委员会"
+
+
+ CAN_maple_and_sword:0 "枫叶与利剑"
+ CAN_maple_and_sword_desc:0 ""
+ CAN_state_of_war:0 "战争状态"
+ CAN_state_of_war_desc:0 ""
+ CPR_russian_revolution_experience:0 "俄国革命的经验"
+ CPR_russian_revolution_experience_desc:0 ""
+ CPR_red_army_spirit:0 "红军精神"
+ CPR_red_army_spirit_desc:0 ""
+
+ QUE_John_Diefenbaker:0 "约翰·迪芬贝克"
+ CPR_Leon_Trotsky:0 "列夫·托洛茨基"
+ NFL_George_VI:0 "乔治六世"

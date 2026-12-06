@@ -1,0 +1,42 @@
+characters = {
+	QUE_John_Diefenbaker = {
+		name = QUE_John_Diefenbaker
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_04
+			}
+		}
+		country_leader = {
+			ideology = military_junta_authoritarianism
+			traits = { }
+		}
+	}
+
+	CPR_Leon_Trotsky = {
+		name = CPR_Leon_Trotsky
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_04
+			}
+		}
+		country_leader = {
+			ideology = revolutionary_syndicalism
+			traits = { }
+		}
+	}
+
+	NFL_George_VI = {
+		name = NFL_George_VI
+		portraits = {
+			civilian = {
+				large = GFX_ENG_George_VI
+			}
+		}
+		country_leader = {
+			ideology = crown_dominion
+			traits = { George_V_traits }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+}

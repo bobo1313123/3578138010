@@ -1,0 +1,144 @@
+division_template = {#四步兵营
+	name = "Revolutionary Infantry"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	priority = 1
+}
+division_template = {#四民兵营
+	name = "Workers Militia"
+	role = militias
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 1 y = 0 }
+		militia = { x = 1 y = 1 }
+	}
+	priority = 1
+}
+
+units = {
+	division = {
+		name = "第1革命步兵团"
+		location = 4872
+		division_template = "Revolutionary Infantry"
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第2革命步兵团"
+		location = 5119
+		division_template = "Revolutionary Infantry"
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第1工人赤卫队"
+		location = 12688
+		division_template = "Workers Militia"
+		start_experience_factor = 0.05
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "第3革命步兵团"
+		location = 4218
+		division_template = "Revolutionary Infantry"
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第2工人赤卫队"
+		location = 4426
+		division_template = "Workers Militia"
+		start_experience_factor = 0.05
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "第4革命步兵团"
+		location = 12636
+		division_template = "Revolutionary Infantry"
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第3工人赤卫队"
+		location = 1848
+		division_template = "Workers Militia"
+		start_experience_factor = 0.05
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "第5革命步兵团"
+		location = 1873
+		division_template = "Revolutionary Infantry"
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第4工人赤卫队"
+		location = 4872
+		division_template = "Workers Militia"
+		start_experience_factor = 0.05
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "第6革命步兵团"
+		location = 5119
+		division_template = "Revolutionary Infantry"
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第5工人赤卫队"
+		location = 12688
+		division_template = "Workers Militia"
+		start_experience_factor = 0.05
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "第7革命步兵团"
+		location = 4218
+		division_template = "Revolutionary Infantry"
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第6工人赤卫队"
+		location = 4426
+		division_template = "Workers Militia"
+		start_experience_factor = 0.05
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+	division = {
+		name = "第8革命步兵团"
+		location = 12636
+		division_template = "Revolutionary Infantry"
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "第11革命步兵团"
+		location = 12636
+		division_template = "Revolutionary Infantry"
+		start_experience_factor = 0.25
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+}

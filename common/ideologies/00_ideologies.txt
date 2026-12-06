@@ -7,6 +7,10 @@ ideologies = {
 
 			anarchist_communism = {
 			}
+
+			revolutionary_syndicalism = {
+			}
+			
 		}
 
 		dynamic_faction_names = {

@@ -1,5 +1,5 @@
 division_template = {#9 步兵 + 1 炮兵
-	name = "Colonial Infantry"
+	name = "Newfoundland Regiment"
 	division_names_group = ENG_INF_01
 	regiments = {
 		infantry = { x = 0 y = 0 }
@@ -13,9 +13,22 @@ division_template = {#9 步兵 + 1 炮兵
 		infantry = { x = 2 y = 2 }
 		artillery_brigade = { x = 3 y = 0 }
 	}
+	priority = 1
+}
+division_template = {#4 步兵营
+	name = "Coastal Defence"
+	division_names_group = ENG_INF_01
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	priority = 1
 }
 division_template = {#4 民兵营
-	name = "National Guard"
+	name = "Home Defence Force"
+	role = militias
 	division_names_group = ENG_INF_01
 	regiments = {
 		militia = { x = 0 y = 0 }
@@ -23,47 +36,56 @@ division_template = {#4 民兵营
 		militia = { x = 1 y = 0 }
 		militia = { x = 1 y = 1 }
 	}
+	priority = 1
 }
 
 units = {
 	division = {
-		name = "1st 英国殖民军"
+		name = "1st 纽芬兰军团"
+		location = 12505
+		division_template = "Newfoundland Regiment"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		start_manpower_factor = 0.9
+	}
+	division = {
+		name = "1st 海岸守备队"
+		location = 12505
+		division_template = "Coastal Defence"
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.5
+		start_manpower_factor = 0.4
+	}
+	division = {
+		name = "2nd 海岸守备队"
 		location = 7788
-		division_template = "Colonial Infantry"
-		start_experience_factor = 0.1
+		division_template = "Coastal Defence"
+		start_experience_factor = 0.05
+		start_equipment_factor = 0.5
+		start_manpower_factor = 0.4
+	}
+	division = {
+		name = "1st 本土防卫队"
+		location = 7788
+		division_template = "Home Defence Force"
+		start_experience_factor = 0.0
 		start_equipment_factor = 0.5
 		start_manpower_factor = 0.5
 	}
 	division = {
-		name = "2nd 英国殖民军"
-		location = 7788
-		division_template = "Colonial Infantry"
-		start_experience_factor = 0.1
+		name = "2nd 本土防卫队"
+		location = 12505
+		division_template = "Home Defence Force"
+		start_experience_factor = 0.0
 		start_equipment_factor = 0.5
 		start_manpower_factor = 0.5
 	}
-	division = {
-		name = "1st 国民警卫队民兵"
-		location = 7788
-		division_template = "National Guard"
-		start_experience_factor = 0.0
-		start_equipment_factor = 0.4
-		start_manpower_factor = 0.3
-	}
-	division = {
-		name = "2nd 国民警卫队民兵"
-		location = 7788
-		division_template = "National Guard"
-		start_experience_factor = 0.0
-		start_equipment_factor = 0.4
-		start_manpower_factor = 0.3
-	}
-	division = {
-		name = "3rd 国民警卫队民兵"
-		location = 7788
-		division_template = "National Guard"
-		start_experience_factor = 0.0
-		start_equipment_factor = 0.4
-		start_manpower_factor = 0.3
+}
+
+instant_effect = {
+	add_equipment_to_stockpile = {
+		type = train_equipment
+		amount = 10
+		producer = NFL
 	}
 }

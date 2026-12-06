@@ -1,0 +1,39 @@
+add_namespace = TFE_CAN_NEWS
+news_event = {
+	#immediate = {log = "[GetDateText]: [Root.GetName]: event germany_news.1"}
+	id = TFE_CAN_NEWS.1
+	title = TFE_CAN_NEWS.1.t
+	desc = TFE_CAN_NEWS.1.d
+	picture = GFX_msln
+	is_triggered_only = yes
+
+	option = {
+		name = TFE_CAN_NEWS.1.a
+	}
+}
+news_event = {
+	#immediate = {log = "[GetDateText]: [Root.GetName]: event germany_news.1"}
+	id = TFE_CAN_NEWS.2
+	title = TFE_CAN_NEWS.2.t
+	desc = TFE_CAN_NEWS.2.d
+	picture = GFX_msln
+	is_triggered_only = yes
+
+	option = {
+		name = TFE_CAN_NEWS.2.a
+		
+	}
+}
+news_event = {
+	#immediate = {log = "[GetDateText]: [Root.GetName]: event germany_news.1"}
+	id = TFE_CAN_NEWS.3
+	title = TFE_CAN_NEWS.3.t
+	desc = TFE_CAN_NEWS.3.d
+	picture = GFX_msln
+	is_triggered_only = yes
+
+	option = {
+		name = TFE_CAN_NEWS.3.a
+	}
+}
+

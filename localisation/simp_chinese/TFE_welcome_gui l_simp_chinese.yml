@@ -1,14 +1,4 @@
 ﻿l_simp_chinese:
- #welcome_close_text: "[TFE_welcome_close_loc]"#在common\scripted_localisation\normal_scripted_loc.txt改某个国家的专属
- welcome_close_text:"出发!"
- welcome_close_text_desc: "§2如此少数英雄竟能挽救芸芸众生§!"
- TFE_countries_title: "国家介绍"
- TFE_rule_title: "历史背景"
- TFE_rule_title_3: "游戏机制"
- TFE_introduction_title: "[ROOT.GetName]"
- TFE_introduction_title_1: "§b[TFE_title_loc]"
- TFE_rule_text: "游戏机制"
- TFE_introduction_desc: "[TVE_desc_loc]"
  
 
 

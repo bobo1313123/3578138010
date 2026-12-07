@@ -26,6 +26,11 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/LBV/Protracted_civilwar_desc.png"
 		legacy_lazy_load = no
 	}
+	#太平洋通用民族精神
+	spriteType = {
+		name = "GFX_idea_Pacific_Treaty"
+		texturefile = "gfx/interface/ideas/AST/Pacific_Treaty.png"
+	}
 	#中国民族精神
 
 	#伦敦股殇
@@ -322,6 +327,22 @@ spriteTypes = {
 		name = "GFX_idea_Autonomy_Dilemma_desc"
 		texturefile = "gfx/interface/ideas/SPR/Autonomy_Dilemma_desc.png"
 		legacy_lazy_load = no
+	}
+	#澳大利亚民族精神
+	#黄金，钢铁和羊毛
+	spriteType = {
+		name = "GFX_idea_gold_steel_and_wool"
+		texturefile = "gfx/interface/ideas/AST/gold_steel_and_wool.png"
+	}
+	#澳新军团
+	spriteType = {
+		name = "GFX_idea_anzac"
+		texturefile = "gfx/interface/ideas/AST/anzac.png"
+	}
+	#帝国的馈赠
+	spriteType = {
+		name = "GFX_idea_gift_of_the_empire"
+		texturefile = "gfx/interface/ideas/AST/gift_of_the_empire.png"
 	}
 	#波兰民族精神
 	#瑟姆恐慌

@@ -1,0 +1,18 @@
+characters={
+	#领导人
+	#艾萨克·阿尔弗雷德·艾萨克斯
+	AST_Isaac_Alfred_Isaacs = {
+		name = AST_Isaac_Alfred_Isaacs
+		portraits = {
+			civilian = {
+				large = GFX_AST_Isaac_Alfred_Isaacs_large
+			}
+		}
+		country_leader = {
+			desc = AST_Isaac_Alfred_Isaacs_desc
+			ideology = democracy_small
+			traits = { }
+		}
+	}
+}
+

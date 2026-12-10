@@ -43,7 +43,7 @@ focus_tree={
 		}
 		x = 0
 		y = 1
-		cost = 3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -51,7 +51,7 @@ focus_tree={
 		}
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = { 
-			add_political_power = 50
+			add_political_power = 30
 			country_event = { id = tfe_usa_focus.2 days = 3 }
 		}
 	}
@@ -142,6 +142,7 @@ focus_tree={
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		completion_reward = { 
 			add_ideas = USA_Road_to_Democratic_Reform
+			unlock_decision_tooltip = USA_Initiate_anti_corruption_investigation
 		}
 	}
 	#州权归位
@@ -151,9 +152,9 @@ focus_tree={
 		relative_position_id = USA_Society_Mending_and_Tearing
 		prerequisite = { focus = USA_Uphold_Republican_Traditions }
 		prerequisite = { focus = USA_Society_Mending_and_Tearing }
-		x = -2
-		y = 1
-		cost = 2.2
+		x = -1.9
+		y = 1.1
+		cost = 1
 		ai_will_do = { 
 			base = 1
 		}
@@ -191,7 +192,7 @@ focus_tree={
 		prerequisite = { focus = USA_Rectify_the_Chaos }
 		x = -3
 		y = 1
-		cost = 3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -200,7 +201,11 @@ focus_tree={
 		}
 		search_filters = {}
 		completion_reward = { 
-			
+			add_popularity = {ideology = communism popularity = -0.05}
+			add_popularity = {ideology = Socialism popularity = -0.05}
+			add_popularity = {ideology = fascism popularity = -0.05}
+			add_popularity = {ideology = nazism popularity = -0.05}
+			add_stability = -0.05
 		}
 	}
 	#放松政治管控
@@ -211,7 +216,7 @@ focus_tree={
 		prerequisite = { focus = USA_Rectify_the_Chaos }
 		x = 0
 		y = 1
-		cost = 3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -219,7 +224,11 @@ focus_tree={
 		}
 		search_filters = {}
 		completion_reward = { 
-			
+			add_popularity = {ideology = communism popularity = 0.03}
+			add_popularity = {ideology = Socialism popularity = 0.03}
+			add_popularity = {ideology = fascism popularity = 0.03}
+			add_popularity = {ideology = nazism popularity = 0.03}
+			add_stability = 0.06
 		}
 	}
 	#铭记分裂之耻
@@ -228,9 +237,9 @@ focus_tree={
 		icon = GFX_goal_USA_Remember_the_Scars_of_Division
 		relative_position_id = USA_State_powers_restored
 		prerequisite = { focus = USA_State_powers_restored }
-		x = 0
-		y = 1
-		cost = 3
+		x = -1.3
+		y = 1.3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -249,7 +258,7 @@ focus_tree={
 		prerequisite = { focus = USA_Sign_Presidential_Decree }
 		x = -2
 		y = 1
-		cost = 3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -266,7 +275,7 @@ focus_tree={
 		icon = GFX_goal_USA_Wall_Street_Investment_Fund
 		relative_position_id = USA_Sign_Presidential_Decree
 		prerequisite = { focus = USA_Sign_Presidential_Decree }
-		x = 1
+		x = 0.5
 		y = 1
 		cost = 3
 		ai_will_do = { 
@@ -287,7 +296,7 @@ focus_tree={
 		prerequisite = { focus = USA_Sign_Presidential_Decree }
 		x = 4
 		y = 1
-		cost = 3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -306,7 +315,7 @@ focus_tree={
 		prerequisite = { focus = USA_Suppress_Extremist_Ideologies focus = USA_Relax_Political_Controls}
 		x = 0
 		y = 1
-		cost = 3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -314,7 +323,8 @@ focus_tree={
 		}
 		search_filters = {}
 		completion_reward = { 
-			
+			unlock_decision_tooltip = USA_Expand_Presidential_Authority
+    		add_political_power = 40
 		}
 	}
 	#民主政治
@@ -333,7 +343,8 @@ focus_tree={
 		}
 		search_filters = {}
 		completion_reward = { 
-			
+			add_political_power = 30
+			add_stability = 0.05
 		}
 	}
 	#稳定联邦国防军
@@ -342,9 +353,10 @@ focus_tree={
 		icon = GFX_goal_USA_Stabilize_the_Federal_Defense_Forces
 		relative_position_id = USA_Remember_the_Scars_of_Division
 		prerequisite = { focus = USA_Remember_the_Scars_of_Division }
-		x = 0
-		y = 1
-		cost = 3
+		prerequisite = { focus = USA_National_Unity }
+		x = 1.3
+		y = 1.3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -365,7 +377,7 @@ focus_tree={
 		prerequisite = { focus = USA_Wall_Street_Investment_Fund }
 		x = 0
 		y = 1.5
-		cost = 3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -382,9 +394,9 @@ focus_tree={
 		icon = GFX_goal_USA_Integrate_Western_Forces
 		relative_position_id = USA_National_Defense_Command
 		prerequisite = { focus = USA_National_Defense_Command }
-		x = -2
+		x = -1.8
 		y = 1
-		cost = 3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -403,7 +415,7 @@ focus_tree={
 		prerequisite = { focus = USA_National_Defense_Command }
 		x = 2
 		y = 1
-		cost = 3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -422,7 +434,7 @@ focus_tree={
 		prerequisite = { focus = USA_Expand_the_Office_of_the_President }
 		x = -1
 		y = 1
-		cost = 3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -430,7 +442,9 @@ focus_tree={
 		}
 		search_filters = {}
 		completion_reward = { 
-			
+			create_intelligence_agency = yes
+			upgrade_intelligence_agency = upgrade_passive_defense
+			upgrade_intelligence_agency = upgrade_anti_partisan
 		}
 	}
 	#沉默的联邦秩序
@@ -450,7 +464,7 @@ focus_tree={
 		}
 		search_filters = {}
 		completion_reward = { 
-			
+			unlock_decision_tooltip = USA_Federal_Loyalty_Review
 		}
 	}
 	#防止权力固化
@@ -469,7 +483,8 @@ focus_tree={
 		}
 		search_filters = {}
 		completion_reward = { 
-			
+			add_command_power = 30
+			add_stability = 0.05
 		}
 	}
 	#重订合众宪法
@@ -479,8 +494,8 @@ focus_tree={
 		relative_position_id = USA_Stabilize_the_Federal_Defense_Forces
 		prerequisite = { focus = USA_Stabilize_the_Federal_Defense_Forces }
 		x = 0
-		y = 1
-		cost = 3
+		y = 1.3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -499,9 +514,9 @@ focus_tree={
 		icon = GFX_goal_USA_New_Predators_Guerrillas
 		relative_position_id = USA_Integrate_Western_Forces
 		prerequisite = { focus = USA_Integrate_Western_Forces }
-		x = -1
+		x = -1.5
 		y = 1
-		cost = 3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -521,7 +536,7 @@ focus_tree={
 		prerequisite = { focus = USA_Integrate_Western_Forces }
 		x = -1
 		y = 1
-		cost = 3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -539,28 +554,29 @@ focus_tree={
 		relative_position_id = USA_Silent_Federal_Order
 		prerequisite = { focus = USA_Strengthen_the_Federal_Security_Agency }
 		prerequisite = { focus = USA_Prevent_Power_Consolidation focus = USA_Silent_Federal_Order}
-		x = 0
+		x = 0.8
 		y = 1
-		cost = 3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
 		available = {
+			has_completed_focus = USA_Revise_the_Constitution
 		}
 		search_filters = {}
 		completion_reward = { 
-			
+			country_event = { id = tfe_usa_focus.4 days = 3 }
 		}
 	}
 	#民族团结
 	focus = {
 		id = USA_National_Unity
 		icon = GFX_goal_USA_National_Unity
-		relative_position_id = USA_Revise_the_Constitution
-		prerequisite = { focus = USA_Revise_the_Constitution }
-		x = 0
-		y = 1
-		cost = 3
+		relative_position_id = USA_State_powers_restored
+		prerequisite = { focus = USA_State_powers_restored }
+		x = 1.3
+		y = 1.3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -579,7 +595,7 @@ focus_tree={
 		prerequisite = { focus = USA_Restrain_Oligarchs_and_Speculators }
 		x = 0
 		y = 1.5
-		cost = 3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -597,9 +613,9 @@ focus_tree={
 		relative_position_id = USA_New_Predators_Guerrillas
 		prerequisite = { focus = USA_New_Predators_Guerrillas }
 		prerequisite = { focus = USA_Promote_Backbone_Officers }
-		x = 2
+		x = 2.2
 		y = 1
-		cost = 3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}
@@ -614,14 +630,14 @@ focus_tree={
 	focus = {
 		id = USA_Washington_National_Address
 		icon = GFX_goal_USA_Washington_National_Address
-		relative_position_id = USA_National_Unity
+		relative_position_id = USA_Revise_the_Constitution
 		prerequisite = { focus = USA_America_Endures }
-		prerequisite = { focus = USA_National_Unity }
+		prerequisite = { focus = USA_Revise_the_Constitution }
 		prerequisite = { focus = USA_Mellon_Tax_Cut_Act_Enacted }
 		prerequisite = { focus = USA_Permanent_Readiness_Plan }
 		x = 2
 		y = 1
-		cost = 3
+		cost = 2
 		ai_will_do = { 
 			base = 1
 		}

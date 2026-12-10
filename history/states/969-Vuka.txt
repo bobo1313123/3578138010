@@ -2,9 +2,9 @@ state = {
 	id = 969
 	name = "STATE_969"
 	history = {
-		owner = YUG
+		owner = CRO
 		add_core_of = CRO
-		add_core_of = YUG
+		add_claim_by = YUG
 		victory_points = {
 			11577 3
 		}

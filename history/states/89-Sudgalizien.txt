@@ -7,8 +7,8 @@ state = {
 	}
 
 	history = {
-owner = PUK
-	add_core_of = PUK
+	owner = POL
+	add_core_of = POL
 		victory_points = {
 			3743 4
 		}

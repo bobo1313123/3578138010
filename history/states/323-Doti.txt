@@ -3,9 +3,8 @@ state = {
 	name = "STATE_323"
 
 	history = {
-		owner = CIP
+		owner = NEP
 		add_core_of = NEP
-		add_core_of = CIP
 		buildings = {
 			infrastructure = 2
 		}

@@ -8,7 +8,7 @@ state = {
 		steel = 3
 	}
 	history = {
-		owner = RAS
+		owner = BOG
 		add_core_of = CYL
 		add_core_of = RAS
 		add_core_of = SRL

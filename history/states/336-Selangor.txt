@@ -7,10 +7,9 @@ state = {
 	}
 
 	history = {
-		owner = SIA
-		add_core_of = SHO
-		add_core_of = MLY
-		add_core_of = SIA
+		owner = MAL
+		add_core_of = MAL
+		add_claim_by = MLY
 		buildings = {
 			infrastructure = 4
 			radar_station = 2

@@ -6,14 +6,11 @@ state = {
 	}
 
 	history = {
-		owner = LIT
-		add_core_of = OST
-		add_core_of = BAT
+		owner = BLR
+		add_core_of = BLR
 		add_core_of = LIT
-		victory_points = {
-			327 1
-		}
-		victory_points = {
+		add_claim_by = SOV
+				victory_points = {
 			14571 1
 		}
 		buildings = {
@@ -22,7 +19,7 @@ state = {
 	}
 
 	provinces = {
-		327 623 1045 6296 14561 14567 14570 14571 14573 14576 14582
+		623 1045 14561 14567 14571 14573 14576 14582
 	}
 	manpower = 660273
 	buildings_max_level_factor = 1.000

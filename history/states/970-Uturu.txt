@@ -4,7 +4,7 @@ state = {
 
 	state_category = large_town
 	history = {
-		owner = RAS
+		owner = BOG
 		add_core_of = CYL
 		add_core_of = RAS
 		add_core_of = SRL

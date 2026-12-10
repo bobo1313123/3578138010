@@ -15,19 +15,10 @@ state = { #Population Done
 		add_core_of = GER
 		add_core_of = SIL
 		add_core_of = POL
-		victory_points = {
-			506 10
-		}
-		victory_points = {
-			6464 10
-		}
-		victory_points = {
+						victory_points = {
 			6512 4
 		}
-		victory_points = {
-			9412 5
-		}
-		victory_points = {
+				victory_points = {
 			9457 5
 		}
 		victory_points = {
@@ -37,12 +28,18 @@ state = { #Population Done
 			11467 10
 		}
 		victory_points = {
+			6464 10
+		}
+		victory_points = {
 			15838 1
+		}
+		victory_points = {
+			506 10
 		}
 		victory_points = {
 			15839 10
 		}
-
+				
 		buildings = {
 			infrastructure = 6
 			radar_station = 1
@@ -52,6 +49,6 @@ state = { #Population Done
 	}
 
 	provinces = {
-		479 6512 9457 9511 11467 506 6464 9412 15838 15839 15840
+		479 506 6464 6512 9457 9511 11467 15838 15839
 	}
 }

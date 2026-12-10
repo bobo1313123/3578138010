@@ -7,11 +7,12 @@ state = {
 	}
 
 	history = {
-		owner = LIT
-		add_core_of = OST
+		owner = BLR
+		add_core_of = BLR
 		add_core_of = LIT
+		add_claim_by = SOV
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			air_base = 4
 		}
 		victory_points = {

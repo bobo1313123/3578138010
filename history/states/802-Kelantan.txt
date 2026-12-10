@@ -7,7 +7,6 @@ state = {
 
 	history = {
 		owner = MAL
-		add_core_of = THA
 		add_core_of = MAL
 		add_claim_by = MLY
 		buildings = {

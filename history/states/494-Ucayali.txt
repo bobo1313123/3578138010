@@ -1,0 +1,21 @@
+state = {
+	id = 494
+	name = "STATE_494"
+
+	history = {
+		owner = PRU
+		add_core_of = PRU
+		add_core_of = CHL
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		2212 2226 8160 15470 15477 15482 15573 17446
+	}
+	manpower = 62419
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+	local_supplies = 0.000
+}

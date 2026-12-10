@@ -1,0 +1,27 @@
+state = {
+	id = 1238
+	name = "STATE_1238"
+	resources = {
+		chromium = 8
+	}
+	history = {
+	owner = CUB
+	add_core_of = CUB
+		buildings = {
+			infrastructure = 3
+			air_base = 1
+		}
+		victory_points = {
+			4476 5
+		}
+		victory_points = {
+			10374 3
+		}
+	}
+	provinces = {
+		4476 7546 10374
+	}
+	manpower = 1534262
+	buildings_max_level_factor = 1.000
+	state_category = rural
+}

@@ -1,0 +1,35 @@
+state = {
+	id = 205
+	name = "STATE_205"
+
+	history = {
+		owner = KHL
+		add_core_of = IND
+		add_core_of = KHL
+		add_core_of = RAJ
+		add_extra_state_shared_building_slots = 1
+		buildings = {
+			infrastructure = 4
+		}
+		victory_points = {
+			12822 5
+		}
+		victory_points = {
+			14435 3
+		}
+		victory_points = {
+			16033 10
+		}
+		victory_points = {
+			18944 15
+		}
+	}
+
+	provinces = {
+		12822 16033 18952 18944 14435
+	}
+	manpower = 3725734
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

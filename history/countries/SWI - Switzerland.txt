@@ -1,4 +1,4 @@
-﻿capital = 3
+capital = 151
 load_focus_tree = generic_focus
 if = {
 	limit = { has_dlc = "By Blood Alone" }

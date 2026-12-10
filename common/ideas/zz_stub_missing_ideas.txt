@@ -1,4 +1,4 @@
-﻿ideas = {
+ideas = {
 	country = {
 		A_stagnant_economy = {
 			allowed = { always = no }

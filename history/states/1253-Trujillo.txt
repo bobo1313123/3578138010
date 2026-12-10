@@ -1,0 +1,25 @@
+state = {
+	id = 1253
+	name = "STATE_1253"
+	manpower = 148849
+
+	state_category = large_town
+
+	history = {
+		owner = VEN
+		add_core_of = VEN
+		add_core_of = BOL
+		add_core_of = PRU
+		add_core_of = COL
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			5088 10
+		}
+	}
+
+	provinces = {
+		5088
+		}
+}

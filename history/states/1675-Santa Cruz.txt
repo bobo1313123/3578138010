@@ -1,0 +1,29 @@
+state = {
+	id = 1675
+	name = "STATE_1675"
+	resources = {
+		oil = 6.000
+	}
+
+	history = {
+		owner = BOL
+		add_core_of = STC
+		add_core_of = BOL
+		buildings = {
+			infrastructure = 3
+			air_base = 1
+			industrial_complex = 1
+		}
+		victory_points = {
+			15341 15
+		}
+	}
+
+	provinces = {
+		15341 17529
+	}
+	manpower = 124331
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

@@ -1,4 +1,4 @@
-﻿capital = 751
+﻿capital = 1070
 
 # Starting tech
 set_technology = {

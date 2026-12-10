@@ -1,0 +1,33 @@
+state = {
+	id = 1068
+	name = "STATE_1068"
+
+	resources = {
+		chromium = 29
+		tungsten = 7
+	}
+
+	history = {
+		owner = MZB
+		add_core_of = GRO
+		add_core_of = MZB
+		add_core_of = ZAM
+		add_core_of = BAR
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			12504 10
+		}
+		victory_points = {
+			13804 10
+		}
+	}
+
+	provinces = {
+		12504 13804
+	}
+	manpower = 577931
+	buildings_max_level_factor = 1.000
+	state_category = town
+}

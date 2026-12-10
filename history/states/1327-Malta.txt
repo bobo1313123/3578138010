@@ -1,0 +1,30 @@
+state = {
+	id = 1327
+	name = "STATE_1327"
+	state_category = small_island
+
+	history = {
+		owner = TTS
+		add_core_of = ITA
+		add_core_of = TTS
+		add_core_of = MLT
+		victory_points = {
+			14434 5
+		}
+		buildings = {
+			infrastructure = 5
+			radar_station = 3
+			air_base = 3
+			14434 = {
+				naval_base = 5
+				coastal_bunker = 1
+			}
+		}
+	}
+
+	provinces = {
+		14434
+	}
+	manpower = 252636
+	buildings_max_level_factor = 1.000
+}

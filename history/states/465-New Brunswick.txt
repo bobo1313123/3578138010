@@ -1,0 +1,47 @@
+state = {
+	id = 465
+	name = "STATE_465"
+
+	history = {
+		owner = CAN
+		add_core_of = CAN
+		add_core_of = USA
+		buildings = {
+			industrial_complex = 2
+			infrastructure = 6
+			air_base = 1
+			4285 = {
+				naval_base = 2
+			}
+		}
+		victory_points = {
+			1424 4
+		}
+		victory_points = {
+			4285 6
+		}
+		victory_points = {
+			4342 10
+		}
+		victory_points = {
+			4362 1
+		}
+		victory_points = {
+			4432 1
+		}
+		victory_points = {
+			7379 1
+		}
+		victory_points = {
+			17265 1
+		}
+	}
+
+	provinces = {
+		634 1424 4285 4342 4362 4432 7379 12289 17265
+	}
+	manpower = 432810
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

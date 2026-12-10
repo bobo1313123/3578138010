@@ -151,12 +151,12 @@ guiTypes = {
 			clicksound = click_checkbox
 		}
 		
-		#iconType = {
-		#	name = "new_content"
-		#	position = { x = 110 y = 180 }
-		#	spriteType = "GFX_unplayed_content_notification"
-		#	alwaystransparent = yes
-		#}
+		iconType = {
+			name = "new_content"
+			position = { x = 110 y = 180 }
+			spriteType = "GFX_unplayed_content_notification"
+			alwaystransparent = yes
+		}
 		instantTextBoxType = {
 			name = "country_name"
 			position = { x = 10 y = 247 }
@@ -189,12 +189,12 @@ guiTypes = {
 			position = { x=0 y =0 }
 			clicksound = click_checkbox
 		}
-		#iconType = {
-		#	name = "new_content"
-		#	position = { x = 100 y = 15 }
-		#	spriteType = "GFX_unplayed_content_notification"
-		#	alwaystransparent = yes
-		#}
+		iconType = {
+			name = "new_content"
+			position = { x = 100 y = 15 }
+			spriteType = "GFX_unplayed_content_notification"
+			alwaystransparent = yes
+		}
 		
 	}
 
@@ -216,14 +216,30 @@ guiTypes = {
 			position = { x=0 y =0 }
 			clicksound = click_checkbox
 		}
-		#iconType = {
-		#	name = "new_content"
-		#	position = { x = 42 y = 0 }
-		#	spriteType = "GFX_unplayed_content_notification"
-		#	alwaystransparent = yes
-		#}
+		iconType = {
+			name = "new_content"
+			position = { x = 42 y = 0 }
+			spriteType = "GFX_unplayed_content_notification"
+			alwaystransparent = yes
+		}
 	}
 
+
+		### country filter
+	containerWindowType = {
+		name = "country_filter"
+		size = { width = 149 height = 33 }
+
+		buttonType = {
+			name = "button"
+			quadTextureSprite = "GFX_country_filter_entry"
+			buttonText = "FILTER"
+			buttonFont = "hoi_16mbs"
+			clicksound = click_default
+			oversound = ui_menu_over
+			frame = 2
+		}
+	}
 
 	### LOAD GAME
 	containerWindowType = {

@@ -1,4 +1,4 @@
-﻿capital = 551
+﻿capital = 553
 
 # Starting tech
 set_technology = {
@@ -90,7 +90,7 @@ create_country_leader = {
 	name = "Pierre Gemayel"
 	desc = ""
 	picture = GFX_portrait_Pierre_Gemayel
-	ideology = nazism_small_ideology
+	ideology = nazism_small
 	traits = {
 		#
 	}

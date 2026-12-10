@@ -1,0 +1,40 @@
+state = { #Population Done
+	id = 313
+	name = "STATE_313"
+	manpower = 1879328
+	resources = {
+		chromium = 6
+	}
+
+	state_category = town
+
+	history = {
+		owner = ELS
+		add_core_of = GUA
+		add_core_of = ELS
+		add_core_of = ECU
+		buildings = {
+			infrastructure = 3
+			air_base = 1
+			10886 = {
+				naval_base = 1
+			}
+			13085 = {
+				naval_base = 1
+			}
+	industrial_complex = 3
+	arms_factory = 1
+		}
+		victory_points = {
+			10842 3
+		}
+		victory_points = {
+			10886 5
+		}
+	}
+
+	provinces = {
+		4991 10842 10886 13085
+	}
+
+}

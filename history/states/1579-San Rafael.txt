@@ -1,0 +1,29 @@
+state = {
+	id = 1579
+	name = "STATE_1579" # San Rafael
+	manpower = 160956
+
+	state_category = pastoral
+
+	history = {
+		owner = ARG
+		add_core_of = ARG
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+		}
+		victory_points = {
+			11021 1
+		}
+		victory_points = {
+			14938 1
+		}
+		victory_points = {
+			14945 4
+		}
+	}
+
+	provinces = {
+		2215 14945 15037 15097 11021 14936 14938 14939 15046 14934 15074 15035 15040 14895
+	}
+}

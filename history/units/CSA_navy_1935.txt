@@ -1,11 +1,11 @@
-﻿units = {
+units = {
 
 	fleet = {
 		name = "K Fleet"
-		naval_base = 7552
+		naval_base = 7388
 		task_force = {
 			name = "Battle Squadron"
-			location = 788
+			location = 1132
 
 			#弗吉尼亚号
 			ship = {

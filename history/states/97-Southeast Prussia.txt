@@ -1,0 +1,33 @@
+state = {
+	id = 97
+	name = "STATE_97"
+	resources = {
+	}
+
+	history = {
+owner = BLR
+	add_core_of = BLR
+		victory_points = {
+			11301 8
+		}
+		victory_points = {
+			11329 2
+		}
+		victory_points = {
+			15685 4
+		}
+		buildings = {
+			infrastructure = 4
+			air_base = 3
+	industrial_complex = 1
+		}
+	}
+
+	provinces = {
+		290 318 347 400 3281 3392 3393 11247 11274 11301 11329 11357 15685
+	}
+	manpower = 1100000
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

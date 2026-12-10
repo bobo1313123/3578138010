@@ -15,7 +15,7 @@ division_template = {#伯利兹步兵师
 units = {
 	division = {
 		name = "1st Infantry Division"
-		location = 2077
+		location = 16167
 		division_template = "Infantry Division"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -24,7 +24,7 @@ units = {
 
 	division = {
 		name = "2nd Infantry Division"
-		location = 2077
+		location = 16167
 		division_template = "Infantry Division"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -33,7 +33,7 @@ units = {
 
 	division = {
 		name = "3rd Infantry Division"
-		location = 2077
+		location = 16167
 		division_template = "Infantry Division"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5

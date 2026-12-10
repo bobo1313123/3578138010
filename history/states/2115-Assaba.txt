@@ -1,0 +1,24 @@
+state = {
+	id = 2115
+	name = "STATE_2115"
+
+	history = {
+		owner = FWA
+		add_core_of = MAU
+		add_core_of = FWA
+		add_core_of = MRT
+		victory_points = {
+			14218 1
+		}
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		18037 14218 18036 18027 14232
+	}
+	manpower = 146752
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+}

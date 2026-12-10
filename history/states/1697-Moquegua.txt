@@ -1,0 +1,23 @@
+state = {
+	id = 1697
+	name = "STATE_1697"
+	resources = {
+	}
+
+	state_category = wasteland
+
+	history = {
+		owner = BOL
+		add_core_of = PRU
+		add_core_of = BOL
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		13086
+	}
+	manpower = 33892
+	buildings_max_level_factor = 1.000
+}

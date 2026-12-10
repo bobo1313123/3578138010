@@ -1,0 +1,36 @@
+state = {
+	id = 1676
+	name = "STATE_1676"
+
+	history = {
+		owner = COL
+		add_core_of = ECU
+		add_core_of = COL
+		add_core_of = BOL
+		buildings = {
+			infrastructure = 3
+			air_base = 1
+			8252 = {
+				naval_base = 4
+			}
+	industrial_complex = 3
+		}
+		victory_points = {
+			5120 1
+		}
+		victory_points = {
+			8047 3
+		}
+		victory_points = {
+			8252 20
+		}
+	}
+
+	provinces = {
+		5120 8047 8252
+	}
+	manpower = 1003017
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+	local_supplies = 0.000
+}

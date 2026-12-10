@@ -1,0 +1,39 @@
+state = {
+	id = 468
+	name = "STATE_468"
+	resources = {
+		aluminium = 10.000
+	}
+
+	history = {
+		owner = CAN
+		add_core_of = CAN
+		buildings = {
+			infrastructure = 6
+			radar_station = 2
+		}
+		victory_points = {
+			7291 5
+		}
+		victory_points = {
+			10700 1
+		}
+		victory_points = {
+			12149 10
+		}
+		victory_points = {
+			12276 1
+		}
+		victory_points = {
+			17262 1
+		}
+	}
+
+	provinces = {
+		1341 1764 5356 7291 7435 7683 7875 9601 10249 10700 12149 12205 12223 12276 13160 14616 14617 17253 17262
+	}
+	manpower = 1050000
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

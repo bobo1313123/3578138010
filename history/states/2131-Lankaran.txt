@@ -1,0 +1,33 @@
+state = {
+	id = 2131
+	name = "STATE_2131"
+	resources = {
+	}
+
+	history = {
+		owner = RCA
+		add_core_of = CAU
+		add_core_of = RCA
+		add_core_of = AZR
+		victory_points = {
+			4473 2
+		}
+		victory_points = {
+			12434 1
+		}
+		victory_points = {
+			18339 1
+		}
+		buildings = {
+			infrastructure = 4
+		}
+	}
+
+	provinces = {
+		18348 12434 18339 4473
+	}
+	manpower = 589980
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

@@ -1,0 +1,31 @@
+state = {
+	id = 1919
+	name = "STATE_1919"
+
+	history = {
+		owner = KHL
+		add_core_of = IND
+		add_core_of = KHL
+		add_core_of = RAJ
+		victory_points = {
+			12041 9
+		}
+		victory_points = {
+			12844 5
+		}
+		victory_points = {
+			12876 10
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		12041 12844 12876 18822
+	}
+	manpower = 2140949
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

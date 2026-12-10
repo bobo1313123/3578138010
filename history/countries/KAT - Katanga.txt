@@ -1,4 +1,4 @@
-﻿capital = 867 # Elisabethville
+﻿capital = 1056 # Elisabethville
 
 oob = "COG_1936"
 

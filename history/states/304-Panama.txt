@@ -1,0 +1,32 @@
+state = { #Population Done
+	id = 304
+	name = "STATE_304"
+	manpower = 223274
+
+	state_category = town
+
+	resources = {
+		steel = 10.000
+	}
+
+	history = {
+		owner = COL
+		add_core_of = PAN
+		add_core_of = COL
+		buildings = {
+			infrastructure = 3
+			radar_station = 1
+			air_base = 1
+			14790 = {
+				naval_base = 4
+			}
+		}
+		victory_points = {
+			14790 5
+		}
+	}
+
+	provinces = {
+		7630 10482 14790
+	}
+}

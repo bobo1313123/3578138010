@@ -1,0 +1,25 @@
+state = {
+	id = 1763
+	name = "STATE_1763"
+	manpower = 555206
+
+	state_category = rural
+
+
+	history = {
+		owner = HUN
+		add_core_of = HUN
+		add_core_of = POL
+		add_core_of = SLO
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			3537 3
+		}
+	}
+
+	provinces = {
+		3537 15669 555
+	}
+}

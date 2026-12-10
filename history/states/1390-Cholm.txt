@@ -1,0 +1,25 @@
+state = {
+	id = 1390
+	name = "STATE_1390"
+
+	history = {
+		owner = POL
+		add_core_of = GGN
+		add_core_of = POL
+		add_core_of = UKR
+		buildings = {
+			infrastructure = 4
+		}
+		victory_points = {
+			19170 2
+		}
+	}
+
+	provinces = {
+		6484 9452 19170
+	}
+	manpower = 60000
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

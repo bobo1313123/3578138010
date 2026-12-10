@@ -4,4 +4,4 @@ graphical_culture_2d = eastern_european_2d
 #graphical_culture = middle_eastern_gfx
 #graphical_culture_2d = middle_eastern_2d
 
-color = { 51 114 29 } #middle white
+color = { 81 131 65 } #middle white

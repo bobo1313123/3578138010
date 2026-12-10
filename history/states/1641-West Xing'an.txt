@@ -1,0 +1,28 @@
+state = {
+	id = 1641
+	name = "STATE_1641"
+
+	history = {
+		owner = CHI
+		add_core_of = CHI
+		add_core_of = MAN
+		add_core_of = PRC
+		victory_points = {
+			3877 3
+		}
+		victory_points = {
+			3978 1
+		}
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		1508 3877 3978 6852 7499 10429 10499 12348 12478 13272 14628 19585
+	}
+	manpower = 1463527
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

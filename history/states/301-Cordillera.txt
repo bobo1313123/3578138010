@@ -1,0 +1,25 @@
+state = {
+	id = 301
+	name = "STATE_301"
+	manpower = 87738
+
+	state_category = rural
+
+	history = {
+		owner = PAR
+		add_core_of = PAR
+		victory_points = {
+			15265 7
+		}
+		buildings = {
+			infrastructure = 3
+			air_base = 3
+		}
+
+	}
+
+	provinces = {
+		15266 15265
+	}
+
+}

@@ -525,29 +525,26 @@
 	NDefines.NTechnology.BASE_YEAR_AHEAD_PENALTY_FACTOR = 3	-- 2
 	
 	
-	NDefines_Graphics.NGraphics.BORDER_COLOR_SELECTION_STATE_R = 0.68
-	NDefines_Graphics.NGraphics.BORDER_COLOR_SELECTION_STATE_G = 2.05
-	NDefines_Graphics.NGraphics.BORDER_COLOR_SELECTION_STATE_B = 2.255
-	NDefines_Graphics.NGraphics.BORDER_COLOR_SELECTION_PROVINCE_R = 0
-	NDefines_Graphics.NGraphics.BORDER_COLOR_SELECTION_PROVINCE_G = 1.87
-	NDefines_Graphics.NGraphics.BORDER_COLOR_SELECTION_PROVINCE_B = 2.55
+	NDefines_Graphics.NGraphics.BORDER_COLOR_SELECTION_STATE_R = 0.35
+	NDefines_Graphics.NGraphics.BORDER_COLOR_SELECTION_STATE_G = 0.75
+	NDefines_Graphics.NGraphics.BORDER_COLOR_SELECTION_STATE_B = 0.75
+	NDefines_Graphics.NGraphics.BORDER_COLOR_SELECTION_PROVINCE_R = 0.15
+	NDefines_Graphics.NGraphics.BORDER_COLOR_SELECTION_PROVINCE_G = 0.9
+	NDefines_Graphics.NGraphics.BORDER_COLOR_SELECTION_PROVINCE_B = 0.9
 	
 	NDefines_Graphics.NGraphics.COUNTRY_COLOR_HUE_MODIFIER = 0.0 -- 0.0
-	NDefines_Graphics.NGraphics.COUNTRY_COLOR_SATURATION_MODIFIER = 0.3
 	NDefines_Graphics.NGraphics.COUNTRY_UI_COLOR_HUE_MODIFIER = 0.0 -- 0.0
 	NDefines_Graphics.NGraphics.COUNTRY_UI_COLOR_SATURATION_MODIFIER = 1.0 -- 1.0
 	NDefines_Graphics.NGraphics.COUNTRY_UI_COLOR_BRIGHTNESS_MODIFIER = 1.0 -- 1.0
 	
-	NDefines_Graphics.NGraphics.MOON_HEIGHT = 100 -- 600 higher means softer shadows and more intense light
-	NDefines_Graphics.NGraphics.SUN_HEIGHT  = 500  -- 600 higher means softer shadows and more intense light
-	NDefines_Graphics.NGraphics.MOON_HEIGHT_WATER = 100   -- 550 higher means softer shadows and more intense light
-	NDefines_Graphics.NGraphics.SUN_HEIGHT_WATER  = 500  -- 5000 higher means softer shadows and more intense light
-	NDefines_Graphics.NGraphics.SUN_LATITUDE  = 777 -- 848
+	NDefines_Graphics.NGraphics.MOON_HEIGHT = 600 -- 600 higher means softer shadows and more intense light
+	NDefines_Graphics.NGraphics.SUN_HEIGHT  = 600  -- 600 higher means softer shadows and more intense light
+	NDefines_Graphics.NGraphics.MOON_HEIGHT_WATER = 550   -- 550 higher means softer shadows and more intense light
+	NDefines_Graphics.NGraphics.SUN_HEIGHT_WATER  = 5000  -- 5000 higher means softer shadows and more intense light
+	NDefines_Graphics.NGraphics.SUN_LATITUDE  = 848 -- 848
 	
-	NDefines_Graphics.NGraphics.SUN_DIFFUSE_COLOR = {0.14, 0.0, 1.0}
-	NDefines_Graphics.NGraphics.SUN_INTENSITY = 0.7 -- 1.0
+	NDefines_Graphics.NGraphics.SUN_INTENSITY = 1.0 -- 1.0
 	NDefines_Graphics.NGraphics.SUN_SPECULAR_INTENSITY = 1.0
-	NDefines_Graphics.NGraphics.MOON_DIFFUSE_COLOR = {0.58, 0.5, 1.0}
 	NDefines_Graphics.NGraphics.MOON_INTENSITY = 2.5 -- 2.5
 	
 	NDefines_Graphics.NGraphics.MIN_HDR_ADJUSTMENT = 0.5   --0.5

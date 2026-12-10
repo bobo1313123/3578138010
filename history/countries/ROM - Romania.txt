@@ -1,4 +1,4 @@
-﻿capital = 46 #布加勒斯特
+capital = 46 #布加勒斯特
 oob = "ROM_1935"
 set_stability = 0.67
 set_war_support = 0.51

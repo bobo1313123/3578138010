@@ -1,10 +1,10 @@
 units = {
 	fleet = {
 		name = "南非海防军"
-		naval_base = 12589
+		naval_base = 13488
 		task_force = {
 			name = "海防一军"
-			location = 12589
+			location = 13488
 			ship = {
 				name = "飞梭"
 				definition = light_cruiser

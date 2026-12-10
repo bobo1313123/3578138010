@@ -1,0 +1,33 @@
+state = {
+	id = 35
+	name = "STATE_35"
+
+	history = {
+		owner = HOL
+		add_core_of = HOL
+		buildings = {
+			infrastructure = 6
+	industrial_complex = 2
+		}
+		victory_points = {
+			3262 10
+		}
+		victory_points = {
+			6496 10
+		}
+		victory_points = {
+			11562 9
+		}
+		victory_points = {
+			15983 3
+		}
+	}
+
+	provinces = {
+		3262 6496 6500 11562 15983 18109
+	}
+	manpower = 1876133
+	buildings_max_level_factor = 1.000
+	state_category = city
+	local_supplies = 0.000
+}

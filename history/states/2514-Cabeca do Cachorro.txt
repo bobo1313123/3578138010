@@ -1,0 +1,17 @@
+state = {
+	id = 2514
+	name = "STATE_2514"
+	manpower = 15688
+	state_category = wasteland
+
+	history = {
+		owner = BRA
+		add_core_of = BRA
+		buildings = {
+		}
+	}
+
+	provinces = {
+		17044 17433 17436 19992
+	}
+}

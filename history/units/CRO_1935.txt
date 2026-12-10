@@ -44,7 +44,7 @@ units = {
 	}
 	division = {
 		name = "温科夫防卫军"
-		location = 11580
+		location = 11581
 		division_template = "防卫军"
 		start_experience_factor = 1.0
 		start_equipment_factor = 1.0
@@ -52,7 +52,7 @@ units = {
 	}
 	division = {
 		name = "斯拉沃尼亚防卫军"
-		location = 9595
+		location = 18178
 		division_template = "防卫军"
 		start_experience_factor = 1.0
 		start_equipment_factor = 1.0
@@ -68,7 +68,7 @@ units = {
 	}
 	division = {
 		name = "协同军"
-		location = 3596
+		location = 18164
 		division_template = "协同军"
 		start_experience_factor = 0
 		start_equipment_factor = 0.2
@@ -84,7 +84,15 @@ units = {
 	}
 	division = {
 		name = "协同军"
-		location = 9595
+		location = 18178
+		division_template = "协同军"
+		start_experience_factor = 0
+		start_equipment_factor = 0.2
+		start_manpower_factor = 1.0
+	}
+	division = {
+		name = "协同军"
+		location = 16177
 		division_template = "协同军"
 		start_experience_factor = 0
 		start_equipment_factor = 0.2
@@ -93,14 +101,6 @@ units = {
 	division = {
 		name = "协同军"
 		location = 6647
-		division_template = "协同军"
-		start_experience_factor = 0
-		start_equipment_factor = 0.2
-		start_manpower_factor = 1.0
-	}
-	division = {
-		name = "协同军"
-		location = 11577
 		division_template = "协同军"
 		start_experience_factor = 0
 		start_equipment_factor = 0.2

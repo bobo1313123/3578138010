@@ -36,7 +36,7 @@ units = {
 			name_order = 1
 		}
 		division_template = "National Guard"
-		location = 11725
+		location = 9743
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 		start_manpower_factor = 1
@@ -48,7 +48,7 @@ units = {
 			name_order = 1
 		}
 		division_template = "National Guard"
-		location = 11728
+		location = 3640
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 		start_manpower_factor = 1
@@ -60,7 +60,7 @@ units = {
 			name_order = 1
 		}
 		division_template = "National Guard"
-		location = 777
+		location = 10718
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 		start_manpower_factor = 1
@@ -72,7 +72,7 @@ units = {
 			name_order = 1
 		}
 		division_template = "National Guard"
-		location = 3778
+		location = 12276
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 		start_manpower_factor = 1
@@ -84,7 +84,7 @@ units = {
 			name_order = 1
 		}
 		division_template = "National Guard"
-		location = 3775
+		location = 9583
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 		start_manpower_factor = 1
@@ -108,7 +108,7 @@ units = {
 			name_order = 1
 		}
 		division_template = "Jundui"
-		location = 12223
+		location = 4419
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 		start_manpower_factor = 1
@@ -120,7 +120,7 @@ units = {
 			name_order = 1
 		}
 		division_template = "Jundui"
-		location = 1414
+		location = 1320
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 		start_manpower_factor = 1
@@ -132,7 +132,7 @@ units = {
 			name_order = 1
 		}
 		division_template = "Jundui"
-		location = 4347
+		location = 7414
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 		start_manpower_factor = 1
@@ -144,7 +144,7 @@ units = {
 			name_order = 1
 		}
 		division_template = "Jundui"
-		location = 10687
+		location = 10690
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 		start_manpower_factor = 1
@@ -156,7 +156,7 @@ units = {
 			name_order = 1
 		}
 		division_template = "Jundui"
-		location = 3513
+		location = 10198
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 		start_manpower_factor = 1
@@ -168,7 +168,7 @@ units = {
 			name_order = 1
 		}
 		division_template = "Jundui"
-		location = 3513
+		location = 10327
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 		start_manpower_factor = 1
@@ -180,7 +180,7 @@ units = {
 			name_order = 1
 		}
 		division_template = "Jundui"
-		location = 3513
+		location = 12214
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 		start_manpower_factor = 1
@@ -192,7 +192,7 @@ units = {
 			name_order = 1
 		}
 		division_template = "Jundui"
-		location = 3513
+		location = 4428
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 		start_manpower_factor = 1
@@ -204,7 +204,7 @@ units = {
 			name_order = 1
 		}
 		division_template = "Jundui"
-		location = 3513
+		location = 7753
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 		start_manpower_factor = 1
@@ -216,7 +216,7 @@ units = {
 			name_order = 1
 		}
 		division_template = "Jundui"
-		location = 3513
+		location = 7677
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 		start_manpower_factor = 1
@@ -228,7 +228,7 @@ units = {
 			name_order = 1
 		}
 		division_template = "Jundui"
-		location = 3513
+		location = 10155
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 		start_manpower_factor = 1

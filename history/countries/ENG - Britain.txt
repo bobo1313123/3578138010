@@ -1,4 +1,4 @@
-capital = 126
+capital = 1300
 load_focus_tree = generic_focus
 
 set_research_slots = 4
@@ -170,48 +170,48 @@ set_popularities = {
 	nazism = 5
 }
 set_party_name = {
-	ideology = communism
+	ideology = communism_small
 	name = ENG_communism_1
 	long_name = ENG_communism_1
 }
 
 set_party_name = {
-	ideology = Socialism
+	ideology = socialism_small
 	name = ENG_Socialism_1
 	long_name = ENG_Socialism_1
 }
 set_party_name = {
-	ideology = Progressivism
+	ideology = progressivism_small
 	name = ENG_Progressivism_1
 	long_name = ENG_Progressivism_1
 }set_party_name = {
-	ideology = Liberalism
+	ideology = liberalism_small
 	name = ENG_Liberalism_1
 	long_name = ENG_Liberalism_1
 }set_party_name = {
-	ideology = Democracy
+	ideology = communism_small
 	name = ENG_Democracy_1
 	long_name = ENG_Democracy_1
 }set_party_name = {
-	ideology = Conservatism
+	ideology = Conservatism_small
 	name = ENG_Conservatism_1
 	long_name = ENG_Conservatism_1
 }set_party_name = {
-	ideology = Authoritarianism
+	ideology = authoritarianism_small
 	name = ENG_Authoritarianism_1
 	long_name = ENG_Authoritarianism_1
 }set_party_name = {
-	ideology = tttt
+	ideology = tttt_small
 	name = ENG_tttt_1
 	long_name = ENG_tttt_1
 }
 set_party_name = {
-	ideology = fascism
+	ideology = fascism_small
 	name = ENG_fascism_1
 	long_name = ENG_fascism_1
 }
 set_party_name = {
-	ideology = nazism
+	ideology = nazism_small
 	name = ENG_nazism_1
 	long_name = ENG_nazism_1
 }

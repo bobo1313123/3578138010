@@ -11,7 +11,7 @@ division_template = {
 units = {
 	division = {
 		name = "第一治安警署"
-		location = 7959
+		location = 8006
 		division_template = "治安警署"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1.0
@@ -19,7 +19,7 @@ units = {
 	}
 	division = {
 		name = "第二治安警署"
-		location = 7959
+		location = 8006
 		division_template = "治安警署"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1.0
@@ -27,7 +27,7 @@ units = {
 	}
 	division = {
 		name = "第三治安警署"
-		location = 8006
+		location = 13407
 		division_template = "治安警署"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1.0

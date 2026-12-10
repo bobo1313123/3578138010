@@ -1,4 +1,4 @@
-﻿capital = 788
+﻿capital = 1397
 load_focus_tree = generic_focus
 
 

@@ -1,4 +1,4 @@
-﻿capital = 232 #Machakala
+﻿capital = 1564 #Machakala
 
 #oob = "DAG_1936"
 

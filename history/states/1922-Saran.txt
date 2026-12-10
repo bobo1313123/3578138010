@@ -1,0 +1,33 @@
+state = {
+	id = 1922
+	name = "STATE_1922"
+
+	history = {
+		owner = RAJ
+		add_core_of = IND
+		add_core_of = RAJ
+		victory_points = {
+			1541 7
+		}
+		victory_points = {
+			18924 2
+		}
+		buildings = {
+			infrastructure = 3
+			18924 = {
+				bunker = 3
+			}
+			1541 = {
+				bunker = 3
+			}
+		}
+	}
+
+	provinces = {
+		1541 18924
+	}
+	manpower = 4352701
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

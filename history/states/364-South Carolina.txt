@@ -1,0 +1,44 @@
+state = {
+	id = 364
+	name = "STATE_364"
+
+	history = {
+		owner = CSA
+		add_core_of = USA
+		add_core_of = CSA
+		buildings = {
+			industrial_complex = 4
+			arms_factory = 1
+			infrastructure = 5
+			7202 = {
+				naval_base = 2
+			}
+		}
+		victory_points = {
+			4491 1
+		}
+		victory_points = {
+			4653 3
+		}
+		victory_points = {
+			7012 5
+		}
+		victory_points = {
+			7202 10
+		}
+		victory_points = {
+			10029 1
+		}
+		victory_points = {
+			11927 3
+		}
+	}
+
+	provinces = {
+		1485 1547 3994 4491 4653 7012 7134 7202 7527 10029 10047 11927 17298
+	}
+	manpower = 1825094
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

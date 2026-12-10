@@ -1,4 +1,4 @@
-﻿capital = 574 #Tura
+﻿capital = 576 #Tura
 
 #oob = "EVE_1936"
 

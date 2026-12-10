@@ -1,0 +1,31 @@
+state = {
+	id = 996
+	name = "STATE_996"
+	resources = {
+		tungsten = 14
+	}
+	provinces = {
+		794 874 939 3845 3874 6867 9770 9800
+	}
+	history = {
+		owner = SPR
+		add_core_of = IBR
+		add_core_of = SPR
+		victory_points = {
+			794 1
+		}
+		victory_points = {
+			939 2
+		}
+		victory_points = {
+			3874 8
+		}
+
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	manpower = 350000
+	buildings_max_level_factor = 1.000
+	state_category = town
+}

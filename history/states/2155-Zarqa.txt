@@ -1,0 +1,24 @@
+state = {
+	id = 2155
+	name = "STATE_2155"
+
+	history = {
+		owner = SYR
+		add_core_of = JOR
+		add_core_of = SYR
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			18593 1
+		}
+	}
+
+	provinces = {
+		18593 7001
+	}
+	manpower = 107960
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

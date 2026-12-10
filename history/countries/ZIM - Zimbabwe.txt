@@ -1,4 +1,4 @@
-﻿capital = 543
+﻿capital = 881
 
 oob = "ZIM_1936"
 

@@ -1,0 +1,26 @@
+state = {
+	id = 2525
+	name = "STATE_2525"
+
+	history = {
+		owner = COL
+		add_core_of = CLC
+		add_core_of = CLL
+		add_core_of = COL
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+		}
+		victory_points = {
+			2023 25
+		}
+	}
+
+	provinces = {
+		2023
+	}
+	manpower = 379086
+	buildings_max_level_factor = 1.000
+	state_category = city
+	local_supplies = 0.000
+}

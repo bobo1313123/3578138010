@@ -1,0 +1,28 @@
+state = {
+	id = 1026
+	name = "STATE_1026"
+	history = {
+		owner = GER
+		add_core_of = GER
+		add_core_of = RAY
+		add_core_of = BAY
+		buildings = {
+			infrastructure = 6
+		}
+		victory_points = {
+			561 2
+		}
+		victory_points = {
+			11529 4
+		}
+		victory_points = {
+			11544 20
+		}
+	}
+	provinces = {
+		11529 9572 11544 561
+	}
+	manpower = 997269
+	buildings_max_level_factor = 1.000
+	state_category = large_city
+}

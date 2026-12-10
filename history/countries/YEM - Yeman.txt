@@ -1,4 +1,4 @@
-﻿capital = 292
+capital = 2160
 oob = "YEM_1935"
 set_stability = 0.59
 set_war_support = 0.26

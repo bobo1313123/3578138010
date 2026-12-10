@@ -1,39 +1,34 @@
-
-state={
+state = {
 	id = 212
-	name="STATE_212"
-	manpower = 1714936
-	state_category = large_town
-
-	resources={
-		chromium = 3
-		coal = 3
+	name = "STATE_212"
+	resources = {
+		chromium = 6.000
 	}
 
-	history={
+	history = {
 		owner = BUL
 		add_core_of = BUL
 		victory_points = {
-			6923 12
+			3937 5
 		}
 		victory_points = {
-			6814 6
+			6923 15
 		}
 		victory_points = {
-			9862 3
+			9818 2
 		}
 		buildings = {
-			infrastructure = 2
-			arms_factory = 2
-			industrial_complex = 2
+			infrastructure = 5
 			air_base = 2
+			radar_station = 1
 		}
-		
 	}
 
-	provinces={
-		878 893 3937 6814 6857 6923 6952 6982 9818 9862 11813 
+	provinces = {
+		3937 6923 6982 9818 11813 18189 18196
 	}
-
-	local_supplies=5.0 
+	manpower = 1103163
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+	local_supplies = 0.000
 }

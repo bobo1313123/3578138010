@@ -1,0 +1,25 @@
+state = { #Population Done
+	id = 1511
+	name = "STATE_1511" # Ciudad de Buenos Aires
+	manpower = 1770787
+
+	state_category = metropolis
+
+	history = {
+		owner = ARG
+		add_core_of = ARG
+		buildings = {
+			dockyard = 1
+			infrastructure = 6
+			industrial_complex = 4
+			arms_factory = 2
+		}
+		victory_points = {
+			14946 35
+		}
+	}
+
+	provinces = {
+		14946
+	}
+}

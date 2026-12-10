@@ -1,4 +1,4 @@
-﻿capital = 732 # Tsingtao
+﻿capital = 812 # Tsingtao
 
 set_stability = 0.4
 set_war_support = 0.7

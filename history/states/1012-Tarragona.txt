@@ -1,0 +1,27 @@
+state = {
+	id = 1012
+	name = "STATE_1012"
+	provinces = {
+		6812 6836 6966
+	}
+	history = {
+		owner = SPR
+		add_core_of = IBR
+		add_core_of = SPR
+		add_core_of = CAT
+		victory_points = {
+			6812 4
+		}
+		victory_points = {
+			6836 4
+		}
+
+		buildings = {
+			infrastructure = 4
+	industrial_complex = 1
+		}
+	}
+	manpower = 760396
+	buildings_max_level_factor = 1.000
+	state_category = town
+}

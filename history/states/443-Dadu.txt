@@ -1,0 +1,25 @@
+state = {
+	id = 443
+	name = "STATE_443"
+
+	history = {
+		owner = KLT
+		add_core_of = IND
+		add_core_of = KLT
+		add_core_of = RAJ
+		add_core_of = PAK
+		victory_points = {
+			16017 3
+		}
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		16017 10108
+	}
+	manpower = 597797
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+}

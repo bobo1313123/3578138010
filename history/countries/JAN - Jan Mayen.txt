@@ -1,4 +1,4 @@
-﻿capital = 892
+﻿capital = 2096
 
 if = {
 	limit = { has_aat = yes }

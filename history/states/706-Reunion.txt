@@ -1,0 +1,28 @@
+state = {
+	id = 706
+	name = "STATE_706"
+	manpower = 186637
+
+	state_category = tiny_island
+
+	history = {
+		owner = BOG
+		add_core_of = MAD
+		add_core_of = BOG
+		buildings = {
+			infrastructure = 1
+			air_base = 2
+			radar_station = 4
+			13017 = {
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			13017 1
+		}
+	}
+
+	provinces = {
+		13017
+	}
+}

@@ -1,0 +1,36 @@
+state = {
+	id = 220
+	name = "STATE_220"
+
+	history = {
+		owner = KHL
+		add_core_of = IND
+		add_core_of = KHL
+		add_core_of = PAK
+		buildings = {
+			infrastructure = 3
+			radar_station = 1
+		}
+		add_extra_state_shared_building_slots = 1
+		victory_points = {
+			9084 3
+		}
+		victory_points = {
+			16027 20
+		}
+		victory_points = {
+			18887 8
+		}
+		victory_points = {
+			18946 4
+		}
+	}
+
+	provinces = {
+		9084 16027 18887 18910 18946 18998
+	}
+	manpower = 3150822
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

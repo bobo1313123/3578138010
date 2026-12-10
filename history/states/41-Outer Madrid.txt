@@ -1,42 +1,29 @@
-state={
+state = {
 	id = 41
-	name="STATE_41"
-	resources={
-		aluminium=3
+	name = "STATE_41"
+	resources = {
+		aluminium = 3.000
 	}
 
-	history={
+	history = {
 		owner = SPR
-		
-		victory_points = {
-			858 5 
-		}
-		victory_points = {
-			939 1 
-		}
-		victory_points = {
-			3794 1 
-		}
-		victory_points = {
-			11820 2 
-		}
-		buildings = {
-			infrastructure = 3
-			arms_factory = 1
-			industrial_complex = 2
-			air_base = 2
-
-		}
+		add_core_of = IBR
 		add_core_of = SPR
+		victory_points = {
+			3794 1
+		}
 
+		buildings = {
+			radar_station = 1
+			infrastructure = 5
+			air_base = 6
+		}
 	}
 
-	provinces={
-		858 896 939 977 3794 3845 3986 6914 9767 9800 11820 13224 
+	provinces = {
+		977 3794 9767
 	}
-	manpower=1064659
-	buildings_max_level_factor=1.000
-	state_category=large_town
-
-	local_supplies=2.0 
+	manpower = 300000
+	buildings_max_level_factor = 1.000
+	state_category = town
 }

@@ -1,43 +1,37 @@
-
-state={
+state = {
 	id = 211
-	name="STATE_211"
-	manpower = 1358383
+	name = "STATE_211"
+	manpower = 793428
+
+
+	resources = {
+	}
+
 	state_category = town
 
-	history={
+	history = {
 		owner = BUL
 		add_core_of = BUL
+		victory_points = {
+			6967 6
+		}
+		victory_points = {
+			9888 5
+		}
+		victory_points = {
+			9902 10
+		}
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 2
-			9783 = {
-				naval_base = 3
-			}
+			infrastructure = 4
+			air_base = 2
+			radar_station = 3
 			9902 = {
 				naval_base = 1
 			}
 		}
-		victory_points = {
-			9783 12
-		}
-		victory_points = {
-			9902 8
-		}
-		victory_points = {
-			6967 4
-		}
-		victory_points = {
-			9888 3
-		}
-		victory_points = {
-			9769 4
-		}
 	}
 
-	provinces={
-		649 6967 9769 9783 9888 9902 9919
+	provinces = {
+		6967 9888 9902 9919
 	}
-
-	local_supplies=4.0 
 }

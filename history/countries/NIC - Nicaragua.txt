@@ -1,4 +1,4 @@
-﻿capital = 316
+﻿capital = 317
 
 oob = "NIC_1936"
 
@@ -87,7 +87,7 @@ set_convoys = 10
 }
 
 set_politics = {
-	ruling_party = TTTT
+	ruling_party = tttt
 	last_election = "1934.11.8"
 	election_frequency = 48
 	elections_allowed = no

@@ -1,0 +1,30 @@
+state = {
+	id = 1171
+	name = "STATE_1171"
+
+	resources = {
+		rubber = 2
+	}
+
+	history = {
+		owner = FWA
+		add_core_of = COG
+		add_core_of = FWA
+		add_core_of = CAR
+		victory_points = {
+			13977 1
+		}
+
+		buildings = {
+			infrastructure = 2
+			radar_station = 2
+		}
+	}
+
+	provinces = {
+		5054 6008 11012 13963 13966 13977 13987
+	}
+	manpower = 610540
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+}

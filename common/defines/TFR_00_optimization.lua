@@ -90,12 +90,8 @@ NDefines.NAITheatre.AI_THEATRE_DISTRIBUTION_MAX_SCORE = 200000
 
 
 -- Graphics, GPU
-NDefines_Graphics.NGraphics.RENDER_PASS_COUNT = 1
-NDefines_Graphics.NGraphics.DEFERRED_RENDERING_ENABLED = 0
-NDefines_Graphics.NGraphics.FORWARD_RENDERING_ENABLED = 1
 NDefines_Graphics.NGraphics.GEOMETRY_INSTANCING_ENABLED = 1
 NDefines_Graphics.NGraphics.GEOMETRY_BATCHING_ENABLED = 1
-NDefines_Graphics.NGraphics.GEOMETRY_LOD_BIAS = 2.0
 NDefines_Graphics.NGraphics.FRAMEBUFFER_RESOLUTION_SCALE = 1.0
 NDefines_Graphics.NGraphics.GPU_SKINNING_ENABLED = 1
 NDefines_Graphics.NGraphics.GPU_TESELLATION_ENABLED = 1
@@ -105,7 +101,6 @@ NDefines_Graphics.NGraphics.VRAM_MODEL_BUDGET_MB = 256
 NDefines_Graphics.NGraphics.MODEL_STREAMING_ENABLED = 1
 NDefines_Graphics.NGraphics.MODEL_STREAMING_BUDGET_MB = 256
 NDefines_Graphics.NGraphics.AMBIENT_OCCLUSION_QUALITY = 3
-NDefines_Graphics.NGraphics.GLOBAL_ILLUMINATION_ENABLED = 1
 
 -- More intervals, delays
 NDefines.NCountry.CONSTRUCTION_QUEUE_CALC_INTERVAL = 24

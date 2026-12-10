@@ -1,4 +1,4 @@
-﻿capital = 880 # Sokoto
+﻿capital = 1189 # Sokoto
 
 # Starting tech
 set_technology = {

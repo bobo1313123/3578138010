@@ -275,7 +275,7 @@ ITA_shore_up_against_france = {
 
 		# savoy piedmont
 		state = 158
-		state = 1098
+		state = 2374
 
 		value = 10
 	}
@@ -1134,7 +1134,7 @@ ITA_attack_north = {
 	ai_strategy = {
 		type = front_control
 
-		state = 841 # assault Begemder
+		state = 2467 # assault Begemder
 
 		ratio = 0.2
 
@@ -1159,7 +1159,7 @@ ITA_attack_south = {
 	ai_strategy = {
 		type = front_control
 
-		state = 837 # assault Sidamo
+		state = 678 # assault Sidamo
 
 		ratio = 0.2
 
@@ -1184,7 +1184,7 @@ ITA_attack_addis = {
 	ai_strategy = {
 		type = front_control
 
-		state = 271 # assault Addis
+		state = 1102 # assault Addis
 
 		ratio = 0.2
 
@@ -1209,7 +1209,7 @@ ITA_attack_harar = {
 	ai_strategy = {
 		type = front_control
 
-		state = 835 # assault Hararghe
+		state = 292 # assault Hararghe
 
 		ratio = 0.2
 

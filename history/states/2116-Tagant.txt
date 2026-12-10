@@ -1,0 +1,24 @@
+state = {
+	id = 2116
+	name = "STATE_2116"
+
+	history = {
+		owner = FWA
+		add_core_of = MAU
+		add_core_of = FWA
+		add_core_of = MRT
+		buildings = {
+			infrastructure = 0
+		}
+		victory_points = {
+			14245 1
+		}
+	}
+
+	provinces = {
+		14253 18004 14245 18019 13216 1962
+	}
+	manpower = 19163
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+}

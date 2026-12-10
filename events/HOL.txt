@@ -89,9 +89,9 @@ country_event = {
 
 		WAL = {
 			transfer_state = 34
-			transfer_state = 958
-			transfer_state = 1030
-			transfer_state = 1001
+			transfer_state = 34
+			transfer_state = 18
+			transfer_state = 42
 			every_owned_state = {
 				add_core_of = WAL
 			}
@@ -127,7 +127,7 @@ country_event = {
 
 		BEL = {
 			transfer_state = 6
-			transfer_state = 955
+			transfer_state = 35
 			every_owned_state = {
 				add_core_of = BEL
 			}
@@ -165,7 +165,7 @@ country_event = {
 		name = TFE_HOL_EVENT.6.a
 
 		LUX = {
-			transfer_state = 8
+			transfer_state = 1812
 			set_stability = 0.35
 			set_war_support = 0.35
 			every_owned_state = {
@@ -193,7 +193,7 @@ country_event = {
 		name = TFE_HOL_EVENT.7.a
 
 		set_capital = {
-			state = 35
+			state = 1886
 			#remember_old_capital = no
 		}
 		HOL = {
@@ -300,7 +300,7 @@ country_event = {
 				annex_country = { target = LUX }
 			}
 			else = {
-				transfer_state = 8
+				transfer_state = 1812
 			}
 		}
 

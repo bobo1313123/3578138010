@@ -1,15 +1,12 @@
-# Adjacency rules determine if an army, navy or trade can pass through the adjacency (e.g. a canal or strait).
-#
-# If two countries at war control provinces in the adjacency it is considered contested.
-# The optional triggers is_enemy, is_friend and is_neutral are evaluated in order and if one evaluates to true the corresponding rule is used.
-# If is_enemy and is_friend evaluates to false the neutral rule is used. In this case the is_neutral trigger will not be evaluated at all.
-# If is_friend and is_neutral evaluates to false the enemy rule is used.
-# If is_enemy and is_neutral evaluates to false the friend rule is used.
-# If any adjacency province controller is at war with the country the enemy rule is used, unless is_enemy evaluates to false, then the neutral rule is used.
-# If any adjacency province controller is an ally of is giving military access to the country the friend rule is used, unless is_friend evaluates to false, then the neutral rule is used.
-# Otherwise the neutral rule is used, unless is_neutral evaluates to false, then the enemy rule is used.
-#
-# The 'name' property is how you refer to the rule in adjacencies.csv
+#Adjacency rules are special rules for adjacencies
+#If smbd who is at war fights over canal/strait it is considered closed
+#Enemy status is considered if any of sides controlling the chanel is at war with country
+#Friend status is considered non of sides controlling the chanel is at war with country and one of controllers is ally of giving military access
+#Every one else is considered as neutral according to canal/strait
+#Military access considered as being friend
+#Rules needs linking from the straits that are affected by the rule ( adjacency_rule_id )
+
+#Name is how you refer to the rule in adjecencies.csv
 
 #Suez Canal
 adjacency_rule =
@@ -45,17 +42,8 @@ adjacency_rule =
 		trade = yes
 	}
 	
-	required_provinces = { 12049 1155 4073 9947 }
-
-	is_disabled = {
-		OR = {
-			has_global_flag = SUEZ_CANAL_BLOCKED
-			has_country_flag = SUEZ_CANAL_BLOCKED_FOR_COUNTRY
-			has_country_flag = SUEZ_SANCTIONS_FLAG
-		}
-		tooltip = suez_blocked_tt
-	}
-	
+	required_provinces = { 12049 4073 14423 1155 }
+		
 	icon = 12049
 	offset = { 1 0 -6 }
 }
@@ -94,7 +82,7 @@ adjacency_rule =
 		trade = yes
 	}
 	
-	required_provinces = { 4135 9945 }
+	required_provinces = { 4135 9945 15111 15113 }
 	
 	icon = 5407	
 	offset = { -31.0 0.0 -2.0 }
@@ -136,68 +124,55 @@ adjacency_rule =
 	
 	required_provinces = { 6287 3277 3325 3260 394 }
 	
-	icon = 2431
-	offset = { -2 0 -7 }
+	icon = 2455
+	offset = { -26 0 -13 }
 }
 
 #Panama Canal
-adjacency_rule = {
+adjacency_rule =
+{
 	name = "PANAMA_CANAL"
 
-	contested = {
+	contested =
+	{
 		army = no
 		navy = no
 		submarine = no
 		trade = no
 	}
-	enemy = {
+	enemy =
+	{
 		army = no
 		navy = no
 		submarine = no
 		trade = no
 	}
-	friend = {
+	friend =
+	{
 		army = yes
 		navy = yes
 		submarine = yes
 		trade = yes
 	}
-	neutral = {
+	neutral =
+	{
 		army = no
 		navy = no
 		submarine = no
 		trade = yes
 	}
 	
-	required_provinces = { 4624 7617 }
-
-	is_disabled = {
-		OR = {
-			has_global_flag = PANAMA_CANAL_BLOCKED
-			has_country_flag = PANAMA_CANAL_BLOCKED_FOR_COUNTRY
-			685 = {
-				has_dynamic_modifier = {
-					modifier = panama_canal_damaged_modifier
-					scope = THIS
-				}
-			}
-		}
-		#tooltip = disable_canal_tt
-		tooltip = kiel_canal_damaged_tt
-	}
+	required_provinces = { 14789 7617 }
 		
 	icon = 7617
 	offset = { -3 0 -2 }
 }
 
-#Marmara Strait
+#Turkish Straits
 adjacency_rule =
 {
 	name = "BOSPHORUS_STRAIT"
 
-	is_friend = {
-		TUR_is_friend_for_bosphorus = yes
-	}
 	contested =
 	{
 		army = no
@@ -221,74 +196,21 @@ adjacency_rule =
 	}
 	neutral =
 	{
-		army = no
-		navy = no
-		submarine = no
+		army = yes
+		navy = yes
+		submarine = yes
 		trade = yes
 	}
 	
 	required_provinces = { 9833 11829 }
-
-	is_disabled = {
-		has_country_flag = BOSPHORUS_STRAIT_BLOCKED_FOR_COUNTRY
-		tooltip = bosporus_strait_blocked_tt
-	}
 	
 	icon = 9833
 	offset = { -2 0 -9 }
 }
 
-#The Dardanelles
+#Kiel Canal
 adjacency_rule =
 {
-	name = "DARDANELLES_STRAIT"
-
-	is_friend = {
-		TUR_is_friend_for_dardanelles = yes
-	}
-
-	contested =
-	{
-		army = no
-		navy = no
-		submarine = no
-		trade = no
-	}
-	enemy =
-	{
-		army = no
-		navy = no
-		submarine = no
-		trade = no
-	}
-	friend =
-	{
-		army = yes
-		navy = yes
-		submarine = yes
-		trade = yes
-	}
-	neutral =
-	{
-		army = no
-		navy = no
-		submarine = no
-		trade = yes
-	}
-	
-	required_provinces = { 849 6864 }
-
-	is_disabled = {
-		has_country_flag = DARDANELLES_STRAIT_BLOCKED_FOR_COUNTRY
-		tooltip = dardanelles_strait_blocked_tt
-	}
-	
-	icon = 849
-	offset = { 3 0 -5 } 
-}
-
-#Kiel Canal
-adjacency_rule = {
 	name = "KIEL_CANAL"
 
 	contested =
@@ -321,25 +243,17 @@ adjacency_rule = {
 	}
 	
 	required_provinces = { 317 3231 3368 6257 6389 }
-
-	is_disabled = {
-		58 = {
-			has_dynamic_modifier = {
-				modifier = kiel_canal_damaged_modifier
-				scope = THIS
-			}
-		}
-		tooltip = kiel_canal_damaged_tt
-	}	
 		
-	icon = 6389
-	offset = { -9 0 2 }
+	icon = 11366
+	offset = { 5 0 -6 }
 }
 
-#Strait of Hormuz
+#The Dardanelles
 adjacency_rule =
 {
-	name = "HORMUZ_STRAIT"
+	name = "MARMARA_CANAL"
+
+	#is_friend = {}
 
 	contested =
 	{
@@ -370,43 +284,327 @@ adjacency_rule =
 		trade = yes
 	}
 	
-	required_provinces = { 13369 7982 4959 13312 }
+	required_provinces = { 849 6864 }
+
+	#is_disabled = {}
 		
-	icon = 13369
-	offset = { 2 0 12 }
+	icon = 849
+	offset = { 3 0 -5 }
 }
+#Magellan Strait
+adjacency_rule =
+{
+	name = "MAGELLAN_STRAIT"
 
-#Strait of Otranto 
-adjacency_rule = {
-	name = "OTRANTO_STRAIT" 
-
-	contested = {
+	contested =
+	{
+		army = no
+		navy = yes
+		submarine = yes
+		trade = no
+	}
+	enemy =
+	{
 		army = no
 		navy = no
 		submarine = yes
 		trade = no
 	}
-	enemy = {
-		army = no
-		navy = no
-		submarine = yes
-		trade = no
-	}
-	friend = {
+	friend =
+	{
 		army = yes
 		navy = yes
 		submarine = yes
 		trade = yes
 	}
-	neutral = {
+	neutral =
+	{
 		army = yes
 		navy = yes
 		submarine = yes
 		trade = yes
 	}
 	
-	required_provinces = { 6979 11767 }
+	required_provinces = { 5215 14798 }
+	
+	icon = 14797
+	offset = { -31.0 0.0 -2.0 }
+}
+#Beagle Channel
+adjacency_rule =
+{
+	name = "BEAGLE_CHANNEL"
+
+	contested =
+	{
+		army = no
+		navy = yes
+		submarine = yes
+		trade = no
+	}
+	enemy =
+	{
+		army = no
+		navy = no
+		submarine = yes
+		trade = no
+	}
+	friend =
+	{
+		army = yes
+		navy = yes
+		submarine = yes
+		trade = yes
+	}
+	neutral =
+	{
+		army = yes
+		navy = yes
+		submarine = yes
+		trade = yes
+	}
+	
+	required_provinces = { 15105 11009 }
+	
+	icon = 15100
+	offset = { -31.0 0.0 -2.0 }
+}
+
+adjacency_rule =
+{
+	name = "MESSINA_STRAIT"
+
+	contested =
+	{
+		army = no
+		navy = no
+		submarine = yes
+		trade = no
+	}
+	enemy =
+	{
+		army = no
+		navy = no
+		submarine = yes
+		trade = no
+	}
+	friend =
+	{
+		army = yes
+		navy = yes
+		submarine = yes
+		trade = yes
+	}
+	neutral =
+	{
+		army = yes
+		navy = yes
+		submarine = yes
+		trade = yes
+	}
+	
+	required_provinces = { 9990 4159 }
+	
+	icon = 5681	
+	offset = { -1.0 0.0 2.0 }
+}
+
+#Strait of Hormuz
+adjacency_rule =
+{
+	name = "HORMUZ_STRAIT"
+
+	contested =
+	{
+		army = no
+		navy = no
+		submarine = yes
+		trade = no
+	}
+	enemy =
+	{
+		army = no
+		navy = no
+		submarine = no
+		trade = no
+	}
+	friend =
+	{
+		army = yes
+		navy = yes
+		submarine = yes
+		trade = yes
+	}
+	neutral =
+	{
+		army = yes
+		navy = yes
+		submarine = yes
+		trade = yes
+	}
+	
+	required_provinces = { 10904 7982 13468 13590 }
 		
-	icon = 6979
-	offset = { 9 0 6 }
+	icon = 2919
+	offset = { 2 0 12 }
+}
+
+
+adjacency_rule =
+{
+	name = "BAB_AL_MANDAB_STRAIT"
+
+	contested =
+	{
+		army = no
+		navy = no
+		submarine = yes
+		trade = no
+	}
+	enemy =
+	{
+		army = no
+		navy = no
+		submarine = yes
+		trade = no
+	}
+	friend =
+	{
+		army = yes
+		navy = yes
+		submarine = yes
+		trade = yes
+	}
+	neutral =
+	{
+		army = yes
+		navy = yes
+		submarine = yes
+		trade = yes
+	}
+	
+	required_provinces = { 4985 5074 }
+		
+	icon = 2776
+	offset = { -2 0 6 }
+}
+
+#Ofqui Canal
+adjacency_rule =
+{
+	name = "AYSEN_CANAL"
+
+	contested =
+	{
+		army = no
+		navy = no
+		submarine = no
+		trade = no
+	}
+	enemy =
+	{
+		army = no
+		navy = no
+		submarine = no
+		trade = no
+	}
+	friend =
+	{
+		army = yes
+		navy = yes
+		submarine = yes
+		trade = yes
+	}
+	neutral =
+	{
+		army = no
+		navy = no
+		submarine = no
+		trade = yes
+	}
+	
+	required_provinces = { 5159 10961 }
+		
+	icon = 5159
+	offset = { 5 0 -6 }
+}
+
+#blocks off the ice-bound Northwest Passage
+adjacency_rule =
+{
+	name = "NORTHWEST_PASSAGE"
+
+	contested =
+	{
+		army = no
+		navy = no
+		submarine = no
+		trade = no
+	}
+	enemy =
+	{
+		army = no
+		navy = no
+		submarine = no
+		trade = no
+	}
+	friend =
+	{
+		army = no
+		navy = no
+		submarine = yes
+		trade = no
+	}
+	neutral =
+	{
+		army = no
+		navy = no
+		submarine = no
+		trade = no
+	}
+	
+	required_provinces = { 16853 16865 }
+		
+	icon = 17120
+	offset = { 0 0 0 }
+}
+
+#blocks off the ice-bound Northern Sea Route over Russia
+adjacency_rule =
+{
+	name = "NORTHERN_SEA_ROUTE"
+
+	contested =
+	{
+		army = no
+		navy = no
+		submarine = no
+		trade = no
+	}
+	enemy =
+	{
+		army = no
+		navy = no
+		submarine = no
+		trade = no
+	}
+	friend =
+	{
+		army = no
+		navy = no
+		submarine = yes
+		trade = yes
+	}
+	neutral =
+	{
+		army = no
+		navy = no
+		submarine = no
+		trade = no
+	}
+	
+	required_provinces = { 8461 16820 16870 16871 16866 16868 }
+		
+	icon = 17099
+	offset = { 0 0 0 }
 }

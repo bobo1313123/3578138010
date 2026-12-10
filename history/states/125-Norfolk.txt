@@ -1,0 +1,26 @@
+state = {
+	id = 125
+	name = "STATE_125"
+	manpower = 616426
+	state_category = town
+	history = {
+		owner = ENG
+		add_core_of = ENG
+		add_core_of = BRC
+		victory_points = {
+			322 10
+		}
+		victory_points = {
+			3287 2
+		}
+
+		buildings = {
+			infrastructure = 5
+			anti_air_building = 1
+			radar_station = 1
+		}
+	}
+	provinces = {
+		3287 322 16334 16364 16365
+	}
+}

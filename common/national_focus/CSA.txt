@@ -48,7 +48,6 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			1423 = { set_demilitarized_zone = yes }
 			unlock_decision_category_tooltip = CSA_Richmond_Confederation
 				set_power_balance = {
     			id = CSA_Development_of_the_AP

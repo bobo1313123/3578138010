@@ -1,0 +1,27 @@
+state = {
+	id = 2107
+	name = "STATE_2107"
+	manpower = 56
+
+	state_category = tiny_island
+
+	history = {
+		owner = BTG
+		add_core_of = CHL
+		add_core_of = BTG
+		add_core_of = ARG
+		buildings = {
+			infrastructure = 1
+			17939 = {
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			17939 1
+		}
+	}
+
+	provinces = {
+		17939
+	}
+}

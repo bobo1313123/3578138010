@@ -25,8 +25,8 @@
 					every_owned_state = {
 						remove_core_of = ROL
 					}
-					transfer_state = 8
-					transfer_state = 1001
+					transfer_state = 1812
+					transfer_state = 42
 					8 = { add_core_of = GER remove_core_of = HOL }
 					1001 = { add_core_of = GER remove_core_of = HOL }
 
@@ -34,8 +34,8 @@
 						limit = { country_exists = FRA }
 						FRA = {
 							transfer_state = 34
-							transfer_state = 958
-							transfer_state = 1030
+							transfer_state = 34
+							transfer_state = 18
 						}
 						34 = { add_core_of = FRA remove_core_of = HOL }
 						958 = { add_core_of = FRA remove_core_of = HOL }

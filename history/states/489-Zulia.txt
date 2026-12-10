@@ -1,0 +1,33 @@
+state = {
+	id = 489
+	name = "STATE_489"
+	resources = {
+		oil = 162.000
+	}
+
+	history = {
+		owner = VEN
+		add_core_of = VEN
+		add_core_of = BOL
+		add_core_of = PRU
+		add_core_of = COL
+		buildings = {
+			infrastructure = 4
+			1944 = {
+				naval_base = 5
+			}
+	industrial_complex = 1
+		}
+		victory_points = {
+			1944 20
+		}
+	}
+
+	provinces = {
+		1944 1997 7931 8092 12772 17370 17372 17384
+	}
+	manpower = 419187
+	buildings_max_level_factor = 1.000
+	state_category = city
+	local_supplies = 0.000
+}

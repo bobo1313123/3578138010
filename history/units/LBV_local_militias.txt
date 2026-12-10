@@ -33,7 +33,7 @@ units = {
 	}
 	division = {
 		name = "1.“二月”"
-		location = 6606
+		location = 14664
 		division_template = "地方民兵"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.8

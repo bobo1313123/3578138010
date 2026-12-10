@@ -30,7 +30,7 @@ units = {
 	}
 	division = {
 		name = "3e Légion wallonne"
-		location = 11519
+		location = 6537
 		division_template = "Légion wallonne"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.7

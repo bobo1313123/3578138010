@@ -1,4 +1,4 @@
-﻿capital = 538
+﻿capital = 1034
 
 oob = "ANG_1936"
 

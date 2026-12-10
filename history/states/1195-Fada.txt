@@ -1,0 +1,24 @@
+state = {
+	id = 1195
+	name = "STATE_1195"
+
+	history = {
+		owner = FWA
+		add_core_of = CHD
+		add_core_of = FWA
+		add_core_of = CHA
+		victory_points = {
+			14222 1
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		4902 14199 14201 14222 14235 14239
+	}
+	manpower = 16780
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+}

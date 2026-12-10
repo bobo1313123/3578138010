@@ -1,34 +1,45 @@
-state={
+state = {
 	id = 167
-	name="STATE_167"
-	manpower = 870124
-	
-	state_category = large_town
-	buildings_max_level_factor=1.000
+	name = "STATE_167"
 
-	history={
+	history = {
 		owner = SPR
+		add_core_of = IBR
+		add_core_of = SPR
+		victory_points = {
+			962 10
+		}
+		victory_points = {
+			4098 7
+		}
 		victory_points = {
 			6906 20
 		}
 		victory_points = {
 			6959 2
 		}
-		buildings = {
-			infrastructure = 3 #was: 6
-			dockyard = 2
-			industrial_complex = 1
-			air_base = 2
-			6906 = {
-				naval_base = 3
-			}
+		victory_points = {
+			9889 5
 		}
-		add_core_of = SPR
+		buildings = {
+			infrastructure = 5
+			dockyard = 1
+			infrastructure = 5
+			air_base = 3
+			6906 = {
+				naval_base = 5
+			}
+			4098 = {
+				naval_base = 2
+			}
+	industrial_complex = 3
+		}
 	}
 
-	provinces={
-		3799 6906 6856 6959
+	provinces = {
+		962 3799 4098 6856 6906 6959 9889
 	}
-
-	local_supplies=0.0 
+	manpower = 1040000
+	buildings_max_level_factor = 1.000
+	state_category = city
 }

@@ -1,0 +1,28 @@
+state = {
+	id = 1633
+	name = "STATE_1633"
+	manpower = 170604
+
+	state_category = pastoral
+
+	history = {
+		owner = URG
+		add_core_of = URG
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			12440 2
+		}
+		victory_points = {
+			12468 5
+		}
+		victory_points = {
+			15302 5
+		}
+	}
+
+	provinces = {
+		12440 12468 15302
+	}
+}

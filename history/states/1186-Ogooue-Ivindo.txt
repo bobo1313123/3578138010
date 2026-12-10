@@ -1,0 +1,28 @@
+state = {
+	id = 1186
+	name = "STATE_1186"
+	resources = {
+		steel = 8.000
+	}
+
+	history = {
+		owner = FWA
+		add_core_of = COG
+		add_core_of = FWA
+		add_core_of = GAB
+		victory_points = {
+			8244 3
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		2080 8244 10948 11827 13931 13943 13945 13950
+	}
+	manpower = 105411
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

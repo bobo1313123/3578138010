@@ -51,77 +51,77 @@ units = {
 	}
     division = {
 		name = "顺化兵团"
-		location = 1302
+		location = 7280
 		division_template = "步兵团"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 	}
     division = {
 		name = "西原兵团"
-		location = 1605
+		location = 12109
 		division_template = "步兵团"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 	}
     division = {
     	name = "柬埔寨驻军"
-    	location = 1324
+    	location = 4401
     	division_template = "非正规兵团"
     	start_experience_factor = 0.1
     	start_equipment_factor = 0.7
     }
     division = {
     	name = "马德望驻军"
-    	location = 4251
+    	location = 1396
     	division_template = "非正规兵团"
     	start_experience_factor = 0.1
     	start_equipment_factor = 0.7
     }
     division = {
     	name = "三角洲驻军"
-    	location = 12133
+    	location = 19133
     	division_template = "非正规兵团"
     	start_experience_factor = 0.1
     	start_equipment_factor = 0.7
     }
     division = {
     	name = "平顺驻军"
-    	location = 12204
+    	location = 1285
     	division_template = "非正规兵团"
     	start_experience_factor = 0.1
     	start_equipment_factor = 0.7
     }
     division = {
     	name = "南中驻军"
-    	location = 4334
+    	location = 1300
     	division_template = "非正规兵团"
     	start_experience_factor = 0.1
     	start_equipment_factor = 0.7
     }
     division = {
     	name = "北骑军"
-    	location = 10103
+    	location = 12075
     	division_template = "安南骑军"
     	start_experience_factor = 0.5
     	start_equipment_factor = 1
     }
     division = {
     	name = "中骑军"
-    	location = 10238
+    	location = 10195
     	division_template = "安南骑军"
     	start_experience_factor = 0.5
     	start_equipment_factor = 1
     }
     division = {
     	name = "南骑军"
-    	location = 4639
+    	location = 19091
     	division_template = "安南骑军"
     	start_experience_factor = 0.5
     	start_equipment_factor = 1
     }
     division = {
     	name = "法械教导部队"
-    	location = 4075
+    	location = 19086
     	division_template = "教导师"
     	start_experience_factor = 0.75
     	start_equipment_factor = 1

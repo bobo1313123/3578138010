@@ -1,4 +1,4 @@
-﻿capital = 301
+capital = 302
 
 oob = "BOL_1935"
 

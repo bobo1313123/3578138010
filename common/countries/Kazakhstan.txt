@@ -6,4 +6,4 @@
 graphical_culture = asian_gfx
 graphical_culture_2d = asian_2d
 
-color = { 8 184 203 } #light blue/teal?
+color = { 70 163 174 } #light blue/teal?

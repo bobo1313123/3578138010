@@ -1,4 +1,4 @@
-﻿capital = 37
+capital = 2463
 load_focus_tree = generic_focus
 if = {
 	limit = { has_dlc = "Arms Against Tyranny" }

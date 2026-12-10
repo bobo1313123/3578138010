@@ -1,4 +1,4 @@
-﻿capital = 542
+capital = 1076
 
 oob = "MZB_1936"
 

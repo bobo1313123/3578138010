@@ -1,0 +1,24 @@
+state = {
+	id = 660
+	name = "STATE_660"
+	resources = {
+		rubber = 4.000
+	}
+
+	history = {
+		owner = FWA
+		add_core_of = CHD
+		add_core_of = FWA
+		add_core_of = CHA
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		3123 4897 14171 14176
+	}
+	manpower = 27000
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+}

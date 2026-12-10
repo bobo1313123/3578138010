@@ -1,4 +1,4 @@
-﻿capital = 993 # Nizwa
+﻿capital = 914 # Nizwa
 
 # Starting tech
 set_technology = {

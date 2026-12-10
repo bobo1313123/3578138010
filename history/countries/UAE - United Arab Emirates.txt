@@ -1,4 +1,4 @@
-﻿capital = 649 # Abu Dhabi
+﻿capital = 658 # Abu Dhabi
 
 #oob = ""
 

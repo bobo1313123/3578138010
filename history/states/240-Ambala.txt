@@ -1,0 +1,26 @@
+state = {
+	id = 240
+	name = "STATE_240"
+	history = {
+		owner = KHL
+		add_core_of = IND
+		add_core_of = KHL
+		add_core_of = RAJ
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			2032 5
+		}
+		victory_points = {
+			16038 10
+		}
+	}
+
+	provinces = {
+		2032 16038
+	}
+	manpower = 2873430
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+}

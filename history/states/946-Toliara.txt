@@ -1,0 +1,27 @@
+state = {
+	id = 946
+	name = "STATE_946"
+	provinces = {
+		15931
+	}
+	history = {
+		owner = FRA
+		add_core_of = FRA
+		add_core_of = MAD
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+			dockyard = 1
+			15931 = {
+				naval_base = 3
+			}
+		}
+		victory_points = {
+			15931 3
+		}
+	}
+
+	manpower = 31375
+	buildings_max_level_factor = 1.000
+	state_category = town
+}

@@ -1,0 +1,28 @@
+state = {
+	id = 1206
+	name = "STATE_1206"
+	resources = {
+		oil = 8.000
+	}
+
+	history = {
+		owner = FWA
+		add_core_of = CAO
+		add_core_of = FWA
+		add_core_of = CHA
+		victory_points = {
+			2081 1
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		2081 9152 14137 14143 15580
+	}
+	manpower = 235000
+	buildings_max_level_factor = 1.000
+	state_category = rural
+	local_supplies = 0.000
+}

@@ -30,35 +30,35 @@ division_template = {
 units = {
 	division = {
 		name = "法兰西殖民部队"
-		location = 8122
+		location = 14014
 		division_template = "殖民军"
 		start_experience_factor = 0.6
 		start_equipment_factor = 1
 	}
 	division = {
 		name = "治安部队"
-		location = 8034
+		location = 13998
 		division_template = "治安军"
 		start_experience_factor = 0.1
 		start_equipment_factor = 1
 	}
     division = {
 		name = "治安部队"
-		location = 2025
+		location = 1932
 		division_template = "治安军"
 		start_experience_factor = 0.1
 		start_equipment_factor = 1
 	}
     division = {
 		name = "治安部队"
-		location = 2094
+		location = 14059
 		division_template = "治安军"
 		start_experience_factor = 0.1
 		start_equipment_factor = 1
 	}
     division = {
     	name = "骑警"
-    	location = 1909
+    	location = 15389
     	division_template = "法兰西骑警"
     	start_experience_factor = 0.7
     	start_equipment_factor = 1

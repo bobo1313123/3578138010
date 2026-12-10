@@ -1,4 +1,4 @@
-﻿capital = 277
+capital = 277
 
 oob = "MEX_1936"
 
@@ -17,7 +17,7 @@ set_technology = {
 
 
 set_politics = {
-	ruling_party = socialism
+	ruling_party = Socialism
 	last_election = "1934.7.1"
 	election_frequency = 72
 	elections_allowed = yes

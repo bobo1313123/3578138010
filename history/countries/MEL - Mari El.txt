@@ -1,4 +1,4 @@
-﻿capital = 811 #Yoshkar-Ola
+﻿capital = 854 #Yoshkar-Ola
 
 #oob = "MEL_1936"
 

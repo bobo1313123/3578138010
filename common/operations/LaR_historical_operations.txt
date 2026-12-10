@@ -15,12 +15,12 @@ heavy_water_raid = { ### 1/50
 		OR = {
 			network_strength = {
 				target = GER
-				state = 110
+				state = 2133
 				value > 50
 			}
 			network_strength = {
 				target = NOR
-				state = 110
+				state = 2133
 				value > 50
 			}
 		}
@@ -38,14 +38,14 @@ heavy_water_raid = { ### 1/50
 		}
 		OR = {
 			AND = {
-				GER = { controls_state = 110 }
+				GER = { controls_state = 2133 }
 				network_national_coverage = {
 					target = GER
 					value > 0
 				}
 			}
 			AND = {
-				NOR = { controls_state = 110 }
+				NOR = { controls_state = 2133 }
 				network_national_coverage = {
 					target = NOR
 					value > 0

@@ -1,0 +1,47 @@
+state = {
+	id = 109
+	name = "STATE_109"
+
+	resources = {
+		chromium = 6
+	}
+
+	history = {
+		owner = CRO
+		add_core_of = CRO
+		buildings = {
+			infrastructure = 6
+			air_base = 4
+	industrial_complex = 1
+	arms_factory = 1
+		}
+		victory_points = {
+			3592 5
+		}
+		victory_points = {
+			11581 20
+		}
+		victory_points = {
+			11594 3
+		}
+		victory_points = {
+			13372 1
+		}
+		victory_points = {
+			18153 3
+		}
+		victory_points = {
+			18154 1
+		}
+		victory_points = {
+			18164 2
+		}
+	}
+
+	provinces = {
+		624 3592 11581 13372 11594 18153 18164 18154
+	}
+	manpower = 1200000
+	buildings_max_level_factor = 1.000
+	state_category = city
+}

@@ -10,9 +10,6 @@ bookmarks = {
 			history = "TVE_Content_not_suitable_for_play_bookmark_country_desc"
 			ideology = Authoritarianism
 			ideas={
-				CHI_Good_Constitution #宪治稳实业兴
-				CHI_State_Divergences #国心两歧
-				CHI_Questioned_Jiaxu_Congress #备受争议的“甲戌国会”
 			}
 			focuses = {
 				
@@ -50,5 +47,9 @@ bookmarks = {
 				
 			}
 		}
+		effect = {
+			randomize_weather = 22345
+		}
+
 	}
 }

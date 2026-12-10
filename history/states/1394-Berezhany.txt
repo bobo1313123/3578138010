@@ -1,0 +1,27 @@
+state = {
+	id = 1394
+	name = "STATE_1394"
+
+	manpower = 350000
+	state_category = pastoral
+
+	history = {
+		owner = PUK
+		add_core_of = GGN
+		add_core_of = POL
+		add_core_of = PUK
+		add_core_of = UKR
+		victory_points = {
+			491 1
+		}
+		buildings = {
+			infrastructure = 4
+	industrial_complex = 2
+	arms_factory = 1
+		}
+	}
+
+	provinces = {
+		491 11427
+	}
+}

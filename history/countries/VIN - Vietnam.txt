@@ -1,4 +1,4 @@
-﻿capital = 662
+capital = 1452
 oob = "VIN_1935"
 set_stability = 0.57
 set_war_support = 0.44

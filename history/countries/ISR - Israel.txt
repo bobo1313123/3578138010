@@ -1,4 +1,4 @@
-﻿capital = 452
+capital = 1201
 oob = "ISR_1935"
 set_stability = 0.25
 set_war_support = 0.51

@@ -1,39 +1,45 @@
-
-state={
+state = { #Population Done
 	id = 15
-	name="STATE_15"
-	manpower = 432229
-	resources={
-		steel=21 # was: 36
+	name = "STATE_15"
+	resources = {
+		steel = 29.000
 	}
-	
-	state_category = city
 
-	history={
+	history = {
 		owner = FRA
-		victory_points = {
-			9578 10
-		}
-		victory_points = {
-			3549 5
-		}
-		victory_points = {
-			13417 3
-		}
-		
-		
-		
-		buildings = {
-			infrastructure = 4
-			industrial_complex = 2
-			air_base = 6
-		}
+		add_core_of = FRS
 		add_core_of = FRA
+		victory_points = {
+			485 1
+		}
+		victory_points = {
+			6569 1
+		}
+		victory_points = {
+			9434 5
+		}
+		victory_points = {
+			11563 10
+		}
+		buildings = {
+			infrastructure = 6
+			air_base = 6
+			radar_station = 1
+			dockyard = 1
+			9434 = {
+				naval_base = 5
+				coastal_bunker = 3
+			}
+			485 = {
+				coastal_bunker = 3
+			}
+		}
 	}
 
-	provinces={
-		9578 3549 13417
+	provinces = {
+		485 6569 9434 11563
 	}
-
-	local_supplies=0.0 
+	manpower = 1009839
+	buildings_max_level_factor = 1.000
+	state_category = city
 }

@@ -1,4 +1,4 @@
-﻿capital = 809 #Khiva
+﻿capital = 2194 #Khiva
 
 #oob = "KHI_1936"
 

@@ -1,0 +1,30 @@
+state = {
+	id = 326
+	name = "STATE_326"
+	manpower = 3346600
+	state_category = city
+	history = {
+		owner = GAD
+		add_core_of = GNG
+		add_core_of = GAD
+		add_core_of = PRC
+		add_core_of = CHI
+		victory_points = {
+			10062 45
+		}
+		buildings = {
+			infrastructure = 6
+			radar_station = 1
+			air_base = 7
+			dockyard = 2
+			10062 = {
+				naval_base = 9
+				coastal_bunker = 1
+			}
+		}
+	}
+	provinces = {
+		10062
+	}
+	buildings_max_level_factor = 0.750
+}

@@ -1,4 +1,4 @@
-﻿capital = 406 #vladivostok
+﻿capital = 408 #vladivostok
 
 #oob = "VLA_1936"
 

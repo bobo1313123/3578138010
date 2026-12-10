@@ -1,4 +1,4 @@
-﻿capital = 992 # Manama
+﻿capital = 1789 # Manama
 
 #oob = ""
 

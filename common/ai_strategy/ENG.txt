@@ -1137,28 +1137,28 @@ ENG_home_guard = {
 	enable = {
 		any_enemy_country = {
 			OR = {
-				controls_state = 539
+				controls_state = 778
 				controls_state = 14
-				controls_state = 785
+				controls_state = 1294
 				controls_state = 29
 				controls_state = 6
-				controls_state = 35
+				controls_state = 1886
 				controls_state = 7
 				controls_state = 36
 				controls_state = 56
-				controls_state = 59
+				controls_state = 188
 				controls_state = 58
-				controls_state = 909
-				controls_state = 912
-				controls_state = 99
-				controls_state = 142
-				controls_state = 337
+				controls_state = 2003
+				controls_state = 106
+				controls_state = 1372
+				controls_state = 2139
+				controls_state = 339
 				controls_state = 100
-				controls_state = 922
-				controls_state = 30
+				controls_state = 503
+				controls_state = 791
 				controls_state = 23
 				controls_state = 19
-				controls_state = 806
+				controls_state = 232
 			}
 		}
 		surrender_progress < 0.01
@@ -2751,7 +2751,7 @@ ENG_to_tobruk = {
 	ai_strategy = {
 		type = front_control
 
-		state = 451 #derna
+		state = 453 #derna
 
 		ratio = 0.1
 

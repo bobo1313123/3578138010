@@ -15,7 +15,7 @@ division_template = {
 units = {
 	division = {
 		name = "1ste Vlaamse Wacht"
-		location = 516
+		location = 6598
 		division_template = "Vlaamse Wacht"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.4
@@ -29,35 +29,35 @@ units = {
 	}
 	division = {
 		name = "3de Vlaamse Wacht"
-		location = 6446
+		location = 6560
 		division_template = "Vlaamse Wacht"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.4
 	}
 	division = {
 		name = "Antwerpse Militie"
-		location = 6598
+		location = 3262
 		division_template = "Vlaamse Wacht"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.4
 	}
 	division = {
 		name = "Vlaamse Landstorm"
-		location = 9574
+		location = 6500
 		division_template = "Vlaamse Wacht"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.4
 	}
 	division = {
 		name = "Vlaamse Landstorm"
-		location = 11419
+		location = 6496
 		division_template = "Vlaamse Wacht"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.4
 	}
 	division = {
 		name = "Vlaamse Landstorm"
-		location = 13516
+		location = 15482
 		division_template = "Vlaamse Wacht"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.4

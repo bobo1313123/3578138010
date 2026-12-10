@@ -1,4 +1,4 @@
-﻿capital = 158 #都灵
+capital = 158 #都灵
 oob = "ITA_1935"
 set_stability = 0.31
 set_war_support = 0.58

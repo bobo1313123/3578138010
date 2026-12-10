@@ -95,32 +95,32 @@
 					
 					}
 					GER = {
-						transfer_state = 743
-						transfer_state = 995
 						transfer_state = 5
-						transfer_state = 997
-						transfer_state = 188
+						transfer_state = 5
+						transfer_state = 5
+						transfer_state = 5
+						transfer_state = 5
 					}
 					BAY = {
-						transfer_state = 54
+						transfer_state = 53
 						transfer_state = 52 
 						transfer_state = 53
 						set_cosmetic_tag = AUS_POPCOLOR
 					}
 					RHI = {
+						transfer_state = 1811
 						transfer_state = 42
-						transfer_state = 51
 						set_cosmetic_tag = AUS_POPCOLOR
 					}
 					HAN = {
 						transfer_state = 56
-						transfer_state = 57
-						transfer_state = 1000
-						transfer_state = 59
+						transfer_state = 1373
+						transfer_state = 55
+						transfer_state = 188
 						set_cosmetic_tag = AUS_POPCOLOR
 					}
 					SAX = {
-						transfer_state = 65
+						transfer_state = 66
 						set_cosmetic_tag = AUS_POPCOLOR
 					}
 					MEK = {
@@ -128,7 +128,7 @@
 						set_cosmetic_tag = AUS_POPCOLOR
 					}
 					SHL = {
-						transfer_state = 887
+						transfer_state = 774
 						transfer_state = 58
 						set_cosmetic_tag = DEN_POPCOLOR
 					}

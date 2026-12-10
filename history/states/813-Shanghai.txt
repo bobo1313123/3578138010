@@ -1,0 +1,36 @@
+state = {
+	id = 813
+	name = "STATE_813"
+	resources = {
+		steel = 12.000
+	}
+
+	history = {
+		owner = SHH
+		add_core_of = SHH
+		add_core_of = CHI
+		add_core_of = PRC
+		buildings = {
+			infrastructure = 6
+			air_base = 5
+			7014 = {
+				naval_base = 5
+			}
+			dockyard = 2
+		}
+		victory_points = {
+			7014 60
+		}
+		victory_points = {
+			19809 4
+		}
+	}
+
+	provinces = {
+		7014 12076 19858 19809
+	}
+	manpower = 10306547
+	buildings_max_level_factor = 1.000
+	state_category = metropolis
+	local_supplies = 0.000
+}

@@ -1,4 +1,4 @@
-﻿capital = 358 #华盛顿特区
+capital = 360 #费城
 oob = "USA_1935"
 set_naval_oob = "USA_navy_1935"
 set_air_oob = "USA_air_1935"
@@ -300,4 +300,10 @@ add_equipment_to_stockpile = {#MT-35 库存
 	amount = 100
 	producer = USA
 	variant_name = "MT-35"
+}
+
+set_autonomy = {
+	target = BAH
+	autonomous_state = autonomy_colony
+	freedom_level = 0.5
 }

@@ -1,4 +1,4 @@
-﻿capital = 1037
+capital = 786
 
 set_oob = "FRA_TFE"
 add_command_power = 20
@@ -77,4 +77,10 @@ add_ideas = {
 add_timed_idea = {
 	idea = The_aftermath_of_the_London_stock_market_crash
 	days = 200
+}
+
+set_autonomy = {
+	target = BAS
+	autonomous_state = autonomy_colony
+	freedom_level = 0.5
 }

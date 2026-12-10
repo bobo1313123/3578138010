@@ -1,4 +1,4 @@
-﻿capital = 321
+capital = 1901
 
 oob = "NEP_1936"
 

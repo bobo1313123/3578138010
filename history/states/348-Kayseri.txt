@@ -1,0 +1,33 @@
+state = {
+	id = 348
+	name = "STATE_348"
+	resources = {
+		chromium = 16.000
+	}
+
+	history = {
+		owner = TUR
+		add_core_of = TUR
+		victory_points = {
+			921 10
+		}
+		victory_points = {
+			961 1
+		}
+		victory_points = {
+			3903 10
+		}
+		buildings = {
+			infrastructure = 3
+		}
+		add_extra_state_shared_building_slots = 1
+	}
+
+	provinces = {
+		921 961 3903 3950 6888 6950 6977 9761 9777 16252 18468 18470
+	}
+	manpower = 1148288
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

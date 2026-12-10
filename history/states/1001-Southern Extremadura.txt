@@ -1,0 +1,36 @@
+state = {
+	id = 1001
+	name = "STATE_1001"
+	resources = {
+		tungsten = 5
+	}
+	provinces = {
+		809 931 985 3930 6902 6948 6954 9925 11798 11851
+	}
+	history = {
+		owner = SPR
+		add_core_of = IBR
+		add_core_of = SPR
+		victory_points = {
+			931 3
+		}
+		victory_points = {
+			3930 2
+		}
+		victory_points = {
+			6902 1
+		}
+		victory_points = {
+			6954 2
+		}
+		victory_points = {
+			11851 9
+		}
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	manpower = 700000
+	buildings_max_level_factor = 1.000
+	state_category = rural
+}

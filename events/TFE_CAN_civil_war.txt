@@ -13,18 +13,10 @@ country_event = {
 
 	immediate = {
 		USA = {
-			transfer_state = 384
-			transfer_state = 383
-			transfer_state = 1011
+			transfer_state = 386
+			transfer_state = 385
+			transfer_state = 386
 		}
-		838 = {set_demilitarized_zone = yes}
-		839 = {set_demilitarized_zone = yes}
-		840 = {set_demilitarized_zone = yes}
-		841 = {set_demilitarized_zone = yes}
-		465 = {set_demilitarized_zone = yes}
-		467 = {set_demilitarized_zone = yes}
-		468 = {set_demilitarized_zone = yes}
-		471 = {set_demilitarized_zone = yes}
 
 		471 = {add_core_of = CPR}
 		468 = {add_core_of = CPR}
@@ -71,14 +63,6 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		838 = {set_demilitarized_zone = no}
-		839 = {set_demilitarized_zone = no}
-		840 = {set_demilitarized_zone = no}
-		841 = {set_demilitarized_zone = no}
-		465 = {set_demilitarized_zone = no}
-		467 = {set_demilitarized_zone = no}
-		468 = {set_demilitarized_zone = no}
-		471 = {set_demilitarized_zone = no}
 
 		QUE = { load_oob = "QUE_1935" }
 		CPR = { load_oob = "CPR_1935" }

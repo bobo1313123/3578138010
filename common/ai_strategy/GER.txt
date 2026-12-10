@@ -714,7 +714,7 @@ GER_danzig_of_war_preparation = {
 		}
 		NOT = {
 			has_completed_focus = GER_danzig_or_war
-			owns_state = 85
+			owns_state = 5
 		}
 		country_exists = POL
 	}
@@ -726,7 +726,7 @@ GER_danzig_of_war_preparation = {
 				has_completed_focus = GER_danzig_or_war
 				GER = { has_war_with = POL }
 			}
-			owns_state = 85
+			owns_state = 5
 		}
 	}
 
@@ -768,8 +768,8 @@ GER_blitzkrieg_poland = {
 
 	ai_strategy = {
 		type = force_concentration_target_weight
-		state = 87 # Lodz
-		state = 10 # Warsaw
+		state = 1383 # Lodz
+		state = 1381 # Warsaw
 
 		value = 25 # +25%
 	}
@@ -813,7 +813,7 @@ GER_blitzkrieg_russia_with_force_concentration = {
 
 	ai_strategy = {
 		type = force_concentration_target_weight
-		state = 206 # Minsk
+		state = 1404 # Minsk
 		state = 202 # Kyiv
 
 		value = 25 # +25%
@@ -1337,7 +1337,7 @@ GER_force_concentration_through_maginot_hurts_too_much = {
 	}
 	ai_strategy = {
 		type = force_concentration_target_weight
-		state = 18 # Champagne
+		state = 1625 # Champagne
 		value = -50 # -50 % / Let's try to avoid the areas behind the Maginot. It is risky, as we might end up trying to go through it anyways then
 	}
 	ai_strategy = {
@@ -1814,7 +1814,7 @@ GER_start_the_blitz = {
 	enable = {
 		is_historical_focus_on = yes
 		has_war_with = ENG
-		ENG = { controls_state = 126 } # Checks that they control London
+		ENG = { controls_state = 2011 } # Checks that they control London
 		FRA = { has_capitulated = yes }
 		NOT = { has_war_with = SOV }
 		date > 1940.1.1
@@ -1842,7 +1842,7 @@ GER_upgrade_the_blitz = {
 	enable = {
 		is_historical_focus_on = yes
 		has_war_with = ENG
-		ENG = { controls_state = 126 } # Checks that they control London
+		ENG = { controls_state = 2011 } # Checks that they control London
 		FRA = { has_capitulated = yes }
 		NOT = { has_war_with = SOV }
 		date > 1940.3.1
@@ -1864,7 +1864,7 @@ GER_upgrade_the_blitz_again = {
 	enable = {
 		is_historical_focus_on = yes
 		has_war_with = ENG
-		ENG = { controls_state = 126 } # Checks that they control London
+		ENG = { controls_state = 2011 } # Checks that they control London
 		FRA = { has_capitulated = yes }
 		NOT = { has_war_with = SOV }
 		date > 1940.6.1
@@ -2071,16 +2071,16 @@ AXIS_stay_away_from_the_royal_navy = {
   			}
 
 			# if we manage to get a foothold in UK we must do what we can to exploit it! (checks coastal states)
-			divisions_in_state = { state = 127 size < 1 }
 			divisions_in_state = { state = 126 size < 1 }
+			divisions_in_state = { state = 2011 size < 1 }
 			divisions_in_state = { state = 125 size < 1 }
-			divisions_in_state = { state = 129 size < 1 }
+			divisions_in_state = { state = 2008 size < 1 }
 			divisions_in_state = { state = 130 size < 1 }
 			divisions_in_state = { state = 131 size < 1 }
-			divisions_in_state = { state = 123 size < 1 }
-			divisions_in_state = { state = 122 size < 1 }
+			divisions_in_state = { state = 1375 size < 1 }
+			divisions_in_state = { state = 1999 size < 1 }
 			divisions_in_state = { state = 132 size < 1 }
-			divisions_in_state = { state = 121 size < 1 }
+			divisions_in_state = { state = 1997 size < 1 }
 			divisions_in_state = { state = 136 size < 1 }
 			divisions_in_state = { state = 120 size < 1 }
 			divisions_in_state = { state = 133 size < 1 }
@@ -3243,13 +3243,13 @@ GER_blitz_france = {
 	ai_strategy = {
 		type = force_concentration_target_weight
 		state = 29 # Nord-Pas_de_Calais
-		state = 785 # Picardy
-		state = 16 # Ile de France
+		state = 1294 # Picardy
+		state = 786 # Ile de France
 		state = 15 # Normandy
 		# include Belgium as well even though we hopefully have already taken it
 		state = 6 # Vlaanderen
 		state = 34 # Wallonie
-		state = 977 # Antwerpen
+		state = 1319 # Antwerpen
 
 		value = 80 # +80%
 	}
@@ -3257,7 +3257,7 @@ GER_blitz_france = {
 	ai_strategy = {
 		# Avoid the areas behind the Maginot line
 		type = force_concentration_target_weight
-		state = 18 # Champagne
+		state = 1625 # Champagne
 		state = 17 # Franche-Comte
 		state = 28 # Alsace-Lorraine
 		state = 27 # Bourgogne
@@ -4456,7 +4456,7 @@ GER_raid_the_atlantic = {
 		any_controlled_state = {
 			OR = {
 				state = 14
-				state = 30
+				state = 791
 				state = 23
 				state = 19
 			}
@@ -4471,7 +4471,7 @@ GER_raid_the_atlantic = {
 		NOT = {
 			any_controlled_state = {
 				state = 14
-				state = 30
+				state = 791
 				state = 23
 				state = 19
 			}

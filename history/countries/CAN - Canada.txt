@@ -1,4 +1,4 @@
-﻿capital = 276 #渥太华
+capital = 276 #渥太华
 oob = "CAN_1935"
 set_stability = 0.5
 set_war_support = 0.2

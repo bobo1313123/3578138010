@@ -1,0 +1,24 @@
+state = {
+	id = 885
+	name = "STATE_885"
+	history = {
+		owner = ENG
+		add_core_of = ENG
+		add_core_of = BRC
+		buildings = {
+			infrastructure = 5
+		}
+		victory_points = {
+			3241 4
+		}
+		victory_points = {
+			3301 5
+		}
+	}
+	provinces = {
+		3241 3301 6301
+	}
+	manpower = 470791
+	state_category = rural
+	buildings_max_level_factor = 1.000
+}

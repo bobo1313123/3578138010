@@ -1,4 +1,4 @@
-﻿capital = 933 # Rawson, Chubut
+﻿capital = 1607 # Rawson, Chubut
 
 oob = "WLA_1936"
 

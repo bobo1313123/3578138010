@@ -1,4 +1,4 @@
-﻿capital = 926 # Easter Island
+﻿capital = 270 # Easter Island
 # Based on the Chilean history file
 
 oob = "CHL_1936"

@@ -1,0 +1,32 @@
+state = {
+	id = 300
+	name = "STATE_300"
+	manpower = 247126
+
+	state_category = town
+
+	resources = {
+		steel = 2
+	}
+	history = {
+		owner = URG
+		add_core_of = URG
+		buildings = {
+			infrastructure = 4
+			dockyard = 1
+			air_base = 1
+			industrial_complex = 2
+			arms_factory = 1
+		}
+		victory_points = {
+			15304 3
+		}
+		victory_points = {
+			15305 3
+		}
+	}
+
+	provinces = {
+		15304 15305
+	}
+}

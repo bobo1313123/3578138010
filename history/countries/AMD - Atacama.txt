@@ -1,4 +1,4 @@
-﻿capital = 504
+capital = 506
 
 oob = "AMD_1935"
 

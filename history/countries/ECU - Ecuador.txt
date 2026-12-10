@@ -1,4 +1,4 @@
-﻿capital = 304
+﻿capital = 491
 
 oob = "ECU_1936"
 

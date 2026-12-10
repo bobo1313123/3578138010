@@ -1,7 +1,7 @@
-﻿units = {
+units = {
 	fleet = {
 		name = "西地中海潜艇编队"			
-		naval_base = 12038
+		naval_base = 6906
 		task_force = {
 			name = "第1潜艇队"
 			location = 12038

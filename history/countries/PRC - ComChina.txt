@@ -1,4 +1,4 @@
-﻿capital = 613
+﻿capital = 622
 
 oob = "PRC_1936"
 
@@ -108,21 +108,21 @@ save_global_event_target_as = WTT_communist_china
 	}
 	set_country_flag = PRC_joined_CHI_against_JAP
 	remove_opinion_modifier = { target = CHI modifier = hostile_status }
-	add_state_claim = 604
-	add_state_claim = 603
-	add_state_claim = 705
-	add_state_claim = 706
-	add_state_claim = 326
-	add_state_claim = 1066
-	add_state_claim = 1127
-	add_state_claim = 602
-	add_state_claim = 601
-	add_state_claim = 595
-	add_state_claim = 606
-	add_state_claim = 523
-	add_state_claim = 600
-	add_state_claim = 607
-	add_state_claim = 525
+	add_state_claim = 1642
+	add_state_claim = 2407
+	add_state_claim = 801
+	add_state_claim = 1638
+	add_state_claim = 1713
+	add_state_claim = 1265
+	add_state_claim = 2240
+	add_state_claim = 1640
+	add_state_claim = 609
+	add_state_claim = 2339
+	add_state_claim = 2364
+	add_state_claim = 1816
+	add_state_claim = 608
+	add_state_claim = 2417
+	add_state_claim = 527
 
 	add_ideas = {
 		#laws

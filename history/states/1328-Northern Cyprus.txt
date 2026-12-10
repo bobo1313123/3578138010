@@ -1,0 +1,35 @@
+state = {
+	id = 1328
+	name = "STATE_1328"
+	state_category = pastoral
+
+	resources = {
+		chromium = 1
+	}
+
+	history = {
+		owner = TUR
+		add_core_of = GRE
+		add_core_of = TUR
+		add_core_of = CYP
+		victory_points = {
+			7193 1
+		}
+		victory_points = {
+			16193 1
+		}
+		buildings = {
+			infrastructure = 3
+			7193 = {
+				naval_base = 2
+			}
+		}
+		add_claim_by = TUR
+	}
+
+	provinces = {
+		7193 14688 16192 16193
+	}
+	manpower = 180806
+	buildings_max_level_factor = 1.000
+}

@@ -1,0 +1,25 @@
+state = {
+	id = 2194
+	name = "STATE_2194"
+
+	history = {
+		owner = SOV
+		add_core_of = KRK
+		add_core_of = SOV
+		add_core_of = KAZ
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			12454 1
+		}
+	}
+
+	provinces = {
+		7541 7641 10348 12454 12474 13264 13276 17129
+	}
+	manpower = 75707
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+	local_supplies = 0.000
+}

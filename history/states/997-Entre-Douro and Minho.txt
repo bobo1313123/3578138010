@@ -1,0 +1,29 @@
+state = {
+	id = 997
+	name = "STATE_997"
+	provinces = {
+		9817 11673
+	}
+
+	history = {
+		victory_points = {
+			9817 20
+		}
+		victory_points = {
+			11673 6
+		}
+		owner = POR
+		add_core_of = POR
+		buildings = {
+			dockyard = 1
+			infrastructure = 5
+			9817 = {
+				naval_base = 7
+			}
+	industrial_complex = 3
+		}
+	}
+	state_category = city
+	manpower = 1722054
+	buildings_max_level_factor = 1.000
+}

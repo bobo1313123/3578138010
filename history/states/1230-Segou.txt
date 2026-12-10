@@ -1,0 +1,20 @@
+state = {
+	id = 1230
+	name = "STATE_1230"
+
+	history = {
+		owner = FWA
+		add_core_of = FWA
+		add_core_of = MLI
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		12838 14182 14186 14195
+	}
+	manpower = 458000
+	buildings_max_level_factor = 1.000
+	state_category = rural
+}

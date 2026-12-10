@@ -1,0 +1,21 @@
+state = {
+	id = 2108
+	name = "STATE_2108"
+	manpower = 33
+
+	state_category = wasteland
+
+	history = {
+		owner = BTG
+		add_core_of = BTG
+		add_core_of = ARG
+		add_claim_by = CHL
+		buildings = {
+			infrastructure = 0
+		}
+	}
+
+	provinces = {
+		17936
+	}
+}

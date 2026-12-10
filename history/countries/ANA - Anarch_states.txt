@@ -1,3 +1,4 @@
+capital = 1297
 load_focus_tree = generic_focus
 
 #oob = "ABK_1936"

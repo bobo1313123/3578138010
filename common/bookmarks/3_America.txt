@@ -23,14 +23,6 @@ bookmarks = {
 			focuses = {
 			}
 		}
-		"BBR"={
-			history = "TVE_Content_not_suitable_for_play_bookmark_country_desc"
-			ideology = Socialism
-			ideas = {
-			}
-			focuses = {
-			}
-		}
 		"MEX"={
 			history = "TVE_Content_not_suitable_for_play_bookmark_country_desc"
 			ideology = Progressivism
@@ -73,5 +65,9 @@ bookmarks = {
 			}
 		}
 	
+		effect = {
+			randomize_weather = 22345
+		}
+
 	}
 }

@@ -1,4 +1,4 @@
-﻿capital = 107
+capital = 1274
 oob = "YUG_1935"
 set_stability = 0.27
 set_war_support = 0.43

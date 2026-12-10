@@ -862,7 +862,6 @@ ideas = {
 					if = {
 						limit = {
 							tag = POL
-							85 = { is_demilitarized_zone = no }
 							has_civil_war = no 
 						}
 						85 = {

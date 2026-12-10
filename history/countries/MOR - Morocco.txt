@@ -1,4 +1,4 @@
-﻿capital = 459
+﻿capital = 1152
 
 # Starting tech
 set_technology = {
@@ -29,7 +29,7 @@ set_popularities = {
 	tttt = 50
 }
 set_party_name = {
-	ideology = tttt
+	ideology = tttt_small
 	name = MOR_tttt_1
 	long_name = MOR_tttt_1
 }

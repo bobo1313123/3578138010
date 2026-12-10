@@ -1,4 +1,4 @@
-﻿capital = 973 # Rangoon
+capital = 1330 # Rangoon
 
 oob = "BRM_1936"
 

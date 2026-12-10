@@ -12,7 +12,7 @@
 units = {
 	division = {
 		name = "1.a División de Infantería de Atacama"
-		location = 12994
+		location = 14862
 		division_template = "División de Infantería de Atacama"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5

@@ -1,0 +1,22 @@
+state = {
+	id = 1617
+	name = "STATE_1617"
+	manpower = 40903
+
+	state_category = wasteland
+
+	history = {
+		owner = PAR
+		add_core_of = PAR
+		add_core_of = CMD
+		buildings = {
+			infrastructure = 3
+		}
+
+	}
+
+	provinces = {
+		2173 15261
+	}
+
+}

@@ -1,0 +1,24 @@
+state = {
+	id = 1366
+	name = "STATE_1366"
+
+	history = {
+		owner = ISR
+		add_core_of = IME
+		add_core_of = ISR
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			15803 5
+		}
+	}
+
+	provinces = {
+		14472 15803
+	}
+
+	manpower = 269388
+	buildings_max_level_factor = 1.000
+	state_category = rural
+}

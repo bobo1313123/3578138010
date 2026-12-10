@@ -1,4 +1,4 @@
-﻿capital = 487 # Venezuela
+﻿capital = 1252 # Venezuela
 
 set_stability = 0.4
 set_war_support = 0.7

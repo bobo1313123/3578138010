@@ -72,49 +72,49 @@ units = {
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 11726
+		location = 6780
 		division_template = "革命卫队"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1.0
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 11726
+		location = 17993
 		division_template = "红色步兵团"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1.0
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 771
+		location = 14641
 		division_template = "革命卫队"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1.0
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 771
+		location = 14641
 		division_template = "革命卫队"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1.0
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 6788
+		location = 13587
 		division_template = "革命卫队"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1.0
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 6973
+		location = 11730
 		division_template = "革命卫队"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1.0
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 6973
+		location = 9738
 		division_template = "革命卫队"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1.0

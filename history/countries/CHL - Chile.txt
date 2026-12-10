@@ -1,4 +1,4 @@
-﻿capital = 279
+capital = 279
 load_focus_tree = generic_focus
 IF = {
 	limit = { 
@@ -187,6 +187,6 @@ set_popularities = {
 	nazism = 3
 }
 add_popularity = {
-	ideology = Democracy
+	ideology = communism_small
 	popularity = 0.1
 }

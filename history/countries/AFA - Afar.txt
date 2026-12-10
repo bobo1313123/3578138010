@@ -1,4 +1,4 @@
-﻿capital = 886
+﻿capital = 268
 
 OOB = "AFA_1936"
 

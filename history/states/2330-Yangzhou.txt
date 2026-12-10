@@ -1,0 +1,40 @@
+state = {
+	id = 2330
+	name = "STATE_2330"
+
+	resources = {
+		oil = 16
+	}
+
+	history = {
+		owner = JSU
+		add_core_of = JSU
+		add_core_of = PRC
+		add_core_of = CHI
+		buildings = {
+			infrastructure = 3
+			air_base = 2
+		}
+		victory_points = {
+			1089 5
+		}
+		victory_points = {
+			4001 12
+		}
+		victory_points = {
+			7181 5
+		}
+		victory_points = {
+			19876 13
+		}
+		add_extra_state_shared_building_slots = 2
+	}
+
+	provinces = {
+		19876 4148 4001 7181 1089
+	}
+	manpower = 5236955
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

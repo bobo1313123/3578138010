@@ -1,4 +1,4 @@
-﻿capital = 428 #East Bengal
+﻿capital = 1346 #East Bengal
 
 set_research_slots = 2
 # Starting tech

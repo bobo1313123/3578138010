@@ -94,7 +94,7 @@ division_template = {
 
 units = {
 	division = {
-		location = 12114
+		location = 1275
 		division_template = "旧英印摩托化部队"
 		start_experience_factor = 0.85
 		start_equipment_factor = 0.90
@@ -115,7 +115,7 @@ units = {
 		}
 	}
 	division = {
-		location = 10324
+		location = 8087
 		division_template = "旧英印摩托化部队"
 		start_experience_factor = 0.8
 		start_equipment_factor = 0.90
@@ -136,63 +136,63 @@ units = {
 		}
 	}	
 	division = {
-		location = 8087
+		location = 1317
 		division_template = "宫廷卫队"
 		start_experience_factor = 0.8
 		start_equipment_factor = 1.0
 		start_manpower_factor = 1.0
 	}
 	division = {
+		location = 8087
+		division_template = "旧英印军"
+		start_experience_factor = 0.8
+		start_equipment_factor = 1.0
+		start_manpower_factor = 1.0
+	}
+	division = {
+		location = 18957
+		division_template = "旧英印军"
+		start_experience_factor = 0.8
+		start_equipment_factor = 1.0
+		start_manpower_factor = 1.0
+	}
+	division = {
+		location = 16088
+		division_template = "海德拉巴非正规军"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+		start_manpower_factor = 1.0
+	}
+	division = {
+		location = 4472
+		division_template = "海德拉巴非正规军"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+		start_manpower_factor = 1.0
+	}
+	division = {
+		location = 5104
+		division_template = "海德拉巴非正规军"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+		start_manpower_factor = 1.0
+	}
+	division = {
+		location = 1405
+		division_template = "海德拉巴非正规军"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+		start_manpower_factor = 1.0
+	}
+	division = {
 		location = 11950
-		division_template = "旧英印军"
-		start_experience_factor = 0.8
-		start_equipment_factor = 1.0
-		start_manpower_factor = 1.0
-	}
-	division = {
-		location = 1275
-		division_template = "旧英印军"
-		start_experience_factor = 0.8
-		start_equipment_factor = 1.0
-		start_manpower_factor = 1.0
-	}
-	division = {
-		location = 5063
-		division_template = "海德拉巴非正规军"
-		start_experience_factor = 0.4
-		start_equipment_factor = 1.0
-		start_manpower_factor = 1.0
-	}
-	division = {
-		location = 1317
-		division_template = "海德拉巴非正规军"
-		start_experience_factor = 0.4
-		start_equipment_factor = 1.0
-		start_manpower_factor = 1.0
-	}
-	division = {
-		location = 1359
-		division_template = "海德拉巴非正规军"
-		start_experience_factor = 0.4
-		start_equipment_factor = 1.0
-		start_manpower_factor = 1.0
-	}
-	division = {
-		location = 7060
-		division_template = "海德拉巴非正规军"
-		start_experience_factor = 0.4
-		start_equipment_factor = 1.0
-		start_manpower_factor = 1.0
-	}
-	division = {
-		location = 10511
 		division_template = "海德拉巴骑军"
 		start_experience_factor = 0.4
 		start_equipment_factor = 1.0
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 10311
+		location = 5063
 		division_template = "海德拉巴骑军"
 		start_experience_factor = 0.4
 		start_equipment_factor = 1.0

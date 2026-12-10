@@ -1,0 +1,36 @@
+state = {
+	id = 2389
+	name = "STATE_2389"
+
+	history = {
+		owner = HNA
+		add_core_of = GUZ
+		add_core_of = HNA
+		add_core_of = CHI
+		add_core_of = PRC
+		buildings = {
+			infrastructure = 3
+			air_base = 3
+		}
+		victory_points = {
+			7665 6
+		}
+		victory_points = {
+			10335 2
+		}
+		victory_points = {
+			19505 4
+		}
+		victory_points = {
+			19523 2
+		}
+	}
+
+	provinces = {
+		19505 7665 10335 19523 4480
+	}
+	manpower = 3053893
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

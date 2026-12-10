@@ -1,0 +1,27 @@
+state = {
+	id = 1351
+	name = "STATE_1351"
+	provinces = {
+		16125 16130 12366
+	}
+	resources = {
+	}
+	history = {
+		owner = RAJ
+		add_core_of = AZH
+		add_core_of = RAJ
+		add_core_of = MPU
+		victory_points = {
+			12366 5
+		}
+		victory_points = {
+			16130 1
+		}
+		buildings = {
+			infrastructure = 3
+		}
+	}
+	manpower = 1263116
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+}

@@ -1,4 +1,4 @@
-﻿capital = 667 # Mosul State
+﻿capital = 781 # Mosul State
 
 # Starting tech
 set_technology = {

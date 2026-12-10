@@ -1,4 +1,4 @@
-﻿capital = 1293 # 马德里
+capital = 1013 # 马德里
 oob = "SPR_1935"
 set_naval_oob = "SPR_navy_1935"
 set_stability = 0.63
@@ -201,4 +201,12 @@ create_equipment_variant = {
 		fixed_ship_engine_slot = sub_ship_engine_1
 		rear_1_custom_slot = ship_torpedo_sub_1
 	}
+}
+
+
+
+set_autonomy = {
+	target = JAM
+	autonomous_state = Governorate
+	freedom_level = 0.5
 }

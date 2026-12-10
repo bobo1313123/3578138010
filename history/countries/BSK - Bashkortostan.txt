@@ -1,4 +1,4 @@
-﻿capital = 642 #Ufa
+﻿capital = 651 #Ufa
 
 #oob = "BSK_1936"
 

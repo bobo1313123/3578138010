@@ -15,35 +15,35 @@ division_template = {
 units = {
 	division = {
 		name = "1e Divisie"
-		location = 480
+		location = 9431
 		division_template = "Koninklijke Landmacht"
 		start_experience_factor = 0.3
 		start_equipment_factor = 0.5
 	}
 	division = {
 		name = "2e Divisie"
-		location = 3262
+		location = 11456
 		division_template = "Koninklijke Landmacht"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.5
 	}
 	division = {
 		name = "3e Divisie"
-		location = 6496
+		location = 18109
 		division_template = "Koninklijke Landmacht"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.5
 	}
 	division = {
 		name = "4e Divisie"
-		location = 6241
+		location = 6286
 		division_template = "Koninklijke Landmacht"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.5
 	}
 	division = {
 		name = "5e Divisie"
-		location = 6286
+		location = 9335
 		division_template = "Koninklijke Landmacht"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -64,14 +64,14 @@ units = {
 	}
 	division = {
 		name = "Koninklijke Garde"
-		location = 8622
+		location = 9335
 		division_template = "Koninklijke Landmacht"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.5
 	}
 	division = {
 		name = "Koninklijke Garde"
-		location = 11456
+		location = 6241
 		division_template = "Koninklijke Landmacht"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.5

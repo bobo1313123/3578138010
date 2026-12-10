@@ -1,0 +1,27 @@
+state = {
+	id = 1221
+	name = "STATE_1221"
+	resources = {
+	}
+
+	history = {
+		owner = FWA
+		add_core_of = HAU
+		add_core_of = FWA
+		add_core_of = MLI
+		victory_points = {
+			14219 1
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		14219 14230 14431
+	}
+	manpower = 124000
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+	local_supplies = 0.000
+}

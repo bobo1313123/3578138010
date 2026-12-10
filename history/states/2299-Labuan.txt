@@ -1,0 +1,28 @@
+state = {
+	id = 2299
+	name = "STATE_2299"
+
+	resources = {
+		oil = 4
+	}
+
+	history = {
+		owner = MAL
+		add_core_of = NRB
+		add_core_of = MAL
+		buildings = {
+			infrastructure = 2
+			19234 = {
+				naval_base = 4
+			}
+		}
+	}
+
+	provinces = {
+		19234
+	}
+	manpower = 533
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+	local_supplies = 0.000
+}

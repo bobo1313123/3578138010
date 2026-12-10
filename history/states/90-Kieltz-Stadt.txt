@@ -1,0 +1,27 @@
+state = {
+	id = 90
+	name = "STATE_90"
+	resources = {
+		steel = 8
+	}
+
+	history = {
+		owner = POL
+		add_core_of = GGN
+		add_core_of = POL
+		victory_points = {
+			3497 8
+		}
+		buildings = {
+			infrastructure = 5
+		}
+	}
+
+	provinces = {
+		3497
+	}
+	manpower = 70000
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

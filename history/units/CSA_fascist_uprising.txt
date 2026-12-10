@@ -1,0 +1,208 @@
+division_template = {
+	name = "Volunteer Brigade"
+
+	division_names_group = CSA_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Volunteer Cavalry"
+
+	division_names_group = CSA_CAV_01
+
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. Virginia Volunteers"
+		location = 7466  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "2. Virginia Volunteers"
+		location = 7466  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "3. Virginia Volunteers"
+		location = 7466  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "1. Norfolk Volunteers"
+		location = 11888  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "2. Norfolk Volunteers"
+		location = 11888  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "3. Norfolk Volunteers"
+		location = 11888  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "1. Virginia Irregulars"
+		location = 4627  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "2. Virginia Irregulars"
+		location = 4627  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "3. Virginia Irregulars"
+		location = 4627  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "1. Charlotte Rifles"
+		location = 7466  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "2. Charlotte Rifles"
+		location = 7466  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "3. Charlotte Rifles"
+		location = 7466  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "1. Tennessee Irregulars"
+		location = 866  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "2. Tennessee Irregulars"
+		location = 17301  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "3. Tennessee Irregulars"
+		location = 12439  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "1. Tennesee Citizen Regiment"
+		location = 7388  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "2. Tennesee Citizen Regiment"
+		location = 10489  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "3. Tennesee Citizen Regiment"
+		location = 1584  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "1. Florida Volunteers"
+		location = 12752  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "2. Florida Volunteers"
+		location = 17299  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "3. Florida Volunteers"
+		location = 1572  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "1. Birmingham Rifles"
+		location = 9834  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "2. Birmingham Rifles"
+		location = 1556  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "3. Birmingham Rifles"
+		location = 1913  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "1. Georgia Marksmen"
+		location = 12381  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "2. Georgia Marksmen"
+		location = 12353  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "3. Georgia Marksmen"
+		location = 1843  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "1. Coastal Guards"
+		location = 4540  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "2. Coastal Guards"
+		location = 4540  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "3. Coastal Guards"
+		location = 4540  # 
+		division_template = "Volunteer Brigade"
+	}
+	division = {
+		name = "1. Texas Mounted Rifles"
+		location = 1534  # 
+		division_template = "Volunteer Cavalry"
+	}
+	division = {
+		name = "2. Texas Mounted Rifles"
+		location = 1534  # 
+		division_template = "Volunteer Cavalry"
+	}
+	division = {
+		name = "3. Texas Mounted Rifles"
+		location = 1534  # 
+		division_template = "Volunteer Cavalry"
+	}
+	division = {
+		name = "1. Volunteer Mounted Rifles"
+		location = 12463  # 
+		division_template = "Volunteer Cavalry"
+	}
+	division = {
+		name = "2. Volunteer Mounted Rifles"
+		location = 12463  # 
+		division_template = "Volunteer Cavalry"
+	}
+	division = {
+		name = "3. Volunteer Mounted Rifles"
+		location = 12463  # 
+		division_template = "Volunteer Cavalry"
+	}
+}

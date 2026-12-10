@@ -1,0 +1,24 @@
+state = {
+	id = 1376
+	name = "STATE_1376"
+	provinces = {
+		14475
+	}
+	history = {
+		owner = LBV
+		add_core_of = SNM
+		add_core_of = LBV
+		add_core_of = ITA
+		add_core_of = TTS
+		victory_points = {
+			14475 1
+		}
+		buildings = {
+			infrastructure = 4
+			radar_station = 1
+		}
+	}
+	manpower = 12594
+	buildings_max_level_factor = 1.000
+	state_category = enclave
+}

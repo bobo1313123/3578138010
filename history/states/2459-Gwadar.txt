@@ -1,0 +1,28 @@
+state = {
+	id = 2459
+	name = "STATE_2459"
+
+	history = {
+		owner = KLT
+		add_core_of = OMA
+		add_core_of = KLT
+		add_core_of = PAK
+		add_core_of = BLC
+		buildings = {
+			infrastructure = 3
+			7272 = {
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			7272 1
+		}
+	}
+
+	provinces = {
+		7272
+	}
+	manpower = 7356
+	buildings_max_level_factor = 1.000
+	state_category = enclave
+}

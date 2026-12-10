@@ -1,4 +1,4 @@
-capital = 110 # Oslo
+capital = 897 # Oslo
 load_focus_tree = generic_focus
 oob = "NOR_1936"
 

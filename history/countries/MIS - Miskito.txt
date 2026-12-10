@@ -1,4 +1,4 @@
-﻿capital = 316 #Nicaragua
+﻿capital = 317 #Nicaragua
 
 oob = "CHL_1936"
 

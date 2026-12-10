@@ -1,0 +1,20 @@
+state = {
+	id = 487
+	name = "STATE_487"
+
+	history = {
+		owner = BOL
+		add_core_of = BOL
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		8157 12973 15344 17499 17532
+	}
+	manpower = 27045
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+	local_supplies = 0.000
+}

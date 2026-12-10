@@ -1,4 +1,4 @@
-﻿capital = 219 #莫斯科
+capital = 219 #莫斯科
 oob = "SOV_1935"
 set_stability = 0.50
 set_war_support = 0.50

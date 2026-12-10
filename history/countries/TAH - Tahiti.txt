@@ -1,4 +1,4 @@
-﻿capital = 632
+﻿capital = 2505
 
 #oob = ""
 

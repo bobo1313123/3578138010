@@ -1,4 +1,4 @@
-﻿capital = 1189 #布拉格
+capital = 9 #布拉格
 oob = "CZE_1935"
 set_stability = 0.39
 set_war_support = 0.23
@@ -90,10 +90,6 @@ add_ideas = {
 	limited_conscription #有限征兵
 }
 AUS = {
-	set_autonomy = {
-	    target = CZE
-	    autonomous_state = autonomy_colony
-    }
 }
 
 set_politics = {

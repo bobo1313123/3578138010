@@ -1,4 +1,4 @@
-﻿capital = 805 #Nalchik
+﻿capital = 1560 #Nalchik
 
 #oob = "KBK_1936"
 

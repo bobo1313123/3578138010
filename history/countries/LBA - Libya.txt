@@ -1,4 +1,4 @@
-﻿capital = 446
+capital = 448
 
 # Starting tech
 set_technology = {
@@ -90,7 +90,7 @@ create_country_leader = {
 	name = "Ettore Bastico"
 	desc = ""
 	picture = GFX_portrait_Ettore_Bastico
-	ideology = nazism_small_ideology
+	ideology = nazism_small
 	traits = {
 		#
 	}

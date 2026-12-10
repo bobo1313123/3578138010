@@ -1,38 +1,36 @@
-state={
+state = {
 	id = 174
-	name="STATE_174"
-	state_category=rural
-	manpower=749041
-	resources={
-		tungsten=8
-		coal=5
+	name = "STATE_174"
+	resources = {
+		tungsten = 9.000
 	}
-	history={
+
+	history = {
 		owner = SPR
+		add_core_of = IBR
 		add_core_of = SPR
+		victory_points = {
+			726 7
+		}
+		victory_points = {
+			918 4
+		}
+		victory_points = {
+			3918 1
+		}
+		victory_points = {
+			11843 3
+		}
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 3
-			arms_factory = 1
-		}
-		victory_points = {
-			726 8 
-		}
-		victory_points = {
-			918 4 
-		}
-		victory_points = {
-			3918 2 
-		}
-		victory_points = {
-			11843 3 
+			infrastructure = 5
 		}
 	}
 
-	provinces={
-		726 918 920 3725 3727 3918 3920 6746 6907 9699 11843 13219 13232 
+	provinces = {
+		726 918 920 3725 3727 3918 3920 6746 6907 9699 11843 15521
 	}
-	
-	buildings_max_level_factor=1.000
-	local_supplies=12.0 
+	manpower = 500000
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
 }

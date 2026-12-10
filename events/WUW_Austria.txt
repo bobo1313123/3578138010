@@ -82,12 +82,10 @@ country_event = { #Worry Regarding Anschluss
 		AND = {
 			GER = {
 				has_completed_focus = GER_remilitarize_the_rhineland
-				controls_state = 51
 				controls_state = 42
+				controls_state = 1811
 			}
 
-			51 = { is_demilitarized_zone = no }
-			42 = { is_demilitarized_zone = no }
 
 			original_tag = AUS
 			has_dlc = "Gotterdammerung"
@@ -3289,11 +3287,11 @@ country_event = { #Austria picks cosmetic tag, and in what way and to what exten
 			base = 10
 		}
 
-		add_state_core = 50 #Württemberg
-		add_state_core = 956 #Baden
+		add_state_core = 72 #Württemberg
+		add_state_core = 72 #Baden
 		add_state_core = 52 #Oberbayern
 		add_state_core = 53 #Niederbayern
-		add_state_core = 54 #Franken
+		add_state_core = 53 #Franken
 
 		IF = {
 			limit = {
@@ -3425,9 +3423,9 @@ country_event = { #FROM, Austria, Demands we integrate
 				every_state = {
 					limit = {
 						OR = {
+							state = 1292
 							state = 155
-							state = 952
-							state = 951
+							state = 155
 							state = 154
 							state = 43
 						}
@@ -3494,12 +3492,12 @@ country_event = { #FROM, Austria, Demands we integrate
 				every_state = {
 					limit = {
 						OR = {
-							state = 69
-							state = 950
 							state = 9
+							state = 4
+							state = 69
 							state = 75
-							state = 74
-							state = 72
+							state = 67
+							state = 67
 						}
 						OR = {
 							is_fully_controlled_by = ROOT
@@ -3547,47 +3545,47 @@ country_event = { #FROM, Austria, Demands we integrate
 				ROOT = {
 					OR = {
 						AND = {
-							owns_state = 831
-							controls_state = 831
-						}
-						AND = {
 							owns_state = 102
 							controls_state = 102
 						}
 						AND = {
-							owns_state = 103
-							controls_state = 103
+							owns_state = 770
+							controls_state = 770
+						}
+						AND = {
+							owns_state = 1725
+							controls_state = 1725
 						}
 					}
 				}
 			}
 			IF = {
 				limit = { 
-					owns_state = 831
-					controls_state = 831 
-				}
-				FROM = {
-					add_state_claim = 831
-				}
-			}
-			IF = {
-				limit = { 
-					owns_state = 102 
-					controls_state = 102
+					owns_state = 102
+					controls_state = 102 
 				}
 				FROM = {
 					add_state_claim = 102
 				}
 			}
+			IF = {
+				limit = { 
+					owns_state = 770 
+					controls_state = 770
+				}
+				FROM = {
+					add_state_claim = 770
+				}
+			}
 
 			IF = {
 				limit = {
-					owns_state = 103 
-					controls_state = 103
+					owns_state = 1725 
+					controls_state = 1725
 				}
 
 				FROM = {
-					add_state_claim = 103
+					add_state_claim = 1725
 				}
 			}
 			FROM = {
@@ -3621,12 +3619,12 @@ country_event = { #FROM, Austria, Demands we integrate
 						is_subject_of = ROOT
 						OR = {
 							AND = {
-								owns_state = 831
-								controls_state = 831
-							}
-							AND = {
 								owns_state = 102
 								controls_state = 102
+							}
+							AND = {
+								owns_state = 770
+								controls_state = 770
 							}
 							AND = {
 								owns_state = 109
@@ -3641,8 +3639,8 @@ country_event = { #FROM, Austria, Demands we integrate
 					FROM.FROM = {
 						OWNER = {
 							is_subject_of = ROOT
-							owns_state = 831
-							controls_state = 831 
+							owns_state = 102
+							controls_state = 102 
 						}
 					}
 					
@@ -3665,7 +3663,7 @@ country_event = { #FROM, Austria, Demands we integrate
 				}
 				
 				FROM = {
-					add_state_claim = 831
+					add_state_claim = 102
 				}
 			}
 			IF = {
@@ -3673,8 +3671,8 @@ country_event = { #FROM, Austria, Demands we integrate
 					FROM.FROM = {
 						OWNER = {
 							is_subject_of = ROOT
-							owns_state = 102
-							controls_state = 102
+							owns_state = 770
+							controls_state = 770
 						}
 					} 
 				}
@@ -3696,7 +3694,7 @@ country_event = { #FROM, Austria, Demands we integrate
 				}
 				
 				FROM = {
-					add_state_claim = 102
+					add_state_claim = 770
 				}
 			}
 
@@ -3770,7 +3768,7 @@ country_event = { #FROM, Austria, Demands we integrate
 				every_state = {
 					limit = {
 						OR = {
-							state = 88
+							state = 1385
 							state = 89
 							state = 91
 						}
@@ -3831,11 +3829,11 @@ country_event = { #FROM, Austria, Demands we integrate
 			every_state = {
 				limit = {
 					OR = {
-						state = 76
+						state = 1289
 						state = 83
 						state = 84
 						state = 82
-						state = 80
+						state = 91
 					}
 					OR = {
 						is_fully_controlled_by = ROOT
@@ -3901,9 +3899,9 @@ country_event = { #FROM, Austria, Demands we integrate
 				every_state = {
 					limit = {
 						OR = {
-							state = 912
-							state = 44
-							state = 785
+							state = 106
+							state = 1294
+							state = 1294
 						}
 						OR = {
 							is_fully_controlled_by = ROOT
@@ -3955,28 +3953,28 @@ country_event = { #FROM, Austria, Demands we integrate
 					limit = {
 						is_on_continent = europe
 						OR = {
+							state = 1292
 							state = 155
-							state = 952
-							state = 951
+							state = 155
 							state = 154
 							state = 43
-							state = 69
-							state = 950
 							state = 9
+							state = 4
+							state = 69
 							state = 75
-							state = 74
-							state = 72
-							state = 88
+							state = 67
+							state = 67
+							state = 1385
 							state = 89
 							state = 91
-							state = 76
+							state = 1289
 							state = 83
 							state = 84
 							state = 82
-							state = 80
-							state = 912
-							state = 44
-							state = 785
+							state = 91
+							state = 106
+							state = 1294
+							state = 1294
 						}
 						OR = {
 							is_fully_controlled_by = ROOT
@@ -4123,7 +4121,7 @@ country_event = { #FROM, Austria, Demands we integrate
 					every_state = {
 						limit = {
 							OR = {
-								state = 88
+								state = 1385
 								state = 89
 								state = 91
 							}
@@ -4164,11 +4162,11 @@ country_event = { #FROM, Austria, Demands we integrate
 					every_state = {
 						limit = {
 							OR = {
-								state = 76
+								state = 1289
 								state = 83
 								state = 84
 								state = 82
-								state = 80
+								state = 91
 							}
 							OR = {
 								is_fully_controlled_by = ROOT
@@ -4186,12 +4184,12 @@ country_event = { #FROM, Austria, Demands we integrate
 				limit = {
 					OR = {
 						AND = {
-							owns_state = 831
-							controls_state = 831
-						}
-						AND = {
 							owns_state = 102
 							controls_state = 102
+						}
+						AND = {
+							owns_state = 770
+							controls_state = 770
 						}
 						AND = {
 							owns_state = 109
@@ -4236,12 +4234,12 @@ country_event = { #FROM, Austria, Demands we integrate
 							is_subject_of = ROOT
 							OR = {
 								AND = {
-									owns_state = 831
-									controls_state = 831
-								}
-								AND = {
 									owns_state = 102
 									controls_state = 102
+								}
+								AND = {
+									owns_state = 770
+									controls_state = 770
 								}
 								AND = {
 									owns_state = 109
@@ -4256,8 +4254,8 @@ country_event = { #FROM, Austria, Demands we integrate
 						FROM.FROM = {
 							OWNER = {
 								is_subject_of = ROOT
-								owns_state = 831
-								controls_state = 831 
+								owns_state = 102
+								controls_state = 102 
 							}
 						}
 						
@@ -4274,8 +4272,8 @@ country_event = { #FROM, Austria, Demands we integrate
 						FROM.FROM = {
 							OWNER = {
 								is_subject_of = ROOT
-								owns_state = 102
-								controls_state = 102
+								owns_state = 770
+								controls_state = 770
 							}
 						}  
 					}
@@ -4441,7 +4439,7 @@ country_event = { #FROM integrates
 			every_state = {
 				limit = {
 					OR = {
-						state = 88
+						state = 1385
 						state = 89
 						state = 91
 					}
@@ -4489,11 +4487,11 @@ country_event = { #FROM integrates
 			every_state = {
 				limit = {
 					OR = {
-						state = 76
+						state = 1289
 						state = 83
 						state = 84
 						state = 82
-						state = 80
+						state = 91
 					}
 					OR = {
 						is_fully_controlled_by = FROM
@@ -4596,28 +4594,28 @@ country_event = { #FROM integrates
 					limit = {
 						is_on_continent = europe
 						OR = {
+							state = 1292
 							state = 155
-							state = 952
-							state = 951
+							state = 155
 							state = 154
 							state = 43
-							state = 69
-							state = 950
 							state = 9
+							state = 4
+							state = 69
 							state = 75
-							state = 74
-							state = 72
-							state = 88
+							state = 67
+							state = 67
+							state = 1385
 							state = 89
 							state = 91
-							state = 76
+							state = 1289
 							state = 83
 							state = 84
 							state = 82
-							state = 80
-							state = 912
-							state = 44
-							state = 785
+							state = 91
+							state = 106
+							state = 1294
+							state = 1294
 						}
 						OR = {
 							is_fully_controlled_by = FROM
@@ -4665,6 +4663,33 @@ country_event = { #FROM integrates
 		IF = { #YUG stuff
 			limit = { 
 				FROM = { 
+					owns_state = 770
+					controls_state = 770
+				}
+			}
+
+			ROOT = {
+				transfer_state = 770
+			}
+		}
+
+		ELSE_IF = { #YUG stuff
+			limit = { 
+				FROM.FROM = { 
+					OWNER = {
+						owns_state = 770
+						controls_state = 770
+					}
+				}
+			}
+
+			ROOT = {
+				transfer_state = 770
+			}
+		}
+		IF = { #YUG stuff
+			limit = { 
+				FROM = { 
 					owns_state = 102
 					controls_state = 102
 				}
@@ -4687,33 +4712,6 @@ country_event = { #FROM integrates
 
 			ROOT = {
 				transfer_state = 102
-			}
-		}
-		IF = { #YUG stuff
-			limit = { 
-				FROM = { 
-					owns_state = 831
-					controls_state = 831
-				}
-			}
-
-			ROOT = {
-				transfer_state = 831
-			}
-		}
-
-		ELSE_IF = { #YUG stuff
-			limit = { 
-				FROM.FROM = { 
-					OWNER = {
-						owns_state = 831
-						controls_state = 831
-					}
-				}
-			}
-
-			ROOT = {
-				transfer_state = 831
 			}
 		}
 
@@ -5062,7 +5060,7 @@ country_event = { #Austria demands subjugation
 			original_tag = POL
 			ROOT = {
 				OR = {
-					owns_state = 88
+					owns_state = 1385
 					owns_state = 89
 					owns_state = 91
 				}
@@ -5839,7 +5837,7 @@ country_event = { #FROM gives us Trentino and Alto Adige/caves to our threats
 						is_core_of = ITA
 						NOT = {
 							state = 39
-							state = 828
+							state = 39
 						}
 					}
 					add_extra_state_shared_building_slots = 2
@@ -8414,7 +8412,7 @@ country_event = { #Otto wants to be a field marshal
   		}
 
 		set_capital = {
-			state = 826
+			state = 153
 			remember_old_capital = yes
 		}
 
@@ -8470,7 +8468,7 @@ country_event = { #Liechtenstein seeks to purchase Alaska
 		custom_effect_tooltip = generic_this_might_cause_tt
 		effect_tooltip = {
 			FROM = {
-				add_state_claim = 461 #Alaska
+				add_state_claim = 463 #Alaska
 
 				create_wargoal = {
 					type = take_claimed_state
@@ -8566,7 +8564,7 @@ country_event = { #America refuses to sell Alaska
 			base = 10
 		}
 
-		add_state_claim = 461 #Alaska
+		add_state_claim = 463 #Alaska
 
 		create_wargoal = {
 			type = take_claimed_state
@@ -9352,9 +9350,9 @@ country_event = { #Austria informed of Italy backing down
 				add_state_claim = 4
 				add_state_claim = 152
 				add_state_claim = 153
-				add_state_claim = 826
-				add_state_claim = 953
-				add_state_claim = 954
+				add_state_claim = 153
+				add_state_claim = 4
+				add_state_claim = 1772
 				create_wargoal = {
 					type = take_state_focus
 					target = AUS
@@ -9414,9 +9412,9 @@ country_event = { #Austria informed of Italy supporting them
 				add_state_claim = 4
 				add_state_claim = 152
 				add_state_claim = 153
-				add_state_claim = 826
-				add_state_claim = 953
-				add_state_claim = 954
+				add_state_claim = 153
+				add_state_claim = 4
+				add_state_claim = 1772
 				create_wargoal = {
 					type = take_state_focus
 					target = AUS
@@ -9929,9 +9927,9 @@ country_event = { #FROM demands further concessions
 			IF = {
 				limit = {
 					OR = {
-						controls_state = 744
+						controls_state = 968
 						any_subject_country = {
-							controls_state = 744
+							controls_state = 968
 						}
 					}
 				}
@@ -9940,9 +9938,9 @@ country_event = { #FROM demands further concessions
 			IF = {
 				limit = {
 					OR = {
-						controls_state = 104
+						controls_state = 1279
 						any_subject_country = {
-							controls_state = 104
+							controls_state = 1279
 						}
 					}
 				}
@@ -9951,9 +9949,9 @@ country_event = { #FROM demands further concessions
 			IF = {
 				limit = {
 					OR = {
-						controls_state = 103
+						controls_state = 1725
 						any_subject_country = {
-							controls_state = 103
+							controls_state = 1725
 						}
 					}
 				}
@@ -9962,9 +9960,9 @@ country_event = { #FROM demands further concessions
 			IF = {
 				limit = {
 					OR = {
-						controls_state = 784
+						controls_state = 746
 						any_subject_country = {
-							controls_state = 784
+							controls_state = 746
 						}
 					}
 				}
@@ -10016,9 +10014,9 @@ country_event = { #FROM demands further concessions
 			IF = {
 				limit = {
 					OR = {
-						controls_state = 744
+						controls_state = 968
 						any_subject_country = {
-							controls_state = 744
+							controls_state = 968
 						}
 					}
 				}
@@ -10027,9 +10025,9 @@ country_event = { #FROM demands further concessions
 			IF = {
 				limit = {
 					OR = {
-						controls_state = 104
+						controls_state = 1279
 						any_subject_country = {
-							controls_state = 104
+							controls_state = 1279
 						}
 					}
 				}
@@ -10038,9 +10036,9 @@ country_event = { #FROM demands further concessions
 			IF = {
 				limit = {
 					OR = {
-						controls_state = 103
+						controls_state = 1725
 						any_subject_country = {
-							controls_state = 103
+							controls_state = 1725
 						}
 					}
 				}
@@ -10049,9 +10047,9 @@ country_event = { #FROM demands further concessions
 			IF = {
 				limit = {
 					OR = {
-						controls_state = 784
+						controls_state = 746
 						any_subject_country = {
-							controls_state = 784
+							controls_state = 746
 						}
 					}
 				}
@@ -10103,9 +10101,9 @@ country_event = { #FROM hands over states
 			limit = {
 				FROM = {
 					OR = {
-						controls_state = 744
+						controls_state = 968
 						any_subject_country = {
-							controls_state = 744
+							controls_state = 968
 						}
 					}
 				}
@@ -10117,9 +10115,9 @@ country_event = { #FROM hands over states
 			limit = {
 				FROM = {
 					OR = {
-						controls_state = 104
+						controls_state = 1279
 						any_subject_country = {
-							controls_state = 104
+							controls_state = 1279
 						}
 					}
 				}
@@ -10131,9 +10129,9 @@ country_event = { #FROM hands over states
 			limit = {
 				FROM = {
 					OR = {
-						controls_state = 103
+						controls_state = 1725
 						any_subject_country = {
-							controls_state = 103
+							controls_state = 1725
 						}
 					}
 				}
@@ -10145,9 +10143,9 @@ country_event = { #FROM hands over states
 			limit = {
 				FROM = {
 					OR = {
-						controls_state = 784
+						controls_state = 746
 						any_subject_country = {
-							controls_state = 784
+							controls_state = 746
 						}
 					}
 				}
@@ -10190,9 +10188,9 @@ country_event = { #FROM refuses to give us what we want
 			limit = {
 				FROM = {
 					OR = {
-						controls_state = 744
+						controls_state = 968
 						any_subject_country = {
-							controls_state = 744
+							controls_state = 968
 						}
 					}
 				}
@@ -10204,9 +10202,9 @@ country_event = { #FROM refuses to give us what we want
 			limit = {
 				FROM = {
 					OR = {
-						controls_state = 104
+						controls_state = 1279
 						any_subject_country = {
-							controls_state = 104
+							controls_state = 1279
 						}
 					}
 				}
@@ -10218,9 +10216,9 @@ country_event = { #FROM refuses to give us what we want
 			limit = {
 				FROM = {
 					OR = {
-						controls_state = 103
+						controls_state = 1725
 						any_subject_country = {
-							controls_state = 103
+							controls_state = 1725
 						}
 					}
 				}
@@ -10232,9 +10230,9 @@ country_event = { #FROM refuses to give us what we want
 			limit = {
 				FROM = {
 					OR = {
-						controls_state = 784
+						controls_state = 746
 						any_subject_country = {
-							controls_state = 784
+							controls_state = 746
 						}
 					}
 				}

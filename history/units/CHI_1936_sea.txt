@@ -1,0 +1,860 @@
+division_template = {
+	name = "Juntuán"				
+	division_names_group = CHI_INF_01
+	template_counter = 118
+	role = garrison
+	regiments = {
+		infantry = { x = 0 y = 0 }	
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+
+	priority = 0 # garrison
+}
+division_template = {
+	name = "Sanjiao Jun"			
+	division_names_group = CHI_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+	}
+}
+division_template = {
+	name = "Juntuán Reformed" 
+	template_counter = 119
+	division_names_group = CHI_INF_01
+	override_model = CHI_infantry_alt_0_entity
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+        infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+        infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+	}
+	support = {
+        artillery = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "Qibing Jun"		
+	division_names_group = CHI_CAV_01
+
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+	}
+}
+
+### OOB ###
+units = {
+	# 14 Infantry Brigades
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 1004
+		division_template = "Juntuán"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 7568
+		division_template = "Juntuán"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4079
+		division_template = "Juntuán"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 19886
+		division_template = "Juntuán"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 1083
+		division_template = "Juntuán"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 7625
+		division_template = "Juntuán"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 10044
+		division_template = "Juntuán"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 11771
+		division_template = "Juntuán"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 987
+		division_template = "Juntuán"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 7222
+		division_template = "Juntuán"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 19804
+		division_template = "Juntuán"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 19883
+		division_template = "Juntuán"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 9885
+		division_template = "Juntuán"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 8910
+		division_template = "Juntuán"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.4
+	}
+
+	# 24 Divisions
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 1004
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 7568
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4079
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 19886
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 1083
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 7625
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 10044
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 11808
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 6951
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 7222
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 846
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 3895
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 9781
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 892
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4105
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4105
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4105
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4105
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4105
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 1146
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 19886
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4105
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4105
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4105
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+
+	# 24 Divisions
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4105
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4105
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 1146
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 19886
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 1004
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 7568
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4079
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 19886
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 1083
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 7625
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 10044
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 3849
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 6804
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 7222
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 9788
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 916
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 19459
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 3934
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4105
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4105
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4105
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4105
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4105
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+	division = {
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 1146
+		division_template = "Sanjiao Jun"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.3
+	}
+
+	# 17 Reformed Divisions
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 1099
+		division_template = "Juntuán Reformed"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 19886
+		division_template = "Juntuán Reformed"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 6893
+		division_template = "Juntuán Reformed"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 11815
+		division_template = "Juntuán Reformed"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 3839
+		division_template = "Juntuán Reformed"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 9958
+		division_template = "Juntuán Reformed"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4504
+		division_template = "Juntuán Reformed"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 12467
+		division_template = "Juntuán Reformed"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 11764
+		division_template = "Juntuán Reformed"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 1099
+		division_template = "Juntuán Reformed"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4105
+		division_template = "Juntuán Reformed"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 887
+		division_template = "Juntuán Reformed"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 8771
+		division_template = "Juntuán Reformed"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 836
+		division_template = "Juntuán Reformed"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 9958
+		division_template = "Juntuán Reformed"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 4504
+		division_template = "Juntuán Reformed"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+	division = { # "40 Juntuán"
+		division_name = {
+			is_name_ordered = yes
+		}
+		location = 12467
+		division_template = "Juntuán Reformed"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.2
+	}
+
+	 # 6 Cavalry brigades 
+	division = { # "3 Qibing Jun"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 3
+		}
+		location = 10000
+		division_template = "Qibing Jun"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.3
+
+	}
+	division = { # "3 Qibing Jun"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 3
+		}
+		location = 10000
+		division_template = "Qibing Jun"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.3
+
+	}
+	division = { # "3 Qibing Jun"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 3
+		}
+		location = 10000
+		division_template = "Qibing Jun"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.3
+
+	}
+	division = { # "3 Qibing Jun"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 3
+		}
+		location = 10000
+		division_template = "Qibing Jun"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.3
+
+	}
+	division = { # "3 Qibing Jun"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 3
+		}
+		location = 10000
+		division_template = "Qibing Jun"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.3
+
+	}
+	division = { # "3 Qibing Jun"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 3
+		}
+		location = 10000
+		division_template = "Qibing Jun"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.3
+
+	}
+
+}
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = CHI
+		}
+		requested_factories = 2
+		progress = 0.1
+		efficiency = 10
+		industrial_manufacturer = mio:CHI_hanyan_arsenal_organization_sea
+	}	
+}

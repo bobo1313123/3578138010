@@ -1,4 +1,4 @@
-﻿capital = 885
+capital = 446
 #oob = "EGY_1935"
 set_stability = 0.47
 set_war_support = 0.30

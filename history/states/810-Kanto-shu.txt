@@ -1,0 +1,33 @@
+state = {
+	id = 810
+	name = "STATE_810"
+
+	resources = {
+		steel = 12
+	}
+
+	provinces = {
+		1150 6851
+	}
+	history = {
+		owner = CHI
+		add_core_of = JAP
+		add_core_of = CHI
+		add_core_of = PRC
+		add_core_of = MAN
+		buildings = {
+			infrastructure = 7
+			air_base = 3
+			1150 = {
+				naval_base = 10
+				coastal_bunker = 1
+			}
+		}
+		victory_points = {
+			1150 35
+		}
+	}
+	manpower = 3999808
+	state_category = large_city
+	buildings_max_level_factor = 1.000
+}

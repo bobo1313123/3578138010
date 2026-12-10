@@ -135,7 +135,7 @@ units = {
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 9582
+		location = 18000
 		division_template = "黑衫军"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1.0

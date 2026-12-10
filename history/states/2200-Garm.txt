@@ -1,0 +1,26 @@
+state = {
+	id = 2200
+	name = "STATE_2200"
+
+	history = {
+		owner = TRS
+		add_core_of = TAJ
+		add_core_of = TRS
+		add_core_of = KYR
+		add_core_of = UZB
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			4542 1
+		}
+	}
+
+	provinces = {
+		18653 12250 4542 15975 4467
+	}
+	manpower = 367364
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

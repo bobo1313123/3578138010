@@ -1,4 +1,4 @@
-﻿capital = 202 #Kiev
+capital = 525 #Kiev
 
 oob = "UKR_1936"
 

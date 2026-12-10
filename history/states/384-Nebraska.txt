@@ -1,0 +1,36 @@
+state = {
+	id = 384
+	name = "STATE_384"
+
+	history = {
+		owner = USA
+		add_core_of = USA
+		add_core_of = CSA
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 4
+		}
+		victory_points = {
+			4749 1
+		}
+		victory_points = {
+			4760 1
+		}
+		victory_points = {
+			7852 3
+		}
+		victory_points = {
+			10676 5
+		}
+		victory_points = {
+			12586 15
+		}
+	}
+
+	provinces = {
+		1683 3613 3855 4749 7840 7852 12516 12586 3708 4760 4830 10606 10676
+	}
+	manpower = 1346898
+	buildings_max_level_factor = 1.000
+	state_category = town
+}

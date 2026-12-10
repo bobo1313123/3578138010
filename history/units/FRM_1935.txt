@@ -34,49 +34,49 @@ division_template = {
 units = {
 	division = {
 		name = "起义军"
-		location = 4924
+		location = 18578
 		division_template = "为自由起义军"
 		start_experience_factor = 0.65
 		start_equipment_factor = 0.8
 	}
     division = {
 		name = "起义军"
-		location = 1973
+		location = 18559
 		division_template = "为自由起义军"
 		start_experience_factor = 0.65
 		start_equipment_factor = 0.8
 	}
     division = {
 		name = "起义军"
-		location = 13374
+		location = 13422
 		division_template = "为自由起义军"
 		start_experience_factor = 0.65
 		start_equipment_factor = 0.8
 	}
     division = {
 		name = "起义军"
-		location = 10752
+		location = 18542
 		division_template = "为自由起义军"
 		start_experience_factor = 0.65
 		start_equipment_factor = 0.8
 	}
     division = {
     	name = "骆驼队"
-    	location = 10840
+    	location = 13476
     	division_template = "骆驼队"
     	start_experience_factor = 0.45
     	start_equipment_factor = 1
     }
     division = {
     	name = "骆驼队"
-    	location = 1920
+    	location = 13429
     	division_template = "骆驼队"
     	start_experience_factor = 0.45
     	start_equipment_factor = 1
     }
     division = {
     	name = "倒戈步兵师"
-    	location = 10840
+    	location = 13476
     	division_template = "倒戈军"
     	start_experience_factor = 0.75
     	start_equipment_factor = 0.65

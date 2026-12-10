@@ -1,32 +1,39 @@
-
-state={
+state = {
 	id = 197
-	name="STATE_197"
-	manpower = 1007291
-	
-	state_category = rural
+	name = "STATE_197"
 
-	history={
-		victory_points = {
-			11683 3
-		}
+	history = {
 		owner = UKR
-		buildings = {
-			infrastructure = 3 #was: 5
-			dockyard = 1
-		}
-		add_claim_by = NRO
 		add_core_of = UKR
-		1939.1.1 = {
-			buildings = {
-				dockyard = 2
-			}
+		buildings = {
+			infrastructure = 4
+			dockyard = 1
+			radar_station = 1
+		}
+		victory_points = {
+			3452 5
+		}
+		victory_points = {
+			3755 10
+		}
+		victory_points = {
+			6478 3
+		}
+		victory_points = {
+			6597 2
+		}
+		victory_points = {
+			11546 10
+		}
+		victory_points = {
+			11683 1
 		}
 	}
 
-	provinces={
-		409 574 3403 3755 6597 9573 11546 11683 11715
+	provinces = {
+		409 574 3403 3755 6597 9573 11546 11683 11715 11409 434 458 3452 488 3468 6478 6451
 	}
-
-	local_supplies=5.0 
+	manpower = 2256666
+	buildings_max_level_factor = 1.000
+	state_category = town
 }

@@ -1,0 +1,21 @@
+state = {
+	id = 1528
+	name = "STATE_1528"
+	manpower = 1598
+	impassable = yes
+
+	state_category = wasteland
+
+	history = {
+		owner = BTG
+		add_core_of = BTG
+		add_core_of = CHL
+		buildings = {
+			infrastructure = 0
+		}
+	}
+
+	provinces = {
+		5159 10961 14804 17501
+	}
+}

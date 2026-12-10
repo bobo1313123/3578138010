@@ -1,4 +1,4 @@
-﻿capital = 801 #Nukus
+﻿capital = 750 #Nukus
 
 #oob = "KKP_1936"
 

@@ -1,0 +1,32 @@
+state = {
+	id = 828
+	name = "STATE_828"
+
+	history = {
+		owner = FWA
+		add_core_of = GUI
+		add_core_of = FWA
+		add_core_of = GNA
+		victory_points = {
+			12858 1
+		}
+		victory_points = {
+			14428 5
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+			12858 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = {
+		12858 14109 14138 14305 14428 15389 15390 15391
+	}
+	manpower = 1637947
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

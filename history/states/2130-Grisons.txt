@@ -1,0 +1,29 @@
+state = {
+	id = 2130
+	name = "STATE_2130"
+	manpower = 110904
+
+	state_category = rural
+
+	history = {
+		owner = SWI
+		add_core_of = SWI
+		add_core_of = GER
+		buildings = {
+			infrastructure = 3
+			18126 = {
+				bunker = 4
+			}
+			3660 = {
+				bunker = 4
+			}
+		}
+		victory_points = {
+			658 2
+		}
+	}
+
+	provinces = {
+		658 18123 18126 3662 3660
+	}
+}

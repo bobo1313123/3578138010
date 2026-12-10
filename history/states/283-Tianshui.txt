@@ -1,45 +1,30 @@
 state = {
 	id = 283
 	name = "STATE_283"
-	manpower = 2500000
-	state_category = large_town
-	resources = {
-		tungsten = 1
-	}
+
 	history = {
 		owner = CHI
-		add_core_of = XSM
+		add_core_of = GAN
 		add_core_of = CHI
+		add_core_of = XSM
 		add_core_of = PRC
-		add_extra_state_shared_building_slots = 2
+		victory_points = {
+			1933 4
+		}
+		victory_points = {
+			19513 7
+		}
 		buildings = {
-			industrial_complex = 1
 			infrastructure = 2
-		}
-		1938.10.25 = {
-			if = {
-				limit = {
-					NOT = {
-						has_dlc = "Waking the Tiger"
-					}
-
-				}
-				CHI = {
-					transfer_state = PREV
-
-				}
-			}
-		}
-		victory_points = {
-			1933 3
-		}
-		victory_points = {
-			2022 10
+			radar_station = 2
 		}
 	}
+
 	provinces = {
-		531 556 1647 1933 2022 3745 4313 4939 5025 6638 7397 7911 12797 12882
+		556 1933 7911 19513 19534 19703
 	}
-	local_supplies = 7
+	manpower = 2666408
 	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
 }

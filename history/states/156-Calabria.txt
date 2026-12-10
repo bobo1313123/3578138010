@@ -1,31 +1,38 @@
-
 state = {
 	id = 156
 	name = "STATE_156"
-	manpower = 1772000 # was 2966315 before Puglia was added
-	
-	state_category = town
+
 	history = {
 		owner = TTS
+		add_core_of = ITA
+		add_core_of = TTS
 		victory_points = {
-			9990 1 
+			3901 7
+		}
+		victory_points = {
+			9990 10
+		}
+		victory_points = {
+			10027 1
+		}
+		victory_points = {
+			12066 7
+		}
+		victory_points = {
+			12098 4
 		}
 		buildings = {
-			infrastructure = 2 #was: 5
-			dockyard = 1
-			fuel_silo = 1
-			9990 = {
-				naval_base = 2
-			}
+			infrastructure = 4
+			dockyard = 4
+			air_base = 5
+	industrial_complex = 1
 		}
-		add_claim_by = ITA
-		add_claim_by = LBV
-		add_core_of = TTS
 	}
 
 	provinces = {
-		3901 9990 10027 12066 12098 
+		3901 9990 10027 12066 12098
 	}
-
-	local_supplies = 0.0 
+	manpower = 1213824
+	buildings_max_level_factor = 1.000
+	state_category = town
 }

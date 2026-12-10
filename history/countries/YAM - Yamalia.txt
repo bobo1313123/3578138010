@@ -1,4 +1,4 @@
-﻿capital = 577 #Salekhard
+﻿capital = 844 #Salekhard
 
 #oob = "TAY_1936"
 

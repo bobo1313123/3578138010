@@ -1,4 +1,4 @@
-﻿capital = 745 # Doha
+﻿capital = 1335 # Doha
 
 #oob = ""
 

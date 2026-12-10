@@ -1,0 +1,38 @@
+state = {
+	id = 592
+	name = "STATE_592"
+	manpower = 5288341
+	state_category = large_city
+	resources = {
+		steel = 30
+	}
+
+	history = {
+		owner = GAD
+		add_core_of = GNG
+		add_core_of = GAD
+		add_core_of = PRC
+		add_core_of = CHI
+
+		buildings = {
+			infrastructure = 6
+			radar_station = 4
+			air_base = 4
+			dockyard = 1
+			1047 = {
+				naval_base = 8
+				coastal_bunker = 1
+				bunker = 1
+			}
+		}
+		victory_points = {
+			1047 50
+		}
+	}
+
+	provinces = {
+		1047
+	}
+	buildings_max_level_factor = 1.500
+}
+

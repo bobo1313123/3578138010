@@ -1,4 +1,4 @@
-﻿capital = 970 #Sikkim
+﻿capital = 659 #Sikkim
 
 
 set_research_slots = 2

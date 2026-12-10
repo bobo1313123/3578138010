@@ -1,4 +1,4 @@
-﻿capital = 959 #Mongu
+﻿capital = 1053 #Mongu
 
 # Starting tech
 set_technology = {

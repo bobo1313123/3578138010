@@ -1,0 +1,35 @@
+state = {
+	id = 484
+	name = "STATE_484"
+	manpower = 294490
+	state_category = town
+
+	history = {
+		owner = MEX
+		add_core_of = MEX
+		buildings = {
+			infrastructure = 2
+			dockyard = 1
+			radar_station = 1
+			air_base = 3
+			12461 = {
+				naval_base = 4
+			}
+			1892 = {
+				naval_base = 2
+			}
+		}
+		victory_points = {
+			1892 4
+		}
+		victory_points = {
+			12461 10
+		}
+		victory_points = {
+			14529 10
+		}
+	}
+	provinces = {
+		1892 7964 12461 12859 14529
+	}
+}

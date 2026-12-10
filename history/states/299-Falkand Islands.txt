@@ -1,0 +1,27 @@
+state = {
+	id = 299
+	name = "STATE_299"
+	manpower = 2463
+
+	state_category = tiny_island
+
+	history = {
+		owner = HDD
+		add_core_of = CAN
+		add_core_of = HDD
+		add_claim_by = ENG
+		add_claim_by = ARG
+		buildings = {
+			infrastructure = 1
+			air_base = 3
+			radar_station = 4
+			12960 = {
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			12960 1
+		}
+	}
+	provinces = { 12960 }
+}

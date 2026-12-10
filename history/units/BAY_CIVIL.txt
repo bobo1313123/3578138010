@@ -73,7 +73,7 @@ units = {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 9545
+		location = 6540
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -84,7 +84,7 @@ units = {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 9545
+		location = 6540
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -95,7 +95,7 @@ units = {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 11529
+		location = 561
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -106,7 +106,7 @@ division= {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 11529
+		location = 561
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -117,7 +117,7 @@ division= {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 11544
+		location = 3299
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -128,7 +128,7 @@ division= {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 11544
+		location = 3299
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -139,7 +139,7 @@ division= {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 9416
+		location = 18131
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -150,7 +150,7 @@ division= {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 9416
+		location = 18131
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -161,7 +161,7 @@ division= {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 11404
+		location = 424
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -172,7 +172,29 @@ division= {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 11404
+		location = 424
+		division_template = "Huszár Dandár"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+	division= {
+		division_name = {
+				is_name_ordered = yes
+				name_order = 5
+		}
+		location = 11486
+		division_template = "Huszár Dandár"
+		start_experience_factor = 1
+		start_equipment_factor = 1
+
+	}
+division= {
+		division_name = {
+				is_name_ordered = yes
+				name_order = 5
+		}
+		location = 11486
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -205,18 +227,7 @@ division= {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 6568
-		division_template = "Huszár Dandár"
-		start_experience_factor = 1
-		start_equipment_factor = 1
-
-	}
-division= {
-		division_name = {
-				is_name_ordered = yes
-				name_order = 5
-		}
-		location = 6568
+		location = 6555
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -227,7 +238,7 @@ division= {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 6581
+		location = 6555
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -238,7 +249,7 @@ division= {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 6581
+		location = 15830
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -249,7 +260,7 @@ division= {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 6594
+		location = 15830
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -260,7 +271,7 @@ division= {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 6594
+		location = 6421
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -271,7 +282,7 @@ division= {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 11417
+		location = 6421
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -282,7 +293,7 @@ division= {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 11417
+		location = 3474
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -293,18 +304,7 @@ division= {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 13116
-		division_template = "Huszár Dandár"
-		start_experience_factor = 1
-		start_equipment_factor = 1
-
-	}
-	division= {
-		division_name = {
-				is_name_ordered = yes
-				name_order = 5
-		}
-		location = 13116
+		location = 3474
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -348,7 +348,7 @@ division= {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 11529
+		location = 561
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -359,7 +359,7 @@ division= {
 				is_name_ordered = yes
 				name_order = 5
 		}
-		location = 9416
+		location = 18131
 		division_template = "Huszár Dandár"
 		start_experience_factor = 1
 		start_equipment_factor = 1

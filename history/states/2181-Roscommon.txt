@@ -1,0 +1,21 @@
+state = {
+	id = 2181
+	name = "STATE_2181"
+
+	history = {
+		owner = IRE
+		add_core_of = IRE
+		add_core_of = FRL
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		11238 18610
+	}
+	manpower = 61217
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+	local_supplies = 0.000
+}

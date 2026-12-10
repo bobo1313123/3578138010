@@ -266,7 +266,6 @@ country_event = { #列克星敦大罢工事件
 			long_name = TFE_USA_Socialism_party_2_long
 		}
 		367 = { #肯塔基州
-			set_demilitarized_zone = yes
 		}
 		country_event = { id = tfe_usa.3 days = 14 }
 	}

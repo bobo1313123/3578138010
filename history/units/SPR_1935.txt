@@ -1,4 +1,4 @@
-﻿division_template = {
+division_template = {
 	name = "整编军" 
 	is_locked = no
 	division_names_group = SPR_INF_01
@@ -109,21 +109,21 @@ division_template = {
 
 units = {
 	division = {
-		location = 3938
+		location = 9767
 		division_template = "整编军"
 		start_experience_factor = 0.7
 		start_equipment_factor = 1.0
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 10498
+		location = 15523
 		division_template = "整编军"
 		start_experience_factor = 0.4
 		start_equipment_factor = 1.0
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 12347
+		location = 9767
 		division_template = "整编军"
 		start_experience_factor = 0.4
 		start_equipment_factor = 1.0
@@ -137,7 +137,7 @@ units = {
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 12347
+		location = 977
 		division_template = "整编军"
 		start_experience_factor = 0.4
 		start_equipment_factor = 1.0
@@ -158,28 +158,28 @@ units = {
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 11780
+		location = 3986
 		division_template = "整编军"
 		start_experience_factor = 0.4
 		start_equipment_factor = 1.0
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 7183
+		location = 11956
 		division_template = "整编军"
 		start_experience_factor = 0.4
 		start_equipment_factor = 1.0
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 989
+		location = 3794
 		division_template = "整编军"
 		start_experience_factor = 0.6
 		start_equipment_factor = 0.8
 		start_manpower_factor = 0.8
 	}
 	division = {
-		location = 6865
+		location = 11779
 		division_template = "整编军"
 		start_experience_factor = 0.6
 		start_equipment_factor = 0.8
@@ -200,7 +200,7 @@ units = {
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 13230
+		location = 9881
 		division_template = "新编团"
 		start_experience_factor = 0.25
 		start_equipment_factor = 0.8
@@ -221,84 +221,84 @@ units = {
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 13228
+		location = 15524
 		division_template = "新编团"
 		start_experience_factor = 0.25
 		start_equipment_factor = 0.8
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 7100
+		location = 6993
 		division_template = "新编团"
 		start_experience_factor = 0.25
 		start_equipment_factor = 0.8
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 4022
+		location = 9767
 		division_template = "新编团"
 		start_experience_factor = 0.25
 		start_equipment_factor = 0.8
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 8244
+		location = 3858
 		division_template = "新编团"
 		start_experience_factor = 0.25
 		start_equipment_factor = 0.8
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 12253
+		location = 15522
 		division_template = "新编团"
 		start_experience_factor = 0.25
 		start_equipment_factor = 0.8
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 4373
+		location = 3820
 		division_template = "新编团"
 		start_experience_factor = 0.25
 		start_equipment_factor = 0.8
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 12273
+		location = 3938
 		division_template = "新编团"
 		start_experience_factor = 0.25
 		start_equipment_factor = 0.8
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 1997
+		location = 896
 		division_template = "新编团"
 		start_experience_factor = 0.25
 		start_equipment_factor = 0.8
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 8080
+		location = 6914
 		division_template = "新编团"
 		start_experience_factor = 0.25
 		start_equipment_factor = 0.8
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 12477
+		location = 6841
 		division_template = "新编团"
 		start_experience_factor = 0.25
 		start_equipment_factor = 0.8
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 7632
+		location = 9852
 		division_template = "新编团"
 		start_experience_factor = 0.25
 		start_equipment_factor = 0.8
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 13230
+		location = 9881
 		division_template = "新编团"
 		start_experience_factor = 0.25
 		start_equipment_factor = 0.8
@@ -333,28 +333,28 @@ units = {
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 875
+		location = 10111
 		division_template = "山地步兵团"
 		start_experience_factor = 0.85
 		start_equipment_factor = 1.0
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 6867
+		location = 3874
 		division_template = "骑兵旅"
 		start_experience_factor = 0.75
 		start_equipment_factor = 1.0
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 11798
+		location = 4195
 		division_template = "骑兵旅"
 		start_experience_factor = 0.75
 		start_equipment_factor = 1.0
 		start_manpower_factor = 1.0
 	}
 	division = {
-		location = 4108
+		location = 858
 		division_template = "骑兵旅"
 		start_experience_factor = 0.75
 		start_equipment_factor = 1.0
@@ -362,7 +362,7 @@ units = {
 	}
 	division = {
 		name = "海军陆战师"
-		location = 4108
+		location = 939
 		division_template = "海军特战队"
 		start_experience_factor = 0.8
 		start_equipment_factor = 1.0

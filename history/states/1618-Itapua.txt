@@ -1,0 +1,26 @@
+state = {
+	id = 1618
+	name = "STATE_1618"
+	manpower = 113916
+	resources = {
+	}
+
+	state_category = town
+
+	history = {
+		owner = PAR
+		add_core_of = PAR
+		victory_points = {
+			2194 10
+		}
+		buildings = {
+			infrastructure = 3
+		}
+
+	}
+
+	provinces = {
+		2194 15263
+	}
+
+}

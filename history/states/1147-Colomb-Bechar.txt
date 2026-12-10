@@ -1,0 +1,25 @@
+state = {
+	id = 1147
+	name = "STATE_1147"
+
+	history = {
+		owner = FRA
+		add_core_of = SLG
+		add_core_of = FRA
+		add_core_of = ALG
+		victory_points = {
+			10731 4
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		12842 14408 14410 18008 10731 18042 13228 18022
+	}
+	manpower = 93813
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+	impassable = yes
+}

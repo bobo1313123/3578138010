@@ -1,0 +1,33 @@
+state = { #Population Done
+	id = 1499
+	name = "STATE_1499" # Chaco
+	manpower = 324315
+
+	state_category = town
+
+	resources = {
+		tungsten = 15
+	}
+
+	history = {
+		owner = ARG
+		add_core_of = ARG
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = {
+			2106 10
+		}
+		victory_points = {
+			14898 1
+		}
+		victory_points = {
+			14988 1
+		}
+	}
+
+	provinces = {
+		2106 5213 14898 14967 14988 15007 15054 15055 15081 15083 15089
+	}
+}

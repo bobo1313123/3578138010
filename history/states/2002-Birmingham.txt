@@ -1,0 +1,27 @@
+state = {
+	id = 2002
+	name = "STATE_2002"
+
+	resources = {
+		steel = 22
+	}
+
+	history = {
+		owner = ENG
+		add_core_of = ENG
+		add_core_of = BRC
+		victory_points = {
+			9297 30
+		}
+		buildings = {
+			infrastructure = 6
+		}
+	}
+
+	provinces = {
+		9297
+	}
+	manpower = 981818
+	buildings_max_level_factor = 1.000
+	state_category = city
+}

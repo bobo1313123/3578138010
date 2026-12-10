@@ -1,4 +1,4 @@
-capital = 540
+capital = 545
 oob = "BOT_1935"
 set_stability = 0.12
 set_war_support = 0.24

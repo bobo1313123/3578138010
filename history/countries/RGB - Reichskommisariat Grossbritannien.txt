@@ -1,4 +1,4 @@
-capital = 126 # London
+capital = 2011 # London
 
 set_stability = 0.4
 set_war_support = 0.7

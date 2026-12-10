@@ -1,0 +1,25 @@
+state = {
+	id = 1259
+	name = "STATE_1259"
+
+	history = {
+		owner = VEN
+		add_core_of = VEN
+		add_core_of = COL
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = {
+			2052 10
+		}
+	}
+
+	provinces = {
+		2052 17383 17385
+	}
+	manpower = 305245
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

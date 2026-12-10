@@ -1,0 +1,20 @@
+state = {
+	id = 1178
+	name = "STATE_1178"
+
+	history = {
+		owner = SUD
+		add_core_of = COG
+		add_core_of = SUD
+		victory_points = {
+			6027 4
+		}
+	}
+
+	provinces = {
+		2154 6027 13956 13961 13972 13984
+	}
+	manpower = 846682
+	buildings_max_level_factor = 1.000
+	state_category = rural
+}

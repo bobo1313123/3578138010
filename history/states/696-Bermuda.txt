@@ -1,0 +1,27 @@
+state = { #Population Done
+	id = 696
+	name = "STATE_696"
+	manpower = 39320
+	state_category = tiny_island
+
+	history = {
+	owner = SPR
+	add_core_of = SPR
+		add_claim_by = ENG
+		buildings = {
+			infrastructure = 2
+			air_base = 2
+			radar_station = 5
+			13010 = {
+				naval_base = 3
+			}
+		}
+		victory_points = {
+			13010 2
+		}
+	}
+
+	provinces = {
+		13010
+	}
+}

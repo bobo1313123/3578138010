@@ -1,0 +1,36 @@
+state = {
+	id = 45
+	name = "STATE_45"
+	resources = {
+		oil = 2.000
+	}
+
+	history = {
+		owner = HUN
+		add_core_of = HUN
+		buildings = {
+			infrastructure = 5
+		}
+		add_claim_by = SER
+		victory_points = {
+			3617 10
+		}
+		victory_points = {
+			3623 9
+		}
+		victory_points = {
+			6670 3
+		}
+		victory_points = {
+			9621 10
+		}
+	}
+
+	provinces = {
+		619 3617 3623 6670 9621
+	}
+	manpower = 819766
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

@@ -1,0 +1,21 @@
+state = {
+	id = 1967
+	name = "STATE_1967"
+	manpower = 19769
+
+	state_category = rural
+	history = {
+		owner = BLZ
+		add_core_of = BLZ
+		add_core_of = ELS
+		add_core_of = ECU
+		add_claim_by = GUA
+		add_claim_by = ENG
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = {
+		16167 16168 16169
+	}
+}

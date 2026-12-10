@@ -28,7 +28,7 @@ ENG_boost_french_resistance = {
 		value = 1000
 		mission_target = GER
 		num_operatives = 2
-		state = 16 # Paris
+		state = 786 # Paris
 		state = 6
 		state = 14
 	}
@@ -83,7 +83,7 @@ ENG_heavy_water_raids = {
 		has_war_with = GER
 		num_of_operatives > 4
 		GER = {
-			controls_state = 110
+			controls_state = 2133
 		}
 		110 = {
 			resistance > 52
@@ -103,7 +103,7 @@ ENG_heavy_water_raids = {
 		mission = build_intel_network
 		value = 1200
 		mission_target = GER
-		state = 110
+		state = 2133
 	}
 	
 	ai_strategy = {

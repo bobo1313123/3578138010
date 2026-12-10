@@ -1,0 +1,25 @@
+state = {
+	id = 1694
+	name = "STATE_1694"
+	resources = {
+	}
+
+	state_category = pastoral
+
+	history = {
+		owner = PRU
+		add_core_of = PRU
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			15485 1
+		}
+	}
+
+	provinces = {
+		15485 15490
+	}
+	manpower = 218430
+	buildings_max_level_factor = 1.000
+}

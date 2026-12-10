@@ -1,4 +1,4 @@
-﻿capital = 452
+﻿capital = 454
 
 # Starting tech
 set_technology = {
@@ -109,7 +109,7 @@ IF = {
 		name = "Amin al-Husseini"
 		desc = ""
 		picture = GFX_portrait_Amin_al_Husseini
-		ideology = nazism_small_ideology
+		ideology = nazism_small
 		traits = {
 			#
 		}

@@ -1,0 +1,24 @@
+state = {
+	id = 1392
+	name = "STATE_1392"
+
+	history = {
+		owner = PUK
+		add_core_of = GGN
+		add_core_of = POL
+		add_core_of = PUK
+		add_core_of = BLR
+		add_core_of = UKR
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces = {
+		15683 19168 19175
+	}
+	manpower = 220000
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+	local_supplies = 0.000
+}

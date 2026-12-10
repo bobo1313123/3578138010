@@ -1,4 +1,4 @@
-﻿capital = 788 # Riga
+﻿capital = 1397 # Riga
 
 set_stability = 0.4
 set_war_support = 0.7

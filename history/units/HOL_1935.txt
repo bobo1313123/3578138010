@@ -15,7 +15,7 @@
 units = {
 	division = {
 		name = "1e Divisie"
-		location = 480
+		location = 9431
 		division_template = "Koninklijke Landmacht"
 		start_experience_factor = 0.3
 		start_equipment_factor = 0.5

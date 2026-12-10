@@ -2,7 +2,7 @@ units = {
 
 	fleet = {
 		name = "F Fleet"
-		naval_base = 6845
+		naval_base = 6882
 		task_force = {
 			name = "Battle Squadron"
 			location = 6845
@@ -42,7 +42,7 @@ units = {
 
 		task_force = {
 			name = "Cruiser Division"
-			location = 6984
+			location = 3878
 
 			ship = {
 				name = "Cruiser 1"
@@ -128,7 +128,7 @@ units = {
 
 		task_force = {
 			name = "Destroyer Flotilla"
-			location = 6984
+			location = 3878
 
 			ship = {
 				name = "Destroyer 1"

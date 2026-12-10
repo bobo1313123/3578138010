@@ -1,4 +1,4 @@
-﻿capital = 303
+capital = 685
 
 oob = "PAN_1936"
 

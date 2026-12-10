@@ -1,4 +1,4 @@
-﻿capital = 229 #Baku
+﻿capital = 1552 #Baku
 
 oob = "AZR_1936"
 

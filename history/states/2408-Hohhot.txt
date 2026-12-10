@@ -1,0 +1,33 @@
+state = {
+	id = 2408
+	name = "STATE_2408"
+
+	resources = {
+		steel = 18
+	}
+
+	history = {
+		owner = CHI
+		add_core_of = CHI
+		add_core_of = SHX
+		add_core_of = PRC
+		add_core_of = MEN
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			16863 17
+		}
+		victory_points = {
+			19502 12
+		}
+	}
+
+	provinces = {
+		7631 10424 19586 10451 19502 17214 16863
+	}
+	manpower = 1326775
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+	local_supplies = 0.000
+}

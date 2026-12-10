@@ -1,4 +1,4 @@
-﻿capital = 961 
+capital = 1349 
 
 
 set_research_slots = 2

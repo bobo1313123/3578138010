@@ -1,0 +1,23 @@
+state = {
+	id = 1525
+	name = "STATE_1525"
+	manpower = 190041
+
+	state_category = rural
+
+	history = {
+		owner = CHL
+		add_core_of = CHL
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = {
+			14810 6
+		}
+	}
+
+	provinces = {
+		14808 14810 14811 15307
+	}
+}

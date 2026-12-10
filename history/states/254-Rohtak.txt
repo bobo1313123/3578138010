@@ -1,0 +1,35 @@
+state = {
+	id = 254
+	name = "STATE_254"
+
+	history = {
+		owner = KHL
+		add_core_of = IND
+		add_core_of = KHL
+		add_core_of = RAJ
+		buildings = {
+			infrastructure = 4
+		}
+		add_extra_state_shared_building_slots = 2
+		victory_points = {
+			12868 1
+		}
+		victory_points = {
+			16039 8
+		}
+		victory_points = {
+			16040 10
+		}
+		victory_points = {
+			19006 10
+		}
+	}
+
+	provinces = {
+		12868 16039 16040 19006
+	}
+	manpower = 4836978
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

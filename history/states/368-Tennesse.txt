@@ -1,0 +1,51 @@
+state = {
+	id = 368
+	name = "STATE_368"
+	resources = {
+		steel = 112.000
+	}
+
+	history = {
+		owner = CSA
+		add_core_of = USA
+		add_core_of = CSA
+		victory_points = {
+			1758 1
+		}
+		victory_points = {
+			7791 5
+		}
+		victory_points = {
+			7797 20
+		}
+		victory_points = {
+			8014 1
+		}
+		victory_points = {
+			10281 1
+		}
+		victory_points = {
+			10615 3
+		}
+		victory_points = {
+			10909 5
+		}
+		victory_points = {
+			12501 15
+		}
+		victory_points = {
+			12670 3
+		}
+		buildings = {
+			industrial_complex = 5
+			infrastructure = 5
+		}
+	}
+
+	provinces = {
+		913 1758 7791 8014 8083 10281 10657 10909 12670 1987 7615 10615 10824 12501 7797
+	}
+	manpower = 2766198
+	buildings_max_level_factor = 1.000
+	state_category = city
+}

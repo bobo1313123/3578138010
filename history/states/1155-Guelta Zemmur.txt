@@ -1,0 +1,22 @@
+state = {
+	id = 1155
+	name = "STATE_1155"
+
+	history = {
+		owner = SPR
+		add_core_of = IBR
+		add_core_of = SPR
+		add_core_of = MOR
+		add_claim_by = MOR
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		5012 14339 14347 14356 14368 18030
+	}
+	manpower = 966
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+}

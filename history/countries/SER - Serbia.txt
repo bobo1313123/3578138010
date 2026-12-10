@@ -1,4 +1,4 @@
-﻿capital = 107
+﻿capital = 1274
 
 oob = "YUG_1936"
 
@@ -206,7 +206,7 @@ create_country_leader = {
 	desc = ""
 	picture = GFX_portrait_Peter_Karadordevic
 	expire = "1965.1.1"
-	ideology = Despotism
+	ideology = authoritarianism_small
 	traits = {
 		#
 	}

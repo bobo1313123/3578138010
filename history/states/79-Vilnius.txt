@@ -1,0 +1,29 @@
+state = {
+	id = 79
+	name = "STATE_79"
+
+	resources = {
+		steel = 8
+	}
+
+	history = {
+		owner = LIT
+		add_core_of = OST
+		add_core_of = LIT
+		buildings = {
+			infrastructure = 6
+			air_base = 4
+		}
+		victory_points = {
+			3320 15
+		}
+	}
+
+	provinces = {
+		3320
+	}
+	manpower = 234516
+	buildings_max_level_factor = 1.000
+	state_category = city
+	local_supplies = 0.000
+}

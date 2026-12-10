@@ -1,0 +1,25 @@
+state = {
+	id = 1536
+	name = "STATE_1536"
+	manpower = 727
+
+	state_category = tiny_island
+
+	history = {
+		owner = HDD
+		add_core_of = CHL
+		add_core_of = HDD
+		add_core_of = ARG
+		buildings = {
+			infrastructure = 1
+			15105 = { naval_base = 1 }
+		}
+		victory_points = {
+			15104 1
+		}
+	}
+
+	provinces = {
+		15104 15105
+	}
+}

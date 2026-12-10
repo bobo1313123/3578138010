@@ -1,0 +1,21 @@
+state = {
+	id = 1205
+	name = "STATE_1205"
+
+	history = {
+		owner = FWA
+		add_core_of = CAO
+		add_core_of = FWA
+		add_core_of = CHA
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		14132 14151 14155 14177
+	}
+	manpower = 156000
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+}

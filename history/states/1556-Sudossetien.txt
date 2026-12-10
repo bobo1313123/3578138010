@@ -1,0 +1,28 @@
+state = {
+	id = 1556
+	name = "STATE_1556"
+	resources = {
+		chromium = 4.000
+	}
+
+	history = {
+		owner = RCA
+		add_core_of = CAU
+		add_core_of = RCA
+		add_core_of = NOA
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			15133 2
+		}
+	}
+
+	provinces = {
+		11609 15133 18340
+	}
+	manpower = 97628
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

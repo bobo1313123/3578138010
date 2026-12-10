@@ -1,3 +1,4 @@
+capital = 1467
 load_focus_tree = generic_focus
 
 set_research_slots = 3

@@ -1,0 +1,36 @@
+state = {
+	id = 2465
+	name = "STATE_2465"
+
+	history = {
+		owner = CAN
+		add_core_of = CAN
+		add_core_of = USA
+		buildings = {
+			industrial_complex = 1
+			arms_factory = 1
+			infrastructure = 8
+			air_base = 2
+		}
+		victory_points = {
+			4345 30
+		}
+		victory_points = {
+			5834 7
+		}
+		victory_points = {
+			7345 3
+		}
+		victory_points = {
+			17250 2
+		}
+	}
+
+	provinces = {
+		4345 5834 7345 17250 17268
+	}
+	manpower = 1150000
+	buildings_max_level_factor = 1.000
+	state_category = metropolis
+	local_supplies = 0.000
+}

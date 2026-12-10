@@ -1,0 +1,28 @@
+state = { #Population Done
+	id = 704
+	name = "STATE_704"
+	manpower = 2982
+	state_category = tiny_island
+
+	history = {
+		owner = BOG
+		add_core_of = CAN
+		add_core_of = BOG
+		add_claim_by = ENG
+		buildings = {
+			infrastructure = 1
+			air_base = 4
+			radar_station = 5
+			13016 = {
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			13016 1
+		}
+	}
+
+	provinces = {
+		13016
+	}
+}

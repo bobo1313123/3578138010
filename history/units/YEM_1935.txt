@@ -43,14 +43,14 @@ units = {
 	}
     division = {
 		name = "征召兵"
-		location = 4976
+		location = 18565
 		division_template = "临时征召兵"
 		start_experience_factor = 0
 		start_equipment_factor = 0.85
 	}
     division = {
 		name = "征召兵"
-		location = 4976
+		location = 18565
 		division_template = "临时征召兵"
 		start_experience_factor = 0
 		start_equipment_factor = 0.85
@@ -71,7 +71,7 @@ units = {
     }
     division = {
     	name = "骆驼队"
-    	location = 12894
+    	location = 13434
     	division_template = "骆驼队"
     	start_experience_factor = 0.35
     	start_equipment_factor = 0.95

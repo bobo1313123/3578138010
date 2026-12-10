@@ -1,4 +1,4 @@
-﻿capital = 498
+capital = 1488
 
 load_focus_tree = generic_focus
 oob = "BRA_1936"

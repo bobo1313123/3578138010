@@ -1,0 +1,23 @@
+state = {
+	id = 1615
+	name = "STATE_1615"
+
+	history = {
+		owner = ARG
+		add_core_of = ARG
+		add_core_of = URG
+		buildings = {
+			infrastructure = 4
+		}
+		victory_points = {
+			4573 1
+		}
+	}
+
+	provinces = {
+		4573
+	}
+	manpower = 67648
+	buildings_max_level_factor = 1.000
+	state_category = town
+}

@@ -1,0 +1,28 @@
+state = {
+	id = 621
+	name = "STATE_621"
+	resources = {
+		steel = 8.000
+	}
+
+	history = {
+		owner = CHI
+		add_core_of = CHI
+		add_core_of = MEN
+		add_core_of = PRC
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			12403 2
+		}
+	}
+
+	provinces = {
+		12403 14670 15196 16848
+	}
+	manpower = 1059209
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

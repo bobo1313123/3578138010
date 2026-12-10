@@ -55,7 +55,7 @@ units = {
 				is_name_ordered = yes
 				name_order = 1
 		}
-		location = 6296
+		location = 440
 		division_template = "Pestininku Divizija"
 		force_equipment_variants = { infantry_equipment_0 = { owner = "LIT" } }
 		start_experience_factor = 0.1
@@ -67,7 +67,7 @@ units = {
 				is_name_ordered = yes
 				name_order = 2
 		}
-		location = 6296
+		location = 440
 		division_template = "Pestininku Divizija"
 		force_equipment_variants = { infantry_equipment_0 = { owner = "LIT" } }
 		start_experience_factor = 0.1
@@ -79,7 +79,7 @@ units = {
 				is_name_ordered = yes
 				name_order = 3
 		}
-		location = 6296
+		location = 440
 		division_template = "Pestininku Divizija"
 		force_equipment_variants = { infantry_equipment_0 = { owner = "LIT" } }
 		start_experience_factor = 0.1
@@ -89,7 +89,7 @@ units = {
 	
 	division = { # "District Kaunas"
 		name = "District Kaunas"
-		location = 327
+		location = 14569
 		division_template = "Valstybės Sienos Apsaugos Skyrius"
 		force_equipment_variants = { infantry_equipment_0 = { owner = "LIT" } }
 		start_experience_factor = 0.1
@@ -109,7 +109,7 @@ units = {
 	
 	division = { # "District Telsiu"
 		name = "District Telsiu"
-		location = 9404
+		location = 14566
 		division_template = "Valstybės Sienos Apsaugos Skyrius"
 		force_equipment_variants = { infantry_equipment_0 = { owner = "LIT" } }
 		start_experience_factor = 0.1
@@ -129,7 +129,7 @@ units = {
 	
 	division = { # "District Klaipėda"
 		name = "District Klaipėda"
-		location = 6296
+		location = 9499
 		division_template = "Valstybės Sienos Apsaugos Skyrius"
 		force_equipment_variants = { infantry_equipment_0 = { owner = "LIT" } }
 		start_experience_factor = 0.1

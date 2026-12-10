@@ -1,4 +1,4 @@
-﻿capital = 514 #Taymyr
+﻿capital = 516 #Taymyr
 
 #oob = "TAY_1936"
 

@@ -1,0 +1,32 @@
+state = {
+	id = 777
+	name = "STATE_777"
+	provinces = {
+		16326 16328 6489 9458 16327
+	}
+	history = {
+		owner = ENG
+		add_core_of = ENG
+		add_core_of = BRC
+		buildings = {
+			infrastructure = 6
+			9458 = {
+				naval_base = 9
+			}
+			air_base = 3
+			industrial_complex = 1
+		}
+		victory_points = {
+			6489 10
+		}
+		victory_points = {
+			9458 10
+		}
+		victory_points = {
+			16328 2
+		}
+	}
+	manpower = 1258014
+	state_category = city
+	buildings_max_level_factor = 1.000
+}

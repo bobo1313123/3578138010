@@ -1,4 +1,4 @@
-﻿capital = 395 #Syktyvkar
+﻿capital = 397 #Syktyvkar
 
 #oob = "KOM_1936"
 

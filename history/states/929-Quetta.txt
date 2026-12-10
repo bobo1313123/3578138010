@@ -1,0 +1,33 @@
+state = {
+	id = 929
+	name = "STATE_929"
+	resources = {
+		chromium = 4.000
+	}
+
+	history = {
+		owner = AFG
+		add_core_of = AFG
+		add_core_of = RAJ
+		add_core_of = PAK
+		add_core_of = BLC
+		add_claim_by = AFG
+		buildings = {
+			infrastructure = 4
+		}
+		victory_points = {
+			5105 1
+		}
+		victory_points = {
+			15993 10
+		}
+	}
+
+	provinces = {
+		5105 15993
+	}
+	manpower = 393622
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

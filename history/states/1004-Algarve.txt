@@ -1,0 +1,32 @@
+state = {
+	id = 1004
+	name = "STATE_1004"
+	history = {
+		owner = POR
+		add_core_of = IBR
+		add_core_of = POR
+		victory_points = {
+			3790 2
+		}
+		victory_points = {
+			6880 3
+		}
+		buildings = {
+			infrastructure = 4
+			3790 = {
+				naval_base = 2
+			}
+			6880 = {
+				naval_base = 2
+			}
+	industrial_complex = 1
+		}
+
+	}
+	provinces = {
+		3790 6880
+	}
+	manpower = 262187
+	buildings_max_level_factor = 1.000
+	state_category = town
+}

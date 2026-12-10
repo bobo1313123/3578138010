@@ -29,7 +29,7 @@ division_template = {
 units = {
 	division = {
 		name = "1.a División de Infantería de Montaña"
-		location = 5190
+		location = 15473
 		division_template = "División de Infantería de Montaña"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -38,7 +38,7 @@ units = {
 
 	division = {
 		name = "2.a División de Infantería de Montaña"
-		location = 2210
+		location = 15497
 		division_template = "División de Infantería de Montaña"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -47,7 +47,7 @@ units = {
 
 	division = {
 		name = "3.a División de Infantería de Montaña"
-		location = 2210
+		location = 15497
 		division_template = "División de Infantería de Montaña"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -56,7 +56,7 @@ units = {
 
 	division = {
 		name = "4.a División de Infantería de Montaña"
-		location = 2210
+		location = 15497
 		division_template = "División de Infantería de Montaña"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -64,7 +64,7 @@ units = {
 
 	division = {
 		name = "5.a División de Infantería de Montaña"
-		location = 2210
+		location = 15497
 		division_template = "División de Infantería de Montaña"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -72,7 +72,7 @@ units = {
 
 	division = {
 		name = "I Batallón de Cazadores"
-		location = 8160
+		location = 2162
 		division_template = "Batallón de Cazadores de la Selva"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -80,7 +80,7 @@ units = {
 
 	division = {
 		name = "II Batallón de Cazadores"
-		location = 13316
+		location = 15499
 		division_template = "Batallón de Cazadores de la Selva"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5

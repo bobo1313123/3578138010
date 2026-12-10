@@ -1,0 +1,28 @@
+state = {
+	id = 1065
+	name = "STATE_1065"
+
+	history = {
+		owner = MZB
+		add_core_of = GRO
+		add_core_of = MZB
+		add_core_of = ZAM
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			13680 1
+		}
+		victory_points = {
+			13686 2
+		}
+	}
+
+	provinces = {
+		2151 13680 13686 17847
+	}
+	manpower = 175000
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

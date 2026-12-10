@@ -38,84 +38,84 @@ division_template = {
 units = {
 	division = {
 		name = "南非第1防卫部队"
-		location = 12419
+		location = 13519
 		division_template = "南非防卫军"
 		start_experience_factor = 0.3
 		start_equipment_factor = 1
 	}
 	division = {
 		name = "南非第2防卫部队"
-		location = 4556
+		location = 13533
 		division_template = "南非防卫军"
 		start_experience_factor = 0.3
 		start_equipment_factor = 1
 	}
 	division = {
 		name = "南非第3防卫部队"
-		location = 2213
+		location = 13554
 		division_template = "南非防卫军"
 		start_experience_factor = 0.3
 		start_equipment_factor = 1
 	}
 	division = {
 		name = "南非第4防卫部队"
-		location = 7605
+		location = 13628
 		division_template = "南非防卫军"
 		start_experience_factor = 0.3
 		start_equipment_factor = 1
 	}
 	division = {
 		name = "南非第5防卫部队"
-		location = 12963
+		location = 13674
 		division_template = "南非防卫军"
 		start_experience_factor = 0.3
 		start_equipment_factor = 1
 	}
 	division = {
 		name = "贝专纳兰巡检"
-		location = 12940
+		location = 13643
 		division_template = "巡检骑兵队"
 		start_experience_factor = 0.45
 		start_equipment_factor = 1
 	}
 	division = {
 		name = "纳米比亚巡检"
-		location = 10957
+		location = 13678
 		division_template = "巡检骑兵队"
 		start_experience_factor = 0.45
 		start_equipment_factor = 1
 	}
 	division = {
 		name = "中巡检"
-		location = 12419
+		location = 13519
 		division_template = "南非民兵"
 		start_experience_factor = 0.6
 		start_equipment_factor = 1
 	}
 	division = {
 		name = "民兵队"
-		location = 5203
+		location = 13626
 		division_template = "南非民兵"
 		start_experience_factor = 0
 		start_equipment_factor = 1
 	}
 	division = {
 		name = "民兵队"
-		location = 1494
+		location = 13488
 		division_template = "南非民兵"
 		start_experience_factor = 0
 		start_equipment_factor = 1
 	}
 	division = {
 		name = "民兵队"
-		location = 10525
+		location = 13666
 		division_template = "南非民兵"
 		start_experience_factor = 0
 		start_equipment_factor = 1
 	}
 	division = {
 		name = "民兵队"
-		location = 8136
+		location = 13709
 		division_template = "南非民兵"
 		start_experience_factor = 0
 		start_equipment_factor = 1
@@ -129,7 +129,7 @@ units = {
 	}
 	division = {
 		name = "民兵队"
-		location = 2207
+		location = 13630
 		division_template = "南非民兵"
 		start_experience_factor = 0
 		start_equipment_factor = 1

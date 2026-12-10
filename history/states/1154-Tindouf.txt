@@ -1,0 +1,31 @@
+state = {
+	id = 1154
+	name = "STATE_1154"
+
+	resources = {
+		oil = 4
+		steel = 2
+	}
+
+	history = {
+		owner = FRA
+		add_core_of = SLG
+		add_core_of = FRA
+		add_core_of = MOR
+		add_core_of = ALG
+		victory_points = {
+			14386 1
+		}
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		1958 8088 14386 14404 14422 18011 18006
+	}
+	manpower = 19861
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+	impassable = yes
+}

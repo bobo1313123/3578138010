@@ -1,4 +1,4 @@
-capital = 465 
+capital = 683 
 set_stability = 0.55
 set_war_support = 0.70
 set_research_slots = 3

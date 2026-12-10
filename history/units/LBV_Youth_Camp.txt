@@ -27,7 +27,7 @@ units = {
 	}
 	division = {
 		name = "“朱莉娅”"
-		location = 11584 
+		location = 17997 
 		division_template = "青年突击营"
 		start_experience_factor = 0.3
 		start_equipment_factor = 0.9

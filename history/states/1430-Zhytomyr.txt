@@ -1,0 +1,29 @@
+state = {
+	id = 1430
+	name = "STATE_1430"
+
+	history = {
+		owner = UKR
+		add_core_of = UKR
+		victory_points = {
+			3470 1
+		}
+		victory_points = {
+			11464 2
+		}
+		victory_points = {
+			11514 3
+		}
+		buildings = {
+			infrastructure = 4
+		}
+	}
+
+	provinces = {
+		3470 9533 11464 11514
+	}
+	manpower = 787820
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

@@ -1,0 +1,28 @@
+state = {
+	id = 1632
+	name = "STATE_1632"
+	manpower = 168377
+
+	state_category = rural
+
+	history = {
+		owner = URG
+		add_core_of = URG
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			4457 1
+		}
+		victory_points = {
+			10502 1
+		}
+		victory_points = {
+			15301 3
+		}
+	}
+
+	provinces = {
+		4457 10502 15301
+	}
+}

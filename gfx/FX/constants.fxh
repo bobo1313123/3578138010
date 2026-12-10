@@ -46,6 +46,11 @@ static const float MAP_SPECULAR_WIDTH			= 15.0;
 // --------------------------------------------------------------
 // ------------------    TERRAIN        -------------------------
 // --------------------------------------------------------------
+// terrain relief & metalness (mod additions)
+static const float MAP_HEIGHT_NORMAL_STRENGTH 		= 1.25;	// world normal (large-scale relief)
+static const float MAP_TERRAIN_NORMAL_STRENGTH 		= 1.60;	// terrain atlas normal (detail)
+static const float MAP_TERRAIN_METALNESS 			= 0.22;	// surface metalness
+static const float MAP_TERRAIN_SPEC_BOOST 			= 0.55;	// specular strength
 static const float CITY_LIGHTS_TILING 			= 0.09103;
 static const float CITY_LIGHTS_INTENSITY 		= 5.5;
 static const float CITY_LIGHTS_BLOOM_FACTOR 	= 0.3;
@@ -58,7 +63,7 @@ static const float TERRAIN_WATER_CLIP_HEIGHT    = 3.0f;
 static const float TERRAIN_WATER_CLIP_CAM_HI	= 700.0f;
 static const float TERRAIN_WATER_CLIP_CAM_LO	= 50.0f;
 
-static const float MUD_TILING 					= 0.09;
+static const float MUD_TILING 					= 0.07;
 static const float MUD_NORMAL_CUTOFF 			= 10.982;
 static const float MUD_STRENGHTEN 				= 1.0;
 
@@ -90,9 +95,8 @@ static const float 	ICE_NOISE_TILING  			= 0.1f; //0.068f;
 static const float WATER_COLOR_LIGHTNESS = 0.4;
 static const float WATER_RIPPLE_EFFECT = 0.0025;
 
-static const float COLORMAP_OVERLAY_STRENGTH 	= 0.25f;
-static const float COLORMAP_MUD_OVERLAY_STRENGTH = 0.35f;
-
+static const float COLORMAP_OVERLAY_STRENGTH 	= 0.70f; //0.6f;
+static const float COLORMAP_MUD_OVERLAY_STRENGTH = 0.5f;
 static const float3 FAKE_CUBEMAP_COLOR 			= float3(0.0f, 0.0f, 0.0f);
 
 // MILD_WINTER_VALUE = ###,						defines.lua   (reload defines)
@@ -100,7 +104,7 @@ static const float3 FAKE_CUBEMAP_COLOR 			= float3(0.0f, 0.0f, 0.0f);
 // SEVERE_WINTER_VALUE = ###,					defines.lua   (reload defines)
 
 
-static const float 	BORDER_TILE					= 0.4f;
+static const float 	BORDER_TILE					= 0.9f; //0.3f
 // BORDER_WIDTH		= ###						defines.lua   (reload defines)
 
 
@@ -130,7 +134,7 @@ static const float 	TREE_ROUGHNESS = 0.6f;
 
 //static const float  WATER_TILE					= 4.0f;
 static const float  WATER_TIME_SCALE			= 1.0f / 50.0f;
-static const float  WATER_HEIGHT = 9.5f;
+static const float  WATER_HEIGHT = 10.0f; // was 9.5f
 static const float  WATER_HEIGHT_RECP = 1.0f / WATER_HEIGHT;
 static const float  WATER_HEIGHT_RECP_SQUARED = WATER_HEIGHT_RECP * WATER_HEIGHT_RECP;
 
@@ -149,7 +153,7 @@ static const float  WATER_HEIGHT_RECP_SQUARED = WATER_HEIGHT_RECP * WATER_HEIGHT
 // ------------------    FOG            -------------------------
 // --------------------------------------------------------------
 
-static const float3 FOG_COLOR 					= float3( 0.0, 0.0, 0.0 );
+static const float3 FOG_COLOR 					= float3( 0, 0, 0 );
 static const float 	FOG_BEGIN					= 1.0f;
 static const float 	FOG_END 					= 150.0f;
 static const float 	FOG_MAX 					= 0.25f; 
@@ -192,22 +196,22 @@ static const float  SHADOW_WEIGHT_TREE   		= 0.7f;
 // ------------------    GRADIENT BORDERS   ---------------------
 // --------------------------------------------------------------
 
-static const float GB_CAM_MIN = 100.0f;
-static const float GB_CAM_MAX = 350.0f;
-static const float GB_CAM_MAX_FILLING_CLAMP = 0.8f; // 0 to 1 value for clamping the fill when camera is at max distance
-static const float GB_THRESHOLD = 0.05f; // interpolation time
-static const float GB_THRESHOLD2 = 0.25f; // interpolation time
-//static const float3 GB_OUTLINE_COLOR = float3( 0.0f, 0.0f, 0.0f );
-static const float GB_OUTLINE_CUTOFF_SEA = 0.990f; // Magic number to balance cutoff on edges without neighbor (over Sea)
-static const float GB_OPACITY_NEAR = 1.0f; // Transparency when camera is near
-static const float GB_OPACITY_FAR = 0.85f;  // Transparency when camera is far
+static const float GB_CAM_MIN = 0.0f;
+static const float GB_CAM_MAX = 1.0f;
+static const float GB_CAM_MAX_FILLING_CLAMP = 1.0f; // 0 to 1 value for clamping the fill when camera is at max distance
+static const float GB_THRESHOLD = 0.01f; // interpolation time
+static const float GB_THRESHOLD2 = 0.15f; // interpolation time
+static const float3 GB_OUTLINE_COLOR = float3( 0.694f, 0.694f, 0.694f );
+static const float GB_OUTLINE_CUTOFF_SEA = 0.990f; // was 0.990f, Magic number to balance cutoff on edges without neighbor (over Sea)
+static const float GB_OPACITY_NEAR = 1.05f; // was 1.0f, Transparency when camera is near
+static const float GB_OPACITY_FAR = 1.05f;  // was 1.0f, Transparency when camera is far
 static const float BORDER_NIGHT_DESATURATION_MAX = 0.2f; // how much border colors can get desaturated at night. 1.0f is full grey
-static const float BORDER_FOW_REMOVAL_FACTOR = .8f; // How much of the FOW that is removed from the borders. 1.0f is no FOW
+static const float BORDER_FOW_REMOVAL_FACTOR = 1.0f; // How much of the FOW that is removed from the borders. 1.0f is no FOW
 static const float BORDER_LIGHT_REMOVAL_FACTOR = 0.8f; // How much of the light calculations that are removed from the borders. 1.0f is no light
-static const float GB_STRENGTH_CH1 = 1.0; // Opacity of bottom layer
-static const float GB_STRENGTH_CH2 = 1.0; // Opacity of top layer
+static const float GB_STRENGTH_CH1 = 0.8; // Opacity of bottom layer
+static const float GB_STRENGTH_CH2 = 0.8; // Opacity of top layer
 static const float GB_FIRST_LAYER_PRIORITY = 0.4; // Priority for first/second layer when both are active at the same pixel
-static const float BORDER_MAP_TILE = 18000.0f;
+static const float BORDER_MAP_TILE = 18000.0f; //18000.0f
 
 // --------------------------------------------------------------
 // ------------------    SECONDARY COLOR MAP   ------------------

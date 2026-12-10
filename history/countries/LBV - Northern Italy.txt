@@ -1,4 +1,4 @@
-﻿capital = 159
+capital = 159
 oob = "LBV_1935"
 set_stability = 0.5
 set_war_support = 0.5

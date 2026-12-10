@@ -1,0 +1,28 @@
+state = { #Population Done
+	id = 1493
+	name = "STATE_1493"
+	manpower = 400395
+
+	state_category = rural
+
+	history = {
+		owner = COL
+		add_core_of = PAN
+		add_core_of = COL
+		add_core_of = BOL
+		buildings = {
+			infrastructure = 3
+			air_base = 1
+			4624 = {
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			4611 5
+		}
+	}
+
+	provinces = {
+		1633 4611 4624
+	}
+}

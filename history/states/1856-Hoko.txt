@@ -1,0 +1,26 @@
+state = {
+	id = 1856
+	name = "STATE_1856"
+	manpower = 115796
+
+	state_category = tiny_island
+
+	history = {
+		owner = JAP
+		add_core_of = JAP
+		add_core_of = CHI
+		add_core_of = PRC
+		buildings = {
+			infrastructure = 2
+			air_base = 3
+			radar_station = 4
+		}
+		victory_points = {
+			15897 1
+		}
+	}
+
+	provinces = {
+		15897
+	}
+}

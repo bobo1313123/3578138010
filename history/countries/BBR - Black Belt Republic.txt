@@ -1,4 +1,4 @@
-capital = 375
+capital = 377
 
 
 set_politics = {

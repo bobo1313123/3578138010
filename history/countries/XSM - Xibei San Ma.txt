@@ -1,4 +1,4 @@
-﻿capital = 736 #Was 604, but should be Xining
+﻿capital = 1538 #Was 604, but should be Xining
 
 oob = "XSM_1936"
 

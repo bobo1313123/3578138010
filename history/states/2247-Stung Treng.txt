@@ -7,9 +7,8 @@ state = {
 
 	history = {
 		owner = VIN
-		add_core_of = LAO
 		add_core_of = VIN
-		add_claim_by = CAM
+		add_core_of = CAM
 		buildings = {
 			infrastructure = 2
 		}

@@ -6,8 +6,8 @@ state = {
 	}
 
 	history = {
-		owner = BLR
-		add_core_of = OST
+		owner = SOV
+		add_core_of = SOV
 		add_core_of = BLR
 		victory_points = {
 			14553 2

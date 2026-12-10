@@ -3,9 +3,8 @@ state = {
 	name = "STATE_750"
 
 	history = {
-		owner = SOV
-		add_core_of = KRK
-		add_core_of = SOV
+		owner = TRS
+		add_core_of = TRS
 		add_core_of = UZB
 		add_core_of = KKP
 		buildings = {

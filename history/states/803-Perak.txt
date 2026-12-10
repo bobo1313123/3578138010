@@ -10,10 +10,9 @@ state = {
 		buildings = {
 			infrastructure = 3
 		}
-		owner = SIA
-		add_core_of = SHO
-		add_core_of = MLY
-		add_core_of = SIA
+		owner = MAL
+		add_core_of = MAL
+		add_claim_by = MLY
 		victory_points = {
 			12215 1
 		}

@@ -25,7 +25,7 @@ state = { #Population Done
 		victory_points = {
 			9567 15
 		}
-		buildings = {
+				buildings = {
 			infrastructure = 6
 			radar_station = 2
 			air_base = 5
@@ -35,6 +35,6 @@ state = { #Population Done
 	}
 
 	provinces = {
-		569 3553 3569 6562 6576 6590 11511 9567
+		569 3553 3569 6562 6576 6590 9567 11511
 	}
 }

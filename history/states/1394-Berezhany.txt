@@ -7,7 +7,6 @@ state = {
 
 	history = {
 		owner = PUK
-		add_core_of = GGN
 		add_core_of = POL
 		add_core_of = PUK
 		add_core_of = UKR

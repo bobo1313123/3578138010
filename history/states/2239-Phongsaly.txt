@@ -6,7 +6,6 @@ state = {
 		owner = VIN
 		add_core_of = LAO
 		add_core_of = VIN
-		add_core_of = CHI
 		buildings = {
 			infrastructure = 2
 		}

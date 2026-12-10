@@ -3,9 +3,8 @@ state = {
 	name = "STATE_1957"
 
 	history = {
-		owner = NEP
-		add_core_of = IND
-		add_core_of = NEP
+		owner = CIP
+		add_claim_by = KHL
 		victory_points = {
 			7064 5
 		}

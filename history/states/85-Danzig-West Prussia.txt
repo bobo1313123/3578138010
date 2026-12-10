@@ -12,10 +12,7 @@ state = {
 		victory_points = {
 			362 15
 		}
-		victory_points = {
-			3230 5
-		}
-		victory_points = {
+				victory_points = {
 			3380 10
 		}
 		victory_points = {
@@ -34,7 +31,7 @@ state = {
 	}
 
 	provinces = {
-		279 334 362 389 3295 3324 9263 3380 3230 15828 6347
+		279 334 362 389 3295 3324 3380 6347 9263 15828
 	}
 
 	manpower = 1918641

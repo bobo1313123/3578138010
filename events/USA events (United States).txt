@@ -15,6 +15,7 @@ country_event = {
 		name = tfe_usa_focus.1.a
 	}
 }
+
 #繁荣前景
 country_event = {
 	id = tfe_usa_focus.2
@@ -28,6 +29,7 @@ country_event = {
 		add_ideas = USA_Recovery_of_international_trade
 	}
 }
+
 #新一任联邦国防军总司令
 country_event = {
 	id = tfe_usa_focus.3
@@ -47,6 +49,40 @@ country_event = {
 		add_ideas = USA_Patton_Reforms
 	}
 }
+
+#美利坚永存
+country_event = {
+	id = tfe_usa_focus.4
+	immediate = { log = "[GetDateText]: [Root.GetName]: event tfe_usa_focus.4" }
+	title = tfe_usa_focus.4.t
+	desc = tfe_usa_focus.4.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	#picture = GFX_report_event_usa_america_endures
+	option = {
+		name = tfe_usa_focus.4.a
+		add_stability = 0.05
+		add_political_power = 30
+	}
+}
+
+
+country_event = {
+	id = tfe_usa_focus.5
+	immediate = { log = "[GetDateText]: [Root.GetName]: event tfe_usa_focus.5" }
+	title = tfe_usa_focus.5.t
+	desc = tfe_usa_focus.5.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	#picture = GFX_report_event_usa_america_endures
+	option = {
+		name = tfe_usa_focus.5.a
+		add_stability = 0.05
+		add_political_power = 30
+	}
+}
+
+
 
 country_event = {
 	id = usa_intro.1
@@ -143,6 +179,8 @@ news_event = { #联邦法院判处胡佛贪污：无期徒刑
 	option = { #罪有应得
 		name = tfe_usa_news.2.a
 		custom_effect_tooltip = tfe_usa_news.2_effect
+
+		#下面的写去触发器
 		#hidden_effect = { retire_character = USA_herbert_hoover }
 	}
 }
@@ -260,12 +298,10 @@ country_event = {
 		name = tfe_usa.3.b
 		add_political_power = -5
 		random_list = {
-			50 = {
-				country_event = { id = tfe_usa.5 days = 10} # 触发事件：白劳德被捕
-			}
-			50 = {
-				country_event = { id = tfe_usa.6 days = 10} # 触发事件：警方空手而归
-			}
+			# 触发事件：白劳德被捕
+			50 = {country_event = { id = tfe_usa.5 days = 10} }
+			# 触发事件：警方空手而归
+			50 = {country_event = { id = tfe_usa.6 days = 10} }
 		}
 	}
 }
@@ -318,7 +354,10 @@ country_event = {
 			popularity = -0.05
 		}
 		add_manpower = -10 
-		add_ideas = TFE_USA_worker_morale_low #获得民族精神：工人运动士气低落
+		add_timed_idea = {#获得民族精神：工人运动士气低落
+			idea = TFE_USA_worker_morale_low
+			days = 200
+		}
 	}
 }
 

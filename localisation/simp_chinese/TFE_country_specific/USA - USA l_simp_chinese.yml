@@ -76,7 +76,7 @@
  USA_The_Tragedy_of_a_Divided_Homeland_desc: "林肯及其传统议会联邦制已然证明了其在美国的失败，一味的仁慈将会使我们再一次陷入到万劫不复，民主党与共和党的政治垄断会持续扼杀政治自由，我们新的联邦共和国是以权威和秩序筑成的民主堡垒，是新世纪实践民主的重要程序。"
  USA_Northern_Free_State: "北方自由州"
  USA_Northern_Free_State_desc: "他们以民主制为基础，主张政治多元化和种族平等主义，是维护和平的先锋力量。"
- USA_The_Initial_Establishment_of_the_Republican_Consensus: "《共和共识初建》"
+ USA_The_Initial_Establishment_of_the_Republican_Consensus: "共和共识初建"
  USA_The_Initial_Establishment_of_the_Republican_Consensus_desc: ""
  USA_Basic_affairs_taken_over: "根本收归"
  USA_Basic_affairs_taken_over_desc: ""
@@ -85,11 +85,14 @@
 
  USA_Social_Equilibrium: "社会平衡"
  USA_Open_channels_for_public_deliberation: "开放全民议事通道"
+ USA_Initiate_anti_corruption_investigation:"启动反腐调查"
+ USA_Expand_Presidential_Authority:"强化总统行政权"
+ USA_Federal_Loyalty_Review:"忠诚审查"
 
  USA_Political_rotation_end: "政治轮换结束"
  USA_Political_rotation_end_desc: "对于我们来说，联邦共和国的现状可谓百废待兴，新英格兰的烂摊子等着我们清理、费城武装叛乱的余波仍在进一步恶化，极端分子转入地下，随时准备着对我们的民主制度发起攻击。\n\n随着国会通过最后议案，新总统的上台将带领我们走向伟大复兴与祖国统一。"
  USA_President_Coolidges_Term: "柯立芝任期"
- USA_President_Coolidges_Term_desc: "正所谓新官上任三把火，1923年波士顿罢工事件将其推入政界的聚光灯之下，这位马萨诸塞来的“英国佬”以繁荣和恢复经济地位的竞选口号赢得绝大多数人的选票，共和党内部更是将几乎全部心力和资源倾斜给他，因为他是唯一可以把即将陷入危机的联邦拯救出来的人。不管怎样，正如学者总结的那样，他体现中产阶层的精神和希望 ，可以解释他们的憧憬和表达他们的意见。他真实代表了大多数人的精神特质这一事实就是证明他力量的最为令人信服的证据。"
+ USA_President_Coolidges_Term_desc: "所谓新官上任三把火，1923年波士顿罢工事件将其推入政界的聚光灯之下，这位马萨诸塞来的“英国佬”以繁荣和恢复经济地位的竞选口号赢得绝大多数人的选票，共和党内部更是将几乎全部心力和资源倾斜给他，因为他是唯一可以把即将陷入危机的联邦拯救出来的人。不管怎样，正如学者总结的那样，他体现中产阶层的精神和希望 ，可以解释他们的憧憬和表达他们的意见。他真实代表了大多数人的精神特质这一事实就是证明他力量的最为令人信服的证据。"
  USA_Uphold_Republican_Traditions: "坚守共和传统"
  USA_Uphold_Republican_Traditions_desc: "我们将在全国所有党政机关、公共广场重新悬挂共和先贤肖像与共和理念标语，让每一个走入公共空间的公民，都能一眼望见那些为美利坚民主浴血牺牲的名字。不仅如此，在政府内部恢复各级公职人员入职共和誓言仪式，每一名走上公共岗位的人员，都要在国徽前郑重宣誓：权力属于全体公民，绝不将公器转为私产。并且全国中小学新增《共和传统通识》必修课程，把从旧王朝家天下到万民共治的数千年求索历程，完整刻入下一代的成长记忆。"
  USA_Society_Mending_and_Tearing: "弥和社会裂痕"
@@ -163,8 +166,24 @@
  tfe_usa_focus.3.d: "在联邦国防军召开的会议上，史迪威凭借着其国际外交手段和多兵种联合作战学说赢得了许多高级将领和旧军官的青睐。\n\n另一位则是主张压倒性装甲优势和决战计划学说的巴顿将军，他在战场上以“一个现在立刻执行的好计划，强于下个星期执行的完美计划”的作战理念完美地在多次国内演习和赴夏威夷维稳行动中获得优势，同时爱兵如子的领袖风格也使他在底层士兵中的威望极高\n\n柯立芝总统最终任命了...."
  tfe_usa_focus.3.a: "史迪威"
  tfe_usa_focus.3.b: "巴顿"
-
-
+ tfe_usa_focus.4.t: "美利坚永存"
+ tfe_usa_focus.4.d: "1865年那纸屈辱和约撕碎了联邦，使得南方叛军另立政府。这么多年过去了，人人都说美国已名存实亡，但柯立芝总统以沉静而坚定的手重新掌稳舵轮，让这个倦于内耗的国家再度团结在星条旗周围。钟声在费城敲响——美利坚从不是一片疆土，而是一种不肯屈服的信念。"
+ tfe_usa_focus.4.a: "Raise the stars!"
+ tfe_usa_focus.5.t: ""
+ tfe_usa_focus.5.d: ""
+ tfe_usa_focus.5.a: ""
+ tfe_usa_focus.6.t: ""
+ tfe_usa_focus.6.d: ""
+ tfe_usa_focus.6.a: ""
+ tfe_usa_focus.7.t: ""
+ tfe_usa_focus.7.d: ""
+ tfe_usa_focus.7.a: ""
+ tfe_usa_focus.8.t: ""
+ tfe_usa_focus.8.d: ""
+ tfe_usa_focus.8.a: ""
+ tfe_usa_focus.9.t: ""
+ tfe_usa_focus.9.d: ""
+ tfe_usa_focus.9.a: ""
 
 
 

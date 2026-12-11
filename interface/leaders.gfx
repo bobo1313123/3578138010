@@ -520,6 +520,11 @@ spriteTypes = {
 		name = "GFX_HYD_Sarfaraz_Ali_Khan_large"
 		texturefile = "gfx/leaders/HYD/HYD_Sarfaraz_Ali_Khan.png"
 	}
+	#阿富汗
+	spriteType = { #哈比布拉汗·巴拉克扎伊
+		name = "GFX_AFG_Habibullah_Khan_large"
+		texturefile = "gfx/leaders/AFG/AFG_Habibullah_Khan.png"
+	}
 	### 中东大区 ###
 	#叙利亚
 	spriteType = { #加齐·伊本·费萨尔

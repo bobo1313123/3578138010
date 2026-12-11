@@ -2,10 +2,8 @@ state = {
 	id = 240
 	name = "STATE_240"
 	history = {
-		owner = KHL
-		add_core_of = IND
-		add_core_of = KHL
-		add_core_of = RAJ
+		owner = CIP
+		add_core_of = CIP
 		buildings = {
 			infrastructure = 3
 		}

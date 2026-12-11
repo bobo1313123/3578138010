@@ -4,16 +4,12 @@ state = {
 
 	history = {
 		owner = POL
-		add_core_of = GGN
 		add_core_of = POL
 		add_core_of = GER
 		buildings = {
 			infrastructure = 4
-	industrial_complex = 4
-	arms_factory = 1
-		}
-		victory_points = {
-			524 1
+			industrial_complex = 1
+			arms_factory = 1
 		}
 		victory_points = {
 			9400 1

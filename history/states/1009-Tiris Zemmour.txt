@@ -6,7 +6,6 @@ state = {
 
 	history = {
 		owner = FWA
-		add_core_of = IBR
 		add_core_of = FWA
 		add_core_of = MRT
 		add_claim_by = MOR

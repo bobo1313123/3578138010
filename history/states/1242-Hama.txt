@@ -5,7 +5,6 @@ state = {
 	history = {
 		owner = SYR
 		add_core_of = SYR
-		add_core_of = SNS
 		buildings = {
 			infrastructure = 3
 		}

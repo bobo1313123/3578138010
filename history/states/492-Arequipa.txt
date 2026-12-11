@@ -6,8 +6,9 @@ state = {
 	}
 
 	history = {
-		owner = PRU
+		owner = BOL
 		add_core_of = PRU
+		add_core_of = BOL
 		buildings = {
 			infrastructure = 3
 			air_base = 1
@@ -19,7 +20,7 @@ state = {
 	}
 
 	provinces = {
-		2210 5202 15498 15499 17451
+		2210 15498 15499
 	}
 	manpower = 281686
 	buildings_max_level_factor = 1.000

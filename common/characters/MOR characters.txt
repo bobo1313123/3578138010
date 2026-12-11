@@ -1,0 +1,20 @@
+characters = {
+    #领导人
+    #穆罕默德五世
+    MOR_Mohammed_V = {
+        name = MOR_Mohammed_V
+        portraits = {
+            civilian = {
+                large = GFX_MOR_Mohammed_V_large
+            }
+        }
+        country_leader = {
+            ideology = authoritarianism_small
+            traits = { }
+        }
+        country_leader = {
+            ideology = tttt_small
+            traits = { }
+        }
+    }
+}

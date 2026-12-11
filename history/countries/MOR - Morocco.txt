@@ -1,21 +1,30 @@
-﻿capital = 1152
-
-# Starting tech
-set_technology = {
-	infantry_weapons = 1
-}
-
+﻿capital = 461
+oob = "MOR_1935"
+set_stability = 0.31
+set_war_support = 0.37
+set_convoys = 42
+set_research_slots = 2
+starting_train_buffer = 0.35
+set_fuel_ratio = 0.40
 set_cosmetic_tag = SPR_puppet_MOR
 
-set_convoys = 20
+### 初始科技 ###
+set_technology = {
+	infantry_weapons = 1
+	tech_support = 1
+	gw_artillery = 1
+}
 
-recruit_character = MOR_MHMD_IV
+### 领导人 ###
+recruit_character = MOR_Mohammed_V #穆罕默德五世
 
 add_ideas = {
+	### 初始民族精神 ###
 	#MOR_Afrika_Korps #非洲军团
-	BLT_PORMOSE
-	unpublic_country
+	MOR_Rabat_Oath #拉巴特之誓
+	MOR_Unpublic_Country #背叛共和之国
 }
+
 set_politics = {
 	ruling_party = tttt
 	last_election = "1936.1.1"
@@ -27,18 +36,4 @@ set_popularities = {
 	fascism = 20
 	communism = 5
 	tttt = 50
-}
-set_party_name = {
-	ideology = tttt_small
-	name = MOR_tttt_1
-	long_name = MOR_tttt_1
-}
-create_country_leader = {
-	name = "Mohammed V"
-	desc = ""
-	picture = GFX_portrait_Mohammed_V
-	ideology = authoritarianism_small
-	traits = {
-		#
-	}
 }

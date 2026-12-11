@@ -328,6 +328,33 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/SPR/Autonomy_Dilemma_desc.png"
 		legacy_lazy_load = no
 	}
+	#摩洛哥民族精神
+	#拉巴特之誓
+	spriteType = {
+		name = "GFX_idea_Rabat_Oath"
+		texturefile = "gfx/interface/ideas/MOR/Rabat_Oath.png"
+	}
+	spriteType = {
+		name = "GFX_idea_Rabat_Oath_desc"
+		texturefile = "gfx/interface/ideas/MOR/Rabat_Oath_desc.png"
+		legacy_lazy_load = no
+	}
+	#背叛共和之国
+	spriteType = {
+		name = "GFX_idea_Unpublic_Country"
+		texturefile = "gfx/interface/ideas/MOR/Unpublic_Country.png"
+	}
+	spriteType = {
+		name = "GFX_idea_Unpublic_Country_desc"
+		texturefile = "gfx/interface/ideas/MOR/Unpublic_Country_desc.png"
+		legacy_lazy_load = no
+	}
+	#赤道几内亚民族精神
+	#雨林地带
+	spriteType = {
+		name = "GFX_idea_rainforest_zone"
+		texturefile = "gfx/interface/ideas/EQG/rainforest_zone.dds"
+	}
 	#澳大利亚民族精神
 	#黄金，钢铁和羊毛
 	spriteType = {

@@ -7,8 +7,9 @@ state = {
 	}
 
 	history = {
-		owner = SOV
-		add_core_of = SOV
+		owner = TRS
+		add_core_of = TRS
+		add_core_of = KYR
 		add_core_of = UZB
 		buildings = {
 			infrastructure = 4

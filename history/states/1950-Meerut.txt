@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = CIP
-		add_core_of = IND
 		add_core_of = CIP
 		victory_points = {
 			11955 10

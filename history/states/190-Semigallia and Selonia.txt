@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = BAT
-		add_core_of = OST
 		add_core_of = BAT
 		add_core_of = LAT
 		victory_points = {

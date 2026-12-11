@@ -5,8 +5,8 @@ state = { ###POPS DONE
 		3653 16231
 	}
 	history = {
-		owner = TUR
-		add_core_of = TUR
+		owner = RCA
+		add_core_of = RCA
 		add_core_of = GEO
 		victory_points = {
 			3653 8

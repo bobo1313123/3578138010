@@ -7,9 +7,7 @@ state = {
 
 	history = {
 		owner = BAT
-		add_core_of = OST
 		add_core_of = BAT
-		add_core_of = FIN
 		add_core_of = EST
 		victory_points = {
 			1916 15

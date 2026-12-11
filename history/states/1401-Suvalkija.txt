@@ -9,7 +9,6 @@ manpower = 606914
 	}
 	history = {
 		owner = LIT
-		add_core_of = OST
 		add_core_of = LIT
 		victory_points = {
 			11312 3

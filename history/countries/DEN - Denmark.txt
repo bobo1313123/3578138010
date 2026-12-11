@@ -72,6 +72,9 @@ add_equipment_to_stockpile = {
 	producer = GER
 }
 
+### 领导人 ###
+recruit_character = DEN_Alexandrine #亚历山德琳
+
 add_ideas = {
 	limited_conscription
 	### 初始民族精神 ###

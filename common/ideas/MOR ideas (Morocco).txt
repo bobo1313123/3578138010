@@ -1,0 +1,37 @@
+ideas = {
+	country = {
+		### 初始民族精神 ###
+		#非洲军团
+		MOR_Afrika_Korps = {
+			on_add = { log = "[GetLogRoot]: add idea MOR_Afrika_Korps" }
+			modifier = {
+				army_org_factor = 0.005
+				army_speed_factor = 0.07
+				army_attack_factor = 0.05
+				army_defence_factor = -0.03
+			}
+		}
+		#拉巴特之誓
+		MOR_Rabat_Oath = { 
+			on_add = { log = "[GetLogRoot]: add idea MOR_Rabat_Oath" }
+			picture = Rabat_Oath
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.1
+				army_org_factor = -0.05
+				custom_modifier_tooltip = SOV_LOCK_TEM_TT
+			}
+		}
+		#背叛共和之国
+		MOR_Unpublic_Country = {
+			on_add = { log = "[GetLogRoot]: add idea MOR_Unpublic_Country" }
+			picture = Unpublic_Country
+			allowed = { always = no }
+			modifier = {
+				war_support_factor = -0.2
+				conscription_factor = -0.1
+				weekly_manpower = -100
+			}
+		}
+	}
+}

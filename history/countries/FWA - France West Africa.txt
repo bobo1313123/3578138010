@@ -1,4 +1,4 @@
-capital = 779
+capital = 830
 oob = "FWA_1935"
 set_stability = 0.40
 set_war_support = 0.43

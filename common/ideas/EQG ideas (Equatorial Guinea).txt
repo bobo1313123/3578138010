@@ -1,0 +1,16 @@
+ideas = {
+	country = {
+		### 初始民族精神 ###
+		#雨林地带
+		EQG_rainforest_zone = {
+			on_add = { log = "[GetLogRoot]: add idea EQG_rainforest_zone" }
+			picture = rainforest_zone
+			allowed = { always = no }
+			modifier = {
+				production_speed_buildings_factor = -0.1
+				army_speed_factor = -0.05
+			}
+			
+		}
+	}
+}

@@ -5,8 +5,6 @@ state = {
 	history = {
 		owner = ZJG
 		add_core_of = ZJG
-		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 4
 		}
@@ -19,12 +17,13 @@ state = {
 		victory_points = {
 			19659 5
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		10086 19790 12059 19659
 	}
-	manpower = 2706321
+	manpower = 2175421
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

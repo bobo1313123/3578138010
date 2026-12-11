@@ -7,7 +7,6 @@ state = {
 		add_core_of = XIN
 		add_core_of = CHI
 		add_core_of = SOV
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 2
 		}
@@ -23,7 +22,7 @@ state = {
 	provinces = {
 		7850 7866 12526 12601 14679 16904 19427 19673
 	}
-	manpower = 640454
+	manpower = 374706
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

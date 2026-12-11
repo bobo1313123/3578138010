@@ -8,9 +8,9 @@ state = {
 		rubber = 4
 	}
 	history = {
-		owner = BRM
+		owner = RAJ
 		add_core_of = AZH
-		add_core_of = BRM
+		add_core_of = RAJ
 		victory_points = {
 			1525 1
 		}
@@ -18,7 +18,7 @@ state = {
 			infrastructure = 2
 		}
 	}
-	manpower = 367611
+	manpower = 252463
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 }

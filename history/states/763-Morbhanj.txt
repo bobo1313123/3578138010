@@ -35,7 +35,7 @@ state = {
 	provinces = {
 		1059 1101 1538 4104 12063 18831 18978
 	}
-	manpower = 4722598
+	manpower = 3319292
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

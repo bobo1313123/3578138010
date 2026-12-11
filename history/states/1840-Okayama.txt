@@ -1,7 +1,7 @@
 state = {
 	id = 1840
 	name = "STATE_1840"
-	manpower = 1705620
+	manpower = 1151408
 
 	state_category = city
 
@@ -13,7 +13,7 @@ state = {
 		owner = JAP
 		add_core_of = JAP
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			dockyard = 1
 		}
 		victory_points = {

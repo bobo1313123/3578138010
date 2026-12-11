@@ -5,10 +5,11 @@ state = {
 	history = {
 		owner = CHI
 		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 5
 			air_base = 3
+			industrial_complex = 1
+			arms_factory = 1
 		}
 		victory_points = {
 			9843 42
@@ -16,13 +17,13 @@ state = {
 	}
 
 	resources = {
-		steel = 18
+		steel = 9
 	}
 
 	provinces = {
 		9843 19772
 	}
-	manpower = 3374358
+	manpower = 1974212
 	buildings_max_level_factor = 1.000
 	state_category = city
 }

@@ -9,7 +9,6 @@ state = { #Population Done
 	owner = USA
 	add_core_of = USA
 		buildings = {
-		industrial_complex = 1
 			infrastructure = 4
 			dockyard = 1
 			air_base = 4

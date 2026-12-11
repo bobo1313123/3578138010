@@ -14,6 +14,7 @@ state = { #Population Done
 		add_core_of = BSK
 		buildings = {
 			infrastructure = 4
+	industrial_complex = 1
 		}
 		victory_points = {
 			6285 8
@@ -22,7 +23,7 @@ state = { #Population Done
 			7403 5
 		}
 	}
-	manpower = 210000
+	manpower = 235175
 	state_category = rural
 	buildings_max_level_factor = 1.000
 }

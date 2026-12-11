@@ -1,14 +1,12 @@
 state = {
 	id = 2488
 	name = "STATE_2488"
-	manpower = 78
+	manpower = 45
 	state_category = tiny_island
 	history = {
 		owner = CHI
-		add_core_of = JAP
 		add_core_of = CHI
 		add_core_of = GXC
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 1
 			air_base = 2

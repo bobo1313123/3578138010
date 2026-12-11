@@ -10,7 +10,6 @@ state = {
 		owner = USA
 		add_core_of = USA
 		buildings = {
-			industrial_complex = 1
 			infrastructure = 3
 			radar_station = 2
 			air_base = 2

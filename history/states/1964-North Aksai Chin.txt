@@ -1,22 +1,19 @@
 state = {
 	id = 1964
 	name = "STATE_1964"
-
 	history = {
 		owner = CHI
 		add_core_of = XIN
 		add_core_of = CHI
 		add_core_of = SIK
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 1
 		}
 	}
-
 	provinces = {
 		16158
 	}
-	manpower = 5385
+	manpower = 3150
 	buildings_max_level_factor = 1.000
 	state_category = wasteland
 }

@@ -26,7 +26,7 @@ state = { #Population Done
 	provinces = {
 		7003 10007
 	}
-	manpower = 218777
+	manpower = 179214
 	buildings_max_level_factor = 1.000
 	state_category = small_island
 }

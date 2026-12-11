@@ -5,7 +5,6 @@ state = {
 	history = {
 		owner = CHI
 		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 2
 		}
@@ -26,7 +25,7 @@ state = {
 	provinces = {
 		4141 19496 10304 19784 19645 10822 19690 15708
 	}
-	manpower = 3886426
+	manpower = 2273804
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

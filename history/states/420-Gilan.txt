@@ -7,7 +7,7 @@ state = {
 		add_core_of = PER
 		add_core_of = AZR
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			air_base = 1
 		}
 		victory_points = {
@@ -27,7 +27,7 @@ state = {
 	provinces = {
 		4609 4637 15144 18738 18744 18752 18759 18804 18812
 	}
-	manpower = 686701
+manpower = 667071
 	buildings_max_level_factor = 1.000
 	state_category = town
 	local_supplies = 0.000

@@ -15,7 +15,7 @@ state = {
 			infrastructure = 1
 		}
 	}
-	manpower = 266063
+	manpower = 187003
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 }

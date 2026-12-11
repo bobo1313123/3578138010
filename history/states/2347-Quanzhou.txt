@@ -3,14 +3,12 @@ state = {
 	name = "STATE_2347"
 
 	resources = {
-		steel = 14
+		steel = 7
 	}
 
 	history = {
 		owner = FUJ
 		add_core_of = FUJ
-		add_core_of = PRC
-		add_core_of = CHI
 		buildings = {
 			infrastructure = 3
 			11986 = {
@@ -33,12 +31,13 @@ state = {
 			19782 4
 		}
 		add_extra_state_shared_building_slots = 2
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		11986 7131 19782 19642 7027
 	}
-	manpower = 4401094
+	manpower = 3387590
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

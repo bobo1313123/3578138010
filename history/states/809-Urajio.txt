@@ -6,7 +6,6 @@ state = { #Population Done
 	}
 	history = {
 		owner = FEM
-		add_core_of = MAN
 		add_core_of = JAP
 		add_core_of = FEM
 		add_core_of = SOV
@@ -17,12 +16,13 @@ state = { #Population Done
 				naval_base = 6
 				coastal_bunker = 1
 			}
+			industrial_complex = 1
 		}
 		victory_points = {
 			957 20
 		}
 	}
-	manpower = 548000
+	manpower = 520000
 	state_category = city
 	buildings_max_level_factor = 1.000
 }

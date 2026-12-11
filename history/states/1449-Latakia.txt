@@ -1,7 +1,7 @@
 state = { #Population Done
 	id = 1449
 	name = "STATE_1449"
-	manpower = 500656
+manpower = 271216
 	state_category = town
 	history = {
 		victory_points = {

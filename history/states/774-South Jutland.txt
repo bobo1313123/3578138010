@@ -4,7 +4,7 @@ state = { #Population Done
 	provinces = {
 		332 11251
 	}
-	manpower = 215689
+	manpower = 167337
 	state_category = rural
 
 	history = {

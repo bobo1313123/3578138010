@@ -1,15 +1,13 @@
 state = {
 	id = 729
 	name = "STATE_729"
-	manpower = 419719
+	manpower = 279873
 
 	state_category = large_town
 	history = {
 		owner = GAD
 		add_core_of = GNG
 		add_core_of = GAD
-		add_core_of = CHI
-		add_core_of = PRC
 		victory_points = {
 			4189 20
 		}
@@ -21,7 +19,8 @@ state = {
 				naval_base = 4
 			}
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		4189

@@ -8,7 +8,7 @@ state = { #Population Done
 		owner = USA
 		add_core_of = USA
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			dockyard = 1
 		}
 		victory_points = {

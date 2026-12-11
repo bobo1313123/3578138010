@@ -15,7 +15,7 @@ state = {
 			infrastructure = 2
 		}
 	}
-	manpower = 6421
+manpower = 4437
 	buildings_max_level_factor = 1.000
 	state_category = wasteland
 }

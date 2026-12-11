@@ -9,7 +9,7 @@ state = {
 		add_core_of = ENG
 		add_core_of = BRC
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			9458 = {
 				naval_base = 9
 			}

@@ -7,6 +7,7 @@ state = {
 		add_core_of = IND
 		add_core_of = RAJ
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 5
 		}
 		add_extra_state_shared_building_slots = 2
@@ -27,7 +28,7 @@ state = {
 	provinces = {
 		4557 7619 10030 10171 18975
 	}
-	manpower = 3787533
+	manpower = 2662079
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

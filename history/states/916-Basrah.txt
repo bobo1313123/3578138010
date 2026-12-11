@@ -6,9 +6,8 @@ state = {
 	}
 
 	history = {
-		owner = PER
-		add_core_of = PER
-		add_core_of = IRQ
+owner = IRQ
+	add_core_of = IRQ
 		buildings = {
 			infrastructure = 4
 			dockyard = 2
@@ -18,6 +17,7 @@ state = {
 			2089 = {
 				naval_base = 4
 			}
+	industrial_complex = 2
 		}
 		victory_points = {
 			2089 15
@@ -30,7 +30,7 @@ state = {
 	provinces = {
 		2089 12726 15765 16321 18458
 	}
-	manpower = 594197
+manpower = 100000
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 	local_supplies = 0.000

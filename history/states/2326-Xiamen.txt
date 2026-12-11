@@ -5,8 +5,6 @@ state = {
 	history = {
 		owner = FUJ
 		add_core_of = FUJ
-		add_core_of = PRC
-		add_core_of = CHI
 		buildings = {
 			infrastructure = 5
 			7071 = {
@@ -17,12 +15,13 @@ state = {
 		victory_points = {
 			7071 15
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		7071
 	}
-	manpower = 612686
+	manpower = 471597
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 	local_supplies = 0.000

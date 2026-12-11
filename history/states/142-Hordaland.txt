@@ -33,6 +33,8 @@ state = {
 			18385 = {
 				coastal_bunker = 2
 			}
+	industrial_complex = 2
+	arms_factory = 1
 		}
 		victory_points = {
 			122 10
@@ -42,7 +44,7 @@ state = {
 	provinces = {
 		65 122 6145 9170 18385 18393 18413 18415
 	}
-	manpower = 338265
+	manpower = 287123
 	buildings_max_level_factor = 1.000
 	state_category = town
 	local_supplies = 0.000

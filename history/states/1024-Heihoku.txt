@@ -5,7 +5,6 @@ state = {
 	history = {
 		owner = JAP
 		add_core_of = JAP
-		add_core_of = CHI
 		add_core_of = KOR
 		victory_points = {
 			912 1
@@ -19,12 +18,13 @@ state = {
 		buildings = {
 			infrastructure = 4
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		912 3912 6963 9795 9918 11775 11828 11835 11896
 	}
-	manpower = 2551679
+	manpower = 1663566
 	buildings_max_level_factor = 1.000
 	state_category = rural
 	local_supplies = 0.000

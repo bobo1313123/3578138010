@@ -1,7 +1,6 @@
 state = {
 	id = 2399
 	name = "STATE_2399"
-
 	history = {
 		buildings = {
 			infrastructure = 1
@@ -11,13 +10,11 @@ state = {
 		add_core_of = CHI
 		add_core_of = MON
 		add_claim_by = MEN
-
 	}
-
 	provinces = {
 		4751 19752 19697 1774
 	}
-	manpower = 14259
+	manpower = 8342
 	buildings_max_level_factor = 1.000
 	state_category = wasteland
 	local_supplies = 0.000

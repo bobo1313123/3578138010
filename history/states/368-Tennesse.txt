@@ -37,8 +37,8 @@ state = {
 			12670 3
 		}
 		buildings = {
-			industrial_complex = 5
 			infrastructure = 5
+	industrial_complex = 2
 		}
 	}
 

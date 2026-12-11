@@ -1,7 +1,7 @@
 state = {
 	id = 1988
 	name = "STATE_1988"
-	manpower = 468192
+manpower = 253629
 
 	resources = {
 		chromium = 8

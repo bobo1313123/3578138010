@@ -3,9 +3,8 @@ state = {
 	name = "STATE_1294"
 
 	history = {
-		owner = GRE
-		add_core_of = ALB
-		add_core_of = GRE
+owner = ALB
+	add_core_of = ALB
 		buildings = {
 			infrastructure = 3
 		}
@@ -20,7 +19,7 @@ state = {
 	provinces = {
 		914 3854 6900 9295 16196 18188
 	}
-	manpower = 268561
+manpower = 200046
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

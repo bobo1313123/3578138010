@@ -1,7 +1,7 @@
 state = {
 	id = 1797
 	name = "STATE_1797"
-	manpower = 252200
+	manpower = 199536
 
 	state_category = town
 
@@ -20,7 +20,7 @@ state = {
 		owner = SWE
 		add_core_of = SWE
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			air_base = 4
 			anti_air_building = 1
 		}

@@ -6,10 +6,8 @@ state = {
 		owner = USA
 		add_core_of = USA
 		buildings = {
-			industrial_complex = 3
-			arms_factory = 2
 			dockyard = 1
-			infrastructure = 6
+			infrastructure = 5
 			air_base = 6
 			6984 = {
 				naval_base = 2
@@ -17,6 +15,8 @@ state = {
 			11892 = {
 				naval_base = 1
 			}
+	industrial_complex = 2
+	arms_factory = 1
 		}
 		victory_points = {
 			6929 3

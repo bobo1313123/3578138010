@@ -3,14 +3,12 @@ state = {
 	name = "STATE_2331"
 
 	resources = {
-		oil = 24
+		oil = 12
 	}
 
 	history = {
 		owner = JSU
 		add_core_of = JSU
-		add_core_of = PRC
-		add_core_of = CHI
 		buildings = {
 			infrastructure = 2
 		}
@@ -26,12 +24,13 @@ state = {
 		victory_points = {
 			19801 5
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		10095 9953 19801 12067 7142 19806
 	}
-	manpower = 4591169
+	manpower = 3870493
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

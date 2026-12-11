@@ -20,6 +20,8 @@ state = {
 			}
 			anti_air_building = 2
 			radar_station = 4
+			industrial_complex = 1
+			arms_factory = 1
 		}
 		victory_points = {
 			1512 1
@@ -41,7 +43,7 @@ state = {
 	provinces = {
 		1399 1512 1515 1642 3962 4576 4646 7532 7595 10444 10512 12352 12421 12493 13037 19445 19468 19484
 	}
-	manpower = 5239891
+	manpower = 3537279
 	buildings_max_level_factor = 1.000
 	state_category = city
 	local_supplies = 0.000

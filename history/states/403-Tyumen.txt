@@ -27,7 +27,7 @@ state = {
 	provinces = {
 		1387 3472 4209 4659 6787 7681 7774 7833 7846 9512 10659 10670 12390 12521
 	}
-	manpower = 547000
+	manpower = 612576
 	buildings_max_level_factor = 1.000
 	state_category = rural
 }

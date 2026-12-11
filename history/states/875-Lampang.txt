@@ -10,6 +10,8 @@ state = {
 		add_core_of = THA
 		add_core_of = SIA
 		buildings = {
+			industrial_complex = 1
+			arms_factory = 1
 			infrastructure = 3
 		}
 		victory_points = {
@@ -23,7 +25,7 @@ state = {
 	provinces = {
 		1990 4496 7531 8045 19050 19066 19069 19079 19159 19160
 	}
-	manpower = 1826754
+	manpower = 1020893
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

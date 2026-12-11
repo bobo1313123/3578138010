@@ -1,25 +1,22 @@
 state = {
 	id = 601
 	name = "STATE_601"
-
 	history = {
 		owner = TIB
 		add_core_of = TIB
-		add_core_of = CHI
 		add_core_of = XSM
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 2
 		}
 		victory_points = {
 			19650 1
 		}
-	}
-
+			add_claim_by = CHI
+}
 	provinces = {
 		4914 4964 7940 8018 8037 12899 13236 13239 19433 19436 19441 19442 19650 19652
 	}
-	manpower = 126383
+	manpower = 64634
 	buildings_max_level_factor = 1.000
 	state_category = wasteland
 	local_supplies = 0.000

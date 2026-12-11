@@ -3,13 +3,12 @@ state = {
 	name = "STATE_2397"
 
 	resources = {
-		chromium = 2
+		chromium = 1
 	}
 
 	history = {
 		owner = TIB
 		add_core_of = TIB
-		add_core_of = CHI
 		victory_points = {
 			13225 1
 		}
@@ -19,12 +18,13 @@ state = {
 		buildings = {
 			infrastructure = 1
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		5080 19755 19789 10755 13225 13231 7926 19438 19434 19443 19435 19432 8068
 	}
-	manpower = 246681
+	manpower = 126156
 	buildings_max_level_factor = 1.000
 	state_category = wasteland
 	local_supplies = 0.000

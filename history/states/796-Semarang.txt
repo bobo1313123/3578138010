@@ -12,6 +12,7 @@ state = {
 			12277 20
 		}
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 5
 			dockyard = 1
 			12277 = {
@@ -23,7 +24,7 @@ state = {
 	provinces = {
 		12277 19227 19249 19313
 	}
-	manpower = 2862674
+	manpower = 1899505
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 	local_supplies = 0.000

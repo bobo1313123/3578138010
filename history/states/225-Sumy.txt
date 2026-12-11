@@ -1,7 +1,7 @@
 state = {
 	id = 225
 	name = "STATE_225" # Sumy
-	manpower = 1327614
+manpower = 1903928
 
 	state_category = rural
 

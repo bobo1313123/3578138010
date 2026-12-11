@@ -7,6 +7,7 @@ state = {
 		add_core_of = CIP
 		add_core_of = RAJ
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 5
 			air_base = 4
 		}
@@ -17,7 +18,7 @@ state = {
 	provinces = {
 		2086
 	}
-	manpower = 2499152
+	manpower = 1756536
 	buildings_max_level_factor = 1.000
 	state_category = city
 }

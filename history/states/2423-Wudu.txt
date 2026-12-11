@@ -7,7 +7,6 @@ state = {
 		add_core_of = GAN
 		add_core_of = CHI
 		add_core_of = XSM
-		add_core_of = PRC
 		victory_points = {
 			7397 4
 		}
@@ -22,7 +21,7 @@ state = {
 	provinces = {
 		7397 12882 19756 531 19724
 	}
-	manpower = 1946541
+	manpower = 1138849
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

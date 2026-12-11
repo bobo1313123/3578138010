@@ -7,8 +7,6 @@ state = {
 		add_core_of = GUX
 		add_core_of = GXI
 		add_core_of = HNA
-		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 2
 		}
@@ -22,12 +20,13 @@ state = {
 			19598 3
 		}
 		add_extra_state_shared_building_slots = 1
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		7128 19598 7210 4152 7044
 	}
-	manpower = 2999961
+	manpower = 1840539
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

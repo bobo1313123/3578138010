@@ -19,7 +19,7 @@ state = { #Population Done
 	provinces = {
 		9586 3985
 	}
-	manpower = 72220
+	manpower = 108379
 	buildings_max_level_factor = 1.000
 	state_category = wasteland
 }

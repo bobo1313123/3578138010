@@ -6,8 +6,6 @@ state = {
 		owner = GAD
 		add_core_of = GUX
 		add_core_of = GAD
-		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 3
 			1018 = {
@@ -23,12 +21,13 @@ state = {
 		victory_points = {
 			10004 2
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		4023 1018 7192 11926 10004
 	}
-	manpower = 2397999
+	manpower = 1599010
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

@@ -1,8 +1,7 @@
 state = {
 	id = 1438
 	name = "STATE_1438"
-
-	manpower = 4643255
+	manpower = 3096170
 	state_category = rural
 
 	history = {
@@ -10,10 +9,9 @@ state = {
 		add_core_of = GNG
 		add_core_of = GAD
 		add_core_of = HNA
-		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 2
+			industrial_complex = 1
 		}
 		victory_points = {
 			4092 3
@@ -27,7 +25,8 @@ state = {
 		victory_points = {
 			11941 5
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		4092 11941 10080 12014 9997 10121

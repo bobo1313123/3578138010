@@ -1,7 +1,7 @@
 state = { ###POPS DONE
 	id = 344
 	name = "STATE_344"
-	manpower = 1713477
+manpower = 928228
 
 	resources = {
 		chromium = 56
@@ -48,6 +48,7 @@ state = { ###POPS DONE
 			10056 = {
 				naval_base = 3
 			}
+	industrial_complex = 1
 		}
 	}
 

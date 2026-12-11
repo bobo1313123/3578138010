@@ -15,7 +15,7 @@ state = {
 			7969 5
 		}
 	}
-	manpower = 345633
+manpower = 335753
 	buildings_max_level_factor = 1.000
 	state_category = rural
 }

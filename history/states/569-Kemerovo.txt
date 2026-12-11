@@ -14,6 +14,8 @@ state = {
 		add_core_of = KHA
 		buildings = {
 			infrastructure = 4
+	industrial_complex = 3
+	arms_factory = 1
 		}
 		add_extra_state_shared_building_slots = 2
 		victory_points = {
@@ -27,7 +29,7 @@ state = {
 	provinces = {
 		1685 1702 4789 4793 5514 7822 12631 13299 13306 13311
 	}
-	manpower = 2380000
+	manpower = 2665320
 	buildings_max_level_factor = 1.000
 	state_category = town
 	local_supplies = 0.000

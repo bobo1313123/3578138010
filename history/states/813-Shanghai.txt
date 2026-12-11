@@ -2,21 +2,21 @@ state = {
 	id = 813
 	name = "STATE_813"
 	resources = {
-		steel = 12.000
+		steel = 6
 	}
 
 	history = {
 		owner = SHH
 		add_core_of = SHH
-		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			air_base = 5
 			7014 = {
 				naval_base = 5
 			}
 			dockyard = 2
+			industrial_complex = 5
+			arms_factory = 1
 		}
 		victory_points = {
 			7014 60
@@ -24,12 +24,13 @@ state = {
 		victory_points = {
 			19809 4
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		7014 12076 19858 19809
 	}
-	manpower = 10306547
+	manpower = 3500000
 	buildings_max_level_factor = 1.000
 	state_category = metropolis
 	local_supplies = 0.000

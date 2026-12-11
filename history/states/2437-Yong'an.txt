@@ -2,14 +2,12 @@ state = {
 	id = 2437
 	name = "STATE_2437"
 	resources = {
-		steel = 6.000
+		steel = 3
 	}
 
 	history = {
 		owner = FUJ
 		add_core_of = FUJ
-		add_core_of = PRC
-		add_core_of = CHI
 		buildings = {
 			infrastructure = 1
 		}
@@ -25,12 +23,13 @@ state = {
 		victory_points = {
 			19758 1
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		1138 1166 1193 4113 19621 19739 19758
 	}
-	manpower = 1177699
+	manpower = 906493
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

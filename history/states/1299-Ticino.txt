@@ -1,7 +1,7 @@
 state = {
 	id = 1299
 	name = "STATE_1299"
-	manpower = 209132
+manpower = 181991
 
 
 	state_category = town
@@ -12,6 +12,7 @@ state = {
 		buildings = {
 			infrastructure = 4
 			radar_station = 1
+	industrial_complex = 1
 		}
 		victory_points = {
 			18147 3

@@ -2,7 +2,7 @@ state = {
 	id = 2426
 	name = "STATE_2426"
 	resources = {
-		oil = 6.000
+		oil = 3
 	}
 
 	history = {
@@ -10,7 +10,6 @@ state = {
 		add_core_of = GAN
 		add_core_of = CHI
 		add_core_of = SHX
-		add_core_of = PRC
 		add_core_of = MEN
 		victory_points = {
 			4243 1
@@ -34,7 +33,7 @@ state = {
 	provinces = {
 		1985 3742 4243 8055 8081 9071 10724 13250 15190 16476 16849
 	}
-	manpower = 1040774
+	manpower = 608918
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

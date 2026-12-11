@@ -2,7 +2,7 @@ state = {
 	id = 815
 	name = "STATE_815"
 	resources = {
-		steel = 7.000
+		steel = 3.5
 	}
 
 	history = {
@@ -10,7 +10,6 @@ state = {
 		add_core_of = MEN
 		add_core_of = CHI
 		add_core_of = MON
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 2
 		}
@@ -28,7 +27,7 @@ state = {
 	provinces = {
 		1743 1868 4792 5566 5812 7823 7885 9909 10578 10647 10708 12533 12557 12665 13283 16861 16882 19447 16850 16854
 	}
-	manpower = 209702
+	manpower = 122688
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

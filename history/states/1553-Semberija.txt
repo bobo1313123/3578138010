@@ -18,7 +18,7 @@ state = { #Population Done
 	provinces = {
 		606 15677
 	}
-	manpower = 190990
+	manpower = 286614
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 }

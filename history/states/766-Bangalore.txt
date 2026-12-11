@@ -8,6 +8,7 @@ state = {
 		add_core_of = MYS
 		add_extra_state_shared_building_slots = 4
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 3
 		}
 		victory_points = {
@@ -30,7 +31,7 @@ state = {
 	provinces = {
 		7395 8011 8100 10208 19005
 	}
-	manpower = 8883538
+	manpower = 6243820
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

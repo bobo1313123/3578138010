@@ -1,7 +1,7 @@
 state = { ###POPS DONE
 	id = 356
 	name = "STATE_356" # Kastamonu
-	manpower = 654629
+manpower = 354626
 	state_category = pastoral
 
 	history = {

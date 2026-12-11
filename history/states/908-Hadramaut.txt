@@ -8,6 +8,8 @@ state = {
 		add_core_of = FRM
 		buildings = {
 			infrastructure = 1
+	industrial_complex = 1
+	arms_factory = 1
 		}
 		victory_points = {
 			13426 1
@@ -20,7 +22,7 @@ state = {
 	provinces = {
 		2029 4976 12894 13426 18557 18561
 	}
-	manpower = 383702
+manpower = 309145
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

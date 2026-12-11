@@ -16,6 +16,7 @@ state = {
 			14661 = {
 				naval_base = 1
 			}
+	industrial_complex = 1
 		}
 		victory_points = {
 			3943 4
@@ -31,7 +32,7 @@ state = {
 	provinces = {
 		3868 3943 14660 14661
 	}
-	manpower = 483240
+	manpower = 725183
 	buildings_max_level_factor = 1.000
 	state_category = town
 }

@@ -9,7 +9,7 @@ state = {
 		owner = PER
 		add_core_of = PER
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 		}
 		victory_points = {
 			10385 4
@@ -37,7 +37,7 @@ state = {
 	provinces = {
 		10385 10768 18736 18737 18750 18755 18776 18777 18801 18807 18808 18813
 	}
-	manpower = 843110
+manpower = 819009
 	buildings_max_level_factor = 1.000
 	state_category = town
 	local_supplies = 0.000

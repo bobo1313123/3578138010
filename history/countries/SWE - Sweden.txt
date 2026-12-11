@@ -1,4 +1,4 @@
-capital = 1794	
+capital = 141	
 load_focus_tree = generic_focus
 #add_opinion_modifier = { target = GER modifier = GER_SWE_historic_trade_Partners } CUT
 oob = "SWE_1936"

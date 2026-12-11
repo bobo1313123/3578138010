@@ -18,7 +18,7 @@ state = {
 			18409 4
 		}
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			radar_station = 1
 			dockyard = 1
 			air_base = 5
@@ -27,13 +27,15 @@ state = {
 				naval_base = 6
 				coastal_bunker = 1
 			}
+	industrial_complex = 2
+	arms_factory = 1
 		}
 	}
 
 	provinces = {
 		6345 9279 11376 18409
 	}
-	manpower = 632168
+	manpower = 500160
 	buildings_max_level_factor = 1.000
 	state_category = city
 	local_supplies = 0.000

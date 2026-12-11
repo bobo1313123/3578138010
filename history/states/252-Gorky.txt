@@ -20,13 +20,15 @@ state = {
 		buildings = {
 			infrastructure = 4
 			air_base = 3
+	industrial_complex = 2
+	arms_factory = 1
 		}
 	}
 
 	provinces = {
 		297 3224 3285 3303 3352 3383 6299 6327 6362 6392 6410 9298 9325 9360 9389 11277 11324 11344 11375 11394 18252
 	}
-	manpower = 2323000
+	manpower = 2601487
 	buildings_max_level_factor = 1.000
 	state_category = city
 	local_supplies = 0.000

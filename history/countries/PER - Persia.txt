@@ -1,4 +1,4 @@
-capital = 1362
+capital = 266
 load_focus_tree = generic_focus
 oob = "PER_1936"
 if = {

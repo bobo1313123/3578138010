@@ -26,6 +26,6 @@ state = { #Population Done
 			14717 5
 		}
 	}
-	manpower = 2658496
+	manpower = 1377427
 	buildings_max_level_factor = 1.000
 }

@@ -17,6 +17,8 @@ state = { #Population Done
 			}
 			anti_air_building = 1
 			radar_station = 1
+			industrial_complex = 1
+			arms_factory = 1
 		}
 		victory_points = {
 			4052 10
@@ -29,7 +31,7 @@ state = { #Population Done
 	provinces = {
 		4052 10065 7171 9790 11770 978
 	}
-	manpower = 2475299
+	manpower = 1613770
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 }

@@ -1,4 +1,4 @@
-capital = 227 #顿巴斯
+capital = 200 #顿巴斯
 oob = "NRO_1935"
 
 set_stability = 0.36

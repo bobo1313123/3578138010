@@ -1,4 +1,4 @@
-capital = 914
+capital = 294
 
 oob = "OMA_1936"
 

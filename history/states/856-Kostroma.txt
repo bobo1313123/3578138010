@@ -18,7 +18,7 @@ state = { #Population Done
 			6077 1
 		}
 	}
-	manpower = 492000
+	manpower = 550982
 	state_category = large_town
 	buildings_max_level_factor = 1.000
 }

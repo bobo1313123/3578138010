@@ -19,7 +19,7 @@ state = { #Population + VPs Done
 	provinces = {
 		1339 1355 4358 12206
 	}
-	manpower = 782048
+	manpower = 518922
 	state_category = pastoral
 	buildings_max_level_factor = 1.000
 }

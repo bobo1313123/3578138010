@@ -2,13 +2,12 @@ state = {
 	id = 765
 	name = "STATE_765"
 	resources = {
-		chromium = 6.000
+		chromium = 3
 	}
 
 	history = {
 		owner = TIB
 		add_core_of = TIB
-		add_core_of = CHI
 		buildings = {
 			infrastructure = 3
 		}
@@ -16,12 +15,13 @@ state = {
 			17034 15
 		}
 		add_extra_state_shared_building_slots = 2
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		5033 13224 17026 17034 17045 19437
 	}
-	manpower = 382197
+	manpower = 195461
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

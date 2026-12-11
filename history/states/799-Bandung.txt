@@ -9,6 +9,7 @@ state = {
 		owner = INS
 		add_core_of = INS
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 4
 			air_base = 1
 		}
@@ -17,7 +18,7 @@ state = {
 	provinces = {
 		1425 19333 19359
 	}
-	manpower = 2501752
+	manpower = 1660018
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 	local_supplies = 0.000

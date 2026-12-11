@@ -1,4 +1,4 @@
-capital = 97 #格罗德诺
+capital = 95 #格罗德诺
 oob = "BLR_1935"
 set_stability = 0.35
 set_war_support = 0.43

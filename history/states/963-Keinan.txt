@@ -7,7 +7,7 @@ state = {
 		add_core_of = JAP
 		add_core_of = KOR
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			air_base = 2
 			12060 = {
 				naval_base = 5
@@ -29,7 +29,7 @@ state = {
 	provinces = {
 		1054 10085 12060 15856 19512 16839
 	}
-	manpower = 3276180
+	manpower = 2135904
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 	local_supplies = 0.000

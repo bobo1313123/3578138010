@@ -3,14 +3,13 @@ state = {
 	name = "STATE_811"
 
 	resources = {
-		steel = 2
-		oil = 14
+		steel = 1
+		oil = 7
 	}
 
 	history = {
 		owner = CHI
 		add_core_of = CHI
-		add_core_of = PRC
 		victory_points = {
 			1104 3
 		}
@@ -39,6 +38,7 @@ state = {
 				naval_base = 3
 				coastal_bunker = 1
 			}
+			industrial_complex = 1
 		}
 		add_extra_state_shared_building_slots = 1
 	}
@@ -46,7 +46,7 @@ state = {
 	provinces = {
 		1104 1200 4186 4205 7105 10018 19587 19864 19907
 	}
-	manpower = 8141627
+	manpower = 4763365
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

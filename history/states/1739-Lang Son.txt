@@ -9,20 +9,19 @@ state = {
 		owner = VIN
 		add_core_of = VIC
 		add_core_of = VIN
-		add_core_of = CHI
-		add_core_of = PRC
 		victory_points = {
 			9948 1
 		}
 		buildings = {
 			infrastructure = 2
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		7093 9948
 	}
-	manpower = 357285
+	manpower = 186130
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

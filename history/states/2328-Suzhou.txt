@@ -5,10 +5,9 @@ state = {
 	history = {
 		owner = JSU
 		add_core_of = JSU
-		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 4
+			industrial_complex = 2
 		}
 		victory_points = {
 			10076 10
@@ -23,12 +22,13 @@ state = {
 			19894 5
 		}
 		add_extra_state_shared_building_slots = 2
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		19894 10076 12052 16929 16907 13142 19802 10034 19925
 	}
-	manpower = 6381105
+	manpower = 5379463
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 	local_supplies = 0.000

@@ -3,14 +3,13 @@ state = {
 	name = "STATE_2408"
 
 	resources = {
-		steel = 18
+		steel = 9
 	}
 
 	history = {
 		owner = CHI
 		add_core_of = CHI
 		add_core_of = SHX
-		add_core_of = PRC
 		add_core_of = MEN
 		buildings = {
 			infrastructure = 3
@@ -26,7 +25,7 @@ state = {
 	provinces = {
 		7631 10424 19586 10451 19502 17214 16863
 	}
-	manpower = 1326775
+	manpower = 776247
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 	local_supplies = 0.000

@@ -20,7 +20,7 @@ state = { ###POPS DONE
 			}
 		}
 	}
-	manpower = 317590
+manpower = 172045
 	buildings_max_level_factor = 1.000
 	state_category = town
 }

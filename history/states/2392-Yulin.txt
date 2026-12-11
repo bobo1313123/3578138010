@@ -6,10 +6,10 @@ state = {
 		owner = GXI
 		add_core_of = GUX
 		add_core_of = GXI
-		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
 		}
 		victory_points = {
 			4028 5
@@ -26,12 +26,13 @@ state = {
 		victory_points = {
 			19540 5
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		19540 4028 12023 11983 14739
 	}
-	manpower = 4670258
+	manpower = 2865301
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

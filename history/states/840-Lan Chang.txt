@@ -15,7 +15,7 @@ state = { ### POP, BUILDINGS/VP DONE
 		10330 10356 10456
 	}
 
-	manpower = 125620
+	manpower = 65443
 	state_category = wasteland
 	buildings_max_level_factor = 1.000
 }

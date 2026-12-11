@@ -17,6 +17,7 @@ state = {
 		}
 		add_extra_state_shared_building_slots = 2
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 3
 		}
 	}
@@ -24,7 +25,7 @@ state = {
 	provinces = {
 		7205 8076 10872 12080 12743 16075 16076 19007
 	}
-	manpower = 3587366
+	manpower = 2521391
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

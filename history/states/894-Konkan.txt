@@ -7,7 +7,7 @@ state = {
 	provinces = {
 		1349 7013 12269 7232 4395
 	}
-	manpower = 10156528
+	manpower = 7138545
 
 	state_category = pastoral
 
@@ -27,6 +27,8 @@ state = {
 			7232 7
 		}
 		buildings = {
+			industrial_complex = 3
+			arms_factory = 1
 			infrastructure = 5
 			radar_station = 1
 			dockyard = 1

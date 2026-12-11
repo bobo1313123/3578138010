@@ -11,6 +11,8 @@ state = {
 		add_core_of = SER
 		buildings = {
 			infrastructure = 5
+	industrial_complex = 2
+	arms_factory = 1
 		}
 		victory_points = {
 			6998 8
@@ -26,7 +28,7 @@ state = {
 	provinces = {
 		11887 6998 15648 18185 18184
 	}
-	manpower = 723363
+	manpower = 1085532
 	buildings_max_level_factor = 1.000
 	state_category = town
 }

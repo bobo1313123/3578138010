@@ -21,7 +21,7 @@ state = { #Population Done
 		}
 		add_extra_state_shared_building_slots = 1
 	}
-	manpower = 429000
+	manpower = 480430
 	state_category = rural
 	buildings_max_level_factor = 1.000
 }

@@ -12,20 +12,22 @@ state = { #Population Done
 			9833 50
 		}
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			dockyard = 2
 			air_base = 8
 			radar_station = 2
 			9833 = {
 				naval_base = 9
 			}
+	industrial_complex = 5
+	arms_factory = 1
 		}
 	}
 
 	provinces = {
 		9833 11829 16254 3851
 	}
-	manpower = 2121786
+manpower = 1149418
 	buildings_max_level_factor = 1.000
 	state_category = large_city
 }

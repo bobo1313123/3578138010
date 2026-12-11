@@ -16,8 +16,8 @@ state = {
 			5112 = {
 				naval_base = 4
 			}
-	industrial_complex = 11
-	arms_factory = 3
+	industrial_complex = 10
+	arms_factory = 4
 		}
 		victory_points = {
 			1583 7

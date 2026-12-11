@@ -9,6 +9,7 @@ state = {
 		add_core_of = PAK
 		add_core_of = KHL
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 2
 		}
 		victory_points = {
@@ -25,7 +26,7 @@ state = {
 	provinces = {
 		1910 16010 16011 16012 18876 18880
 	}
-	manpower = 1751308
+	manpower = 1230913
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

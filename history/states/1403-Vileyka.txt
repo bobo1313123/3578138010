@@ -22,7 +22,7 @@ owner = SOV
 	provinces = {
 		233 277 358 406 9341 11342 11391 14577 14584
 	}
-	manpower = 560000
+	manpower = 627134
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

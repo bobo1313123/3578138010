@@ -17,17 +17,19 @@ state = {
 			7661 30
 		}
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			air_base = 6
 			radar_station = 4
 			synthetic_refinery = 1
+	industrial_complex = 2
+	arms_factory = 1
 		}
 	}
 
 	provinces = {
 		7495 7661
 	}
-	manpower = 813184
+manpower = 406081
 	buildings_max_level_factor = 1.000
 	state_category = large_city
 	local_supplies = 0.000

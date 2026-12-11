@@ -24,6 +24,6 @@ state = {
 			14706 5
 		}
 	}
-	manpower = 1653753
+	manpower = 856847
 	buildings_max_level_factor = 1.000
 }

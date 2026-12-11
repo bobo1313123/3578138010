@@ -6,8 +6,6 @@ state = {
 		owner = HNA
 		add_core_of = GUZ
 		add_core_of = HNA
-		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 3
 			air_base = 3
@@ -24,12 +22,13 @@ state = {
 		victory_points = {
 			19523 2
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		19505 7665 10335 19523 4480
 	}
-	manpower = 3053893
+	manpower = 2261897
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

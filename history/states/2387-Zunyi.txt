@@ -6,7 +6,6 @@ state = {
 		owner = CHI
 		add_core_of = GUZ
 		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 3
 		}
@@ -31,7 +30,7 @@ state = {
 	provinces = {
 		19573 19777 4325 1010 19746 9939
 	}
-	manpower = 3911422
+	manpower = 2288428
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

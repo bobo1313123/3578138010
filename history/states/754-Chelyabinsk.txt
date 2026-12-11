@@ -12,6 +12,7 @@ state = {
 		add_core_of = SOV
 		buildings = {
 			infrastructure = 4
+	industrial_complex = 1
 		}
 		victory_points = {
 			9292 25
@@ -21,7 +22,7 @@ state = {
 	provinces = {
 		9292 10213 12157
 	}
-	manpower = 1426000
+	manpower = 1596952
 	buildings_max_level_factor = 1.000
 	state_category = city
 }

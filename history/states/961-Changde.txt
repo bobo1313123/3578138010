@@ -4,9 +4,7 @@ state = {
 
 	history = {
 		owner = HNA
-		add_core_of = CHI
 		add_core_of = HNA
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 3
 		}
@@ -17,12 +15,13 @@ state = {
 			7434 5
 		}
 		add_extra_state_shared_building_slots = 1
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		7101 7279 7434 13140 19810 19829
 	}
-	manpower = 4868970
+	manpower = 3606252
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

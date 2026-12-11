@@ -25,7 +25,7 @@ state = { #Population Done
 	provinces = {
 		1754 4372 7375 12626 10286 10314 361 3280 237 13326 11228 12216
 	}
-	manpower = 1113068
+	manpower = 1246505
 	buildings_max_level_factor = 1.000
 	state_category = city
 }

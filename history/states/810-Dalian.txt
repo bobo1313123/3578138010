@@ -3,7 +3,7 @@ state = {
 	name = "STATE_810"
 
 	resources = {
-		steel = 12
+		steel = 6
 	}
 
 	provinces = {
@@ -11,23 +11,21 @@ state = {
 	}
 	history = {
 		owner = CHI
-		add_core_of = JAP
 		add_core_of = CHI
-		add_core_of = PRC
-		add_core_of = MAN
 		buildings = {
-			infrastructure = 7
+			infrastructure = 5
 			air_base = 3
 			1150 = {
 				naval_base = 10
 				coastal_bunker = 1
 			}
+			industrial_complex = 1
 		}
 		victory_points = {
 			1150 35
 		}
 	}
-	manpower = 3999808
+	manpower = 2340140
 	state_category = large_city
 	buildings_max_level_factor = 1.000
 }

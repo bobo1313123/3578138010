@@ -27,6 +27,7 @@ state = {
 			infrastructure = 4
 			radar_station = 2
 			air_base = 3
+	industrial_complex = 1
 		}
 		add_claim_by = SER
 	}
@@ -34,7 +35,7 @@ state = {
 	provinces = {
 		6913 6940 9849 9874 18182
 	}
-	manpower = 632365
+	manpower = 948974
 	buildings_max_level_factor = 1.000
 	state_category = town
 	local_supplies = 0.000

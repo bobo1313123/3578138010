@@ -13,6 +13,8 @@ state = {
 		buildings = {
 			infrastructure = 4
 			air_base = 1
+	industrial_complex = 1
+	arms_factory = 1
 		}
 		victory_points = {
 			7682 1
@@ -28,7 +30,7 @@ state = {
 	provinces = {
 		4629 7682 7775 10671 18652 18671 18680
 	}
-	manpower = 1668683
+manpower = 1153150
 	buildings_max_level_factor = 1.000
 	state_category = rural
 	local_supplies = 0.000

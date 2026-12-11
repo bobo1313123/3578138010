@@ -6,7 +6,6 @@ state = {
 		owner = CHI
 		add_core_of = MEN
 		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 4
 		}
@@ -21,7 +20,7 @@ state = {
 	provinces = {
 		1137 1590 6904 19698 19727
 	}
-	manpower = 2499090
+	manpower = 1462125
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 	local_supplies = 0.000

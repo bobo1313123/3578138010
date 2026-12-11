@@ -28,7 +28,7 @@ owner = SOV
 	provinces = {
 		360 11216 11285 11370 14558 14560 14565
 	}
-	manpower = 746852
+	manpower = 836386
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 	local_supplies = 0.000

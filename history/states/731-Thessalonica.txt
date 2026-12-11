@@ -15,6 +15,8 @@ state = {
 			11818 = {
 				naval_base = 3
 			}
+	industrial_complex = 2
+	arms_factory = 1
 		}
 		add_claim_by = MAC
 	}
@@ -23,7 +25,7 @@ state = {
 	provinces = {
 		11818
 	}
-	manpower = 475901
+	manpower = 389840
 	buildings_max_level_factor = 1.000
 	state_category = city
 }

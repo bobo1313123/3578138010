@@ -1,7 +1,7 @@
 state = {
 	id = 534
 	name = "STATE_534" # Hokuriku
-	manpower = 2419447
+	manpower = 1633289
 
 	state_category = city
 
@@ -19,6 +19,7 @@ state = {
 			1117 = {
 				naval_base = 3
 			}
+			industrial_complex = 1
 		}
 
 		victory_points = {

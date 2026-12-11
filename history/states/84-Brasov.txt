@@ -12,6 +12,7 @@ state = {
 		add_core_of = HUN
 		buildings = {
 			infrastructure = 5
+	industrial_complex = 1
 		}
 		victory_points = {
 			690 10
@@ -27,7 +28,7 @@ state = {
 	provinces = {
 		676 690 3676 6679 6709 11639 18207 18215
 	}
-	manpower = 1004529
+	manpower = 1014210
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 	local_supplies = 0.000

@@ -1,7 +1,7 @@
 state = { #Population Done
 	id = 623
 	name = "STATE_623"
-	manpower = 4106410
+	manpower = 2127624
 
 	state_category = rural
 
@@ -15,6 +15,7 @@ state = { #Population Done
 		add_core_of = SPH
 		add_core_of = UPH
 		buildings = {
+			industrial_complex = 2
 			infrastructure = 3
 			air_base = 5
 			radar_station = 2

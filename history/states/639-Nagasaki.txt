@@ -1,14 +1,14 @@
 state = {
 	id = 639
 	name = "STATE_639"
-	manpower = 1676125
+	manpower = 1131497
 	state_category = city
 
 	history = {
 		owner = JAP
 		add_core_of = JAP
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			1158 = {
 				naval_base = 8
 			}

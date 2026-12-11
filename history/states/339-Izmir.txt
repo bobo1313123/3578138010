@@ -34,13 +34,14 @@ state = {
 			}
 			air_base = 2
 			radar_station = 1
+	industrial_complex = 3
 		}
 	}
 
 	provinces = {
 		928 3927 4112 6992 7130 9921 11848 11898 16210 16211
 	}
-	manpower = 1834471
+manpower = 993773
 	buildings_max_level_factor = 1.000
 	state_category = city
 	local_supplies = 0.000

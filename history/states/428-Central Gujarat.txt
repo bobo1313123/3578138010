@@ -20,6 +20,7 @@ state = {
 			18990 4
 		}
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 3
 		}
 	}
@@ -27,7 +28,7 @@ state = {
 	provinces = {
 		7165 9975 11952 12092 16068 16069 16070 18990
 	}
-	manpower = 7772041
+	manpower = 5462602
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

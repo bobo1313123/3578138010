@@ -1,7 +1,7 @@
 state = { #Population Done
 	id = 49
 	name = "STATE_49"
-	manpower = 1703053
+manpower = 922581
 	resources = {
 		chromium = 20
 	}
@@ -28,9 +28,11 @@ state = { #Population Done
 			11844 2
 		}
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			air_base = 3
 			radar_station = 4
+	industrial_complex = 3
+	arms_factory = 1
 		}
 	}
 

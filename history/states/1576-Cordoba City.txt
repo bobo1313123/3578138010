@@ -14,8 +14,8 @@ state = { #Population Done
 		add_core_of = ARG
 		buildings = {
 			infrastructure = 5
-			industrial_complex = 2
-			arms_factory = 1
+	industrial_complex = 2
+	arms_factory = 1
 		}
 		victory_points = {
 			14965 20

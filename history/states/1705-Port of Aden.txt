@@ -17,7 +17,7 @@ state = {
 	provinces = {
 		15582
 	}
-	manpower = 1362
+manpower = 609
 	buildings_max_level_factor = 1.000
 	state_category = enclave
 }

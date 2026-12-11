@@ -1,7 +1,7 @@
 state = { #Population Done
 	id = 327
 	name = "STATE_327" # Manila
-	manpower = 2614808
+	manpower = 1354792
 	resources = {
 		steel = 22
 		oil = 10
@@ -14,6 +14,8 @@ state = { #Population Done
 		add_core_of = SPH
 		add_core_of = UPH
 		buildings = {
+			industrial_complex = 3
+			arms_factory = 1
 			infrastructure = 5
 			air_base = 3
 			14711 = {

@@ -22,7 +22,7 @@ state = {
 	resources = {
 		oil = 21
 	}
-	manpower = 70236
+manpower = 58207
 	buildings_max_level_factor = 1.000
 	state_category = rural
 }

@@ -6,10 +6,11 @@ state = {
 		owner = JAP
 		add_core_of = JAP
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			air_base = 3
 			anti_air_building = 4
 			radar_station = 3
+			industrial_complex = 1
 		}
 		victory_points = {
 			4188 15
@@ -19,7 +20,7 @@ state = {
 	provinces = {
 		4184 4188 19900
 	}
-	manpower = 2750800
+	manpower = 1856975
 	buildings_max_level_factor = 1.000
 	state_category = city
 	local_supplies = 0.000

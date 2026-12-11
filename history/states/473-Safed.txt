@@ -3,9 +3,8 @@ state = {
 	name = "STATE_473"
 
 	history = {
-		owner = SYR
-		add_core_of = IME
-		add_core_of = SYR
+owner = SYR
+	add_core_of = SYR
 		buildings = {
 			infrastructure = 2
 		}
@@ -17,7 +16,7 @@ state = {
 	provinces = {
 		14474 15737
 	}
-	manpower = 89594
+manpower = 67854
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 }

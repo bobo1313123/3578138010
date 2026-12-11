@@ -11,6 +11,7 @@ state = {
 		add_core_of = SPH
 		add_core_of = UPH
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 4
 			14716 = {
 				naval_base = 6
@@ -36,7 +37,7 @@ state = {
 	provinces = {
 		1221 1388 7439 10236 10265 10306 12236 14712 14713 14714 14715 14716
 	}
-	manpower = 2654325
+	manpower = 1375266
 	buildings_max_level_factor = 1.000
 	state_category = rural
 }

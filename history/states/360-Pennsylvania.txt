@@ -9,14 +9,14 @@ state = {
 		owner = USA
 		add_core_of = USA
 		buildings = {
-			industrial_complex = 11
-			infrastructure = 6
+			infrastructure = 5
 			air_base = 2
 			dockyard = 2
 			nuclear_reactor = 1
 			6845 = {
 				naval_base = 8
 			}
+	industrial_complex = 17
 		}
 		victory_points = {
 			3687 5

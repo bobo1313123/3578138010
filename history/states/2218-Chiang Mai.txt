@@ -7,8 +7,8 @@ state = {
 	}
 
 	history = {
-		owner = BRM
-		add_core_of = BRM
+		owner = SIA
+		add_core_of = SIA
 		buildings = {
 			infrastructure = 2
 			air_base = 1
@@ -22,7 +22,7 @@ state = {
 	provinces = {
 		19071 7492 1253 1488 19124 10371 19051 7675
 	}
-	manpower = 1078723
+	manpower = 740830
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

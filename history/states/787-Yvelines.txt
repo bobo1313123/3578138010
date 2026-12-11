@@ -10,7 +10,7 @@ state = { #Population Done
 		add_core_of = FRS
 		add_core_of = FRA
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 		}
 		victory_points = {
 			9507 10

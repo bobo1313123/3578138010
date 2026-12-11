@@ -14,7 +14,7 @@ state = { #Population Done
 			516 40
 		}
 		buildings = {
-			infrastructure = 7
+			infrastructure = 5
 	industrial_complex = 1
 		}
 

@@ -2,18 +2,17 @@ state = {
 	id = 1019
 	name = "STATE_1019"
 	resources = {
-		steel = 4
-		tungsten = 32
+		steel = 2
+		tungsten = 16
 	}
 
 	history = {
 		owner = JXI
 		add_core_of = JXI
-		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			air_base = 2
 			infrastructure = 3
+			industrial_complex = 1
 		}
 		victory_points = {
 			3992 24
@@ -33,12 +32,13 @@ state = {
 		victory_points = {
 			19480 3
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		3992 7653 10501 11988 12495 19462 19470 19480
 	}
-	manpower = 5319334
+	manpower = 4397311
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 	local_supplies = 0.000

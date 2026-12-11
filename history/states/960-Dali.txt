@@ -2,15 +2,14 @@ state = {
 	id = 960
 	name = "STATE_960"
 	resources = {
-		steel = 6
-		chromium = 2
+		steel = 3
+		chromium = 1
 	}
 
 	history = {
 		owner = CHI
 		add_core_of = YUN
 		add_core_of = CHI
-		add_core_of = PRC
 		victory_points = {
 			4937 2
 		}
@@ -31,7 +30,7 @@ state = {
 	provinces = {
 		4937 7965 8126 12789 12898 19665 19674 19731 19745 19788 19793
 	}
-	manpower = 2387665
+	manpower = 1396935
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

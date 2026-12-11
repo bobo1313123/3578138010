@@ -1,7 +1,7 @@
 state = {
 	id = 2129
 	name = "STATE_2129"
-	manpower = 202390
+manpower = 176124
 
 
 	resources = {
@@ -15,6 +15,7 @@ state = {
 		add_core_of = SWI
 		buildings = {
 			infrastructure = 4
+	industrial_complex = 1
 		}
 		victory_points = {
 			3612 1

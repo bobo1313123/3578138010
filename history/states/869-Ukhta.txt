@@ -25,7 +25,7 @@ state = { #Population Done
 			4298 3
 		}
 	}
-	manpower = 188000
+	manpower = 210538
 	state_category = rural
 	buildings_max_level_factor = 1.000
 }

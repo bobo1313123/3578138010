@@ -3,13 +3,13 @@ state = {
 	name = "STATE_434"
 
 	history = {
-		owner = RAJ
-		add_core_of = AZH
-		add_core_of = RAJ
-		add_core_of = CHI
+		owner = TIB
+		add_core_of = TIB
 		buildings = {
 			infrastructure = 1
 		}
+
+		add_claim_by = CHI
 	}
 
 	provinces = {

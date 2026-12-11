@@ -18,13 +18,14 @@ state = {
 			7394 = {
 				naval_base = 2
 			}
+	industrial_complex = 1
 		}
 	}
 
 	provinces = {
 		7394 9284 9405
 	}
-	manpower = 330443
+manpower = 330749
 	buildings_max_level_factor = 1.000
 	state_category = town
 	local_supplies = 0.000

@@ -6,8 +6,6 @@ state = {
 		owner = GXI
 		add_core_of = GUX
 		add_core_of = GXI
-		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 3
 		}
@@ -21,12 +19,13 @@ state = {
 			17000 17
 		}
 		add_extra_state_shared_building_slots = 2
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		1023 7168 10404 12407 17000
 	}
-	manpower = 2890569
+	manpower = 1773425
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

@@ -1,7 +1,7 @@
 state = { #Population Done
 	id = 151
 	name = "STATE_151"
-	manpower = 1838279
+manpower = 1599710
 
 
 	state_category = city
@@ -29,6 +29,8 @@ state = { #Population Done
 			18125 = {
 				bunker = 4
 			}
+	industrial_complex = 3
+	arms_factory = 1
 		}
 		victory_points = {
 			663 8

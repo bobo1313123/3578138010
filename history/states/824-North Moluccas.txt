@@ -18,7 +18,7 @@ state = { #Population + VPs Done
 	provinces = {
 		1419 1437 7369 7413 10141 10342
 	}
-	manpower = 307198
+	manpower = 203839
 	state_category = tiny_island
 	buildings_max_level_factor = 1.000
 }

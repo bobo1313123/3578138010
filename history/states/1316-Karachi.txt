@@ -17,6 +17,7 @@ state = {
 			16016 1
 		}
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 4
 			radar_station = 1
 			air_base = 1
@@ -25,7 +26,7 @@ state = {
 			}
 		}
 	}
-	manpower = 2543742
+	manpower = 1787876
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 }

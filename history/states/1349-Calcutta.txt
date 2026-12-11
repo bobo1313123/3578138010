@@ -14,6 +14,8 @@ state = {
 		add_core_of = BAN
 		add_core_of = PAK
 		buildings = {
+			industrial_complex = 3
+			arms_factory = 1
 			infrastructure = 5
 			air_base = 3
 		}
@@ -21,7 +23,7 @@ state = {
 			4245 50
 		}
 	}
-	manpower = 6052152
+	manpower = 4253773
 	buildings_max_level_factor = 1.000
 	state_category = city
 }

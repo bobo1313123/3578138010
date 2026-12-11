@@ -1,7 +1,7 @@
 state = {
 	id = 524
 	name = "STATE_524"
-	manpower = 1903361
+	manpower = 965245
 
 	resources = {
 	}
@@ -10,14 +10,13 @@ state = {
 	history = {
 		owner = JAP
 		add_core_of = JAP
-		add_core_of = PRC
-		add_core_of = CHI
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			radar_station = 4
 			15887 = {
 				naval_base = 6
 			}
+			industrial_complex = 1
 		}
 		victory_points = {
 			7186 10
@@ -28,7 +27,8 @@ state = {
 		victory_points = {
 			15888 1
 		}
-	}
+			add_claim_by = CHI
+}
 	provinces = {
 		15887 7186 15888
 		}

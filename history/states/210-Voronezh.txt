@@ -43,13 +43,15 @@ state = {
 			infrastructure = 4
 			air_base = 2
 			radar_station = 2
+	industrial_complex = 3
+	arms_factory = 1
 		}
 	}
 
 	provinces = {
 		413 437 473 510 3469 3504 3527 3566 6317 6341 6369 6398 6428 6477 6494 6553 6587 6591 9312 9339 9424 9448 9489 9529 9552 11396 11412 11475 11540 18301 18305 18310 18316 18322 18324
 	}
-	manpower = 2992860
+	manpower = 3351651
 	buildings_max_level_factor = 1.000
 	state_category = city
 	local_supplies = 0.000

@@ -5,7 +5,6 @@ state = {
 	history = {
 		owner = TIB
 		add_core_of = TIB
-		add_core_of = CHI
 		victory_points = {
 			5102 1
 		}
@@ -15,12 +14,13 @@ state = {
 		buildings = {
 			infrastructure = 1
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		5018 5102 8041 8059 10741 17020 19660 19664 19696 19721 19733 19749
 	}
-	manpower = 309090
+	manpower = 158073
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

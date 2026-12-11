@@ -1,7 +1,7 @@
 state = { #Population Done
 	id = 1448
 	name = "STATE_1448"
-	manpower = 454327
+manpower = 246118
 	state_category = rural
 	history = {
 		owner = TUR

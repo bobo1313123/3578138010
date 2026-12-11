@@ -3,14 +3,12 @@ state = {
 	name = "STATE_2355"
 
 	resources = {
-		tungsten = 6
+		tungsten = 3
 	}
 
 	history = {
 		owner = HNA
 		add_core_of = HNA
-		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 3
 		}
@@ -23,12 +21,13 @@ state = {
 		victory_points = {
 			19477 5
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		19875 10517 19885 12483 19477
 	}
-	manpower = 5012705
+	manpower = 3712711
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

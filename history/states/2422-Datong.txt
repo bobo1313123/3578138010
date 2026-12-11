@@ -7,7 +7,6 @@ state = {
 		add_core_of = MEN
 		add_core_of = SHX
 		add_core_of = CHI
-		add_core_of = PRC
 		victory_points = {
 			7158 15
 		}
@@ -26,7 +25,7 @@ state = {
 	provinces = {
 		7158 10480 10507 12432 13230 16577 19768
 	}
-	manpower = 2149669
+	manpower = 1257691
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

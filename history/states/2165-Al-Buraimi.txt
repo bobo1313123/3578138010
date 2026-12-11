@@ -18,6 +18,6 @@ state = {
 	provinces = {
 		18581 4993
 	}
-	manpower = 22320
+manpower = 19442
 	buildings_max_level_factor = 1.000
 }

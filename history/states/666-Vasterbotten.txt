@@ -1,7 +1,7 @@
 state = {
 	id = 666
 	name = "STATE_666" # Lappland
-	manpower = 242489
+	manpower = 191853
 	resources = {
 		tungsten = 35
 		chromium = 10

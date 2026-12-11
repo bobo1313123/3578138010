@@ -4,10 +4,8 @@ state = {
 
 	history = {
 		owner = GAD
-		add_core_of = CHI
 		add_core_of = GAD
 		add_core_of = GXC
-		add_core_of = PRC
 		victory_points = {
 			8851 17
 		}
@@ -20,12 +18,13 @@ state = {
 			}
 		}
 		add_extra_state_shared_building_slots = 4
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		1070 8448 8851
 	}
-	manpower = 1121849
+	manpower = 748060
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

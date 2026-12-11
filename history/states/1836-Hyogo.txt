@@ -1,7 +1,7 @@
 state = {
 	id = 1836
 	name = "STATE_1836"
-	manpower = 4731151
+	manpower = 3193845
 
 	state_category = metropolis
 
@@ -9,12 +9,14 @@ state = {
 		owner = JAP
 		add_core_of = JAP
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			air_base = 1
 			15873 = {
 				naval_base = 6
 			}
 			dockyard = 3
+			industrial_complex = 2
+			arms_factory = 1
 		}
 		victory_points = {
 			12031 15

@@ -9,6 +9,7 @@ state = { #Population Done
 		add_core_of = TAT
 		buildings = {
 			infrastructure = 2
+	industrial_complex = 1
 		}
 		victory_points = {
 			260 3
@@ -21,7 +22,7 @@ state = { #Population Done
 	provinces = {
 		228 260 372 404 3251 3365 3394 6224 6338 9336
 	}
-	manpower = 1546000
+	manpower = 1731338
 	buildings_max_level_factor = 1.000
 	state_category = city
 }

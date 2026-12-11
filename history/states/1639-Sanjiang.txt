@@ -4,9 +4,7 @@ state = {
 
 	history = {
 		owner = CHI
-		add_core_of = MAN
 		add_core_of = CHI
-		add_core_of = PRC
 		victory_points = {
 			1545 5
 		}
@@ -31,7 +29,7 @@ state = {
 	provinces = {
 		1545 1732 4551 6802 7670 9623 10215 10368 10379 10463 10521 12342 12355 19566 19575 19619
 	}
-	manpower = 2665497
+	manpower = 1559483
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

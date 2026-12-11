@@ -309,8 +309,8 @@ MEN = {
 	color_ui = rgb { 123 167 102 }
 }
 TAN = {
-	color = rgb { 192 148 187 }
-	color_ui = rgb { 180 129 175 }
+	color = rgb { 113 143 85 }
+	color_ui = rgb { 103 130 77 }
 }
 PAR = {
 	color = rgb { 108 124 157 }

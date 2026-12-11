@@ -10,6 +10,7 @@ state = {
 		add_core_of = EGY
 		buildings = {
 			infrastructure = 3
+	industrial_complex = 1
 		}
 		victory_points = {
 			15773 10
@@ -25,7 +26,7 @@ state = {
 	provinces = {
 		7091 15773 15774 15775
 	}
-	manpower = 2300970
+manpower = 1274335
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

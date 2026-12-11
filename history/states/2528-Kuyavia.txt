@@ -10,18 +10,9 @@ state = {
 			industrial_complex = 1
 		}
 		victory_points = {
-			2023 25
-		}
-						victory_points = {
 			9546 7
-		}
-		victory_points = {
 			6401 5
-		}
-		victory_points = {
 			3230 5
-		}
-		victory_points = {
 			243 3
 		}
 	}

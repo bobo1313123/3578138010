@@ -13,9 +13,6 @@ state = { #Population Done
 						victory_points = {
 			6558 10
 		}
-		victory_points = {
-			9508 20
-		}
 		
 		buildings = {
 			radar_station = 1

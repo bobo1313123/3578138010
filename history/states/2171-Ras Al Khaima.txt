@@ -19,7 +19,7 @@ state = {
 	provinces = {
 		18558
 	}
-	manpower = 10657
+manpower = 9283
 	buildings_max_level_factor = 1.000
 	state_category = wasteland
 	local_supplies = 0.000

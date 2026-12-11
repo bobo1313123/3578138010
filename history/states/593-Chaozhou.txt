@@ -2,16 +2,14 @@ state = {
 	id = 593
 	name = "STATE_593"
 	resources = {
-		tungsten = 20.000
-		steel = 14.000
+		tungsten = 10
+		steel = 7
 	}
 
 	history = {
 		owner = GAD
 		add_core_of = GNG
 		add_core_of = GAD
-		add_core_of = PRC
-		add_core_of = CHI
 		buildings = {
 			infrastructure = 5
 			air_base = 1
@@ -20,6 +18,7 @@ state = {
 				coastal_bunker = 1
 				bunker = 1
 			}
+			industrial_complex = 1
 		}
 		victory_points = {
 			4165 5
@@ -45,12 +44,13 @@ state = {
 		victory_points = {
 			15742 5
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		4050 4165 4207 7067 7108 7141 7182 9938 9978 15742 19574
 	}
-	manpower = 14134693
+	manpower = 9425161
 	buildings_max_level_factor = 1.750
 	state_category = town
 	local_supplies = 0.000

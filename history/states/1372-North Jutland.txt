@@ -28,13 +28,14 @@ state = {
 			}
 			air_base = 3
 			dockyard = 1
+	industrial_complex = 1
 		}
 	}
 
 	provinces = {
 		394 6235 3341 316
 	}
-	manpower = 623730
+	manpower = 483906
 	buildings_max_level_factor = 1.000
 	state_category = town
 	local_supplies = 0.000

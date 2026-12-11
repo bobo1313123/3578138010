@@ -2,20 +2,19 @@ state = {
 	id = 594
 	name = "STATE_594"
 	resources = {
-		aluminium = 18
-		tungsten = 16
+		aluminium = 9
+		tungsten = 8
 	}
 
 	history = {
 		owner = GXI
 		add_core_of = GUX
 		add_core_of = GXI
-		add_core_of = CHI
-		add_core_of = PRC
 		add_extra_state_shared_building_slots = 1
 		add_extra_state_shared_building_slots = 1
 		buildings = {
 			infrastructure = 3
+			industrial_complex = 1
 		}
 		victory_points = {
 			7137 14
@@ -23,12 +22,13 @@ state = {
 		victory_points = {
 			10050 5
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		4134 4177 7137 7650 10050 19451 19464 19476 19486
 	}
-	manpower = 3966905
+	manpower = 2433780
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

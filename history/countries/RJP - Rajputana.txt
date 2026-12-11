@@ -1,4 +1,4 @@
-capital = 2054 #Rajasthan
+capital = 1918 #Rajasthan
 
 
 set_research_slots = 2

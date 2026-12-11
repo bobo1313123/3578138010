@@ -21,7 +21,7 @@ state = {
 		}
 		add_claim_by = AFG
 	}
-	manpower = 878810
+manpower = 457352
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 }

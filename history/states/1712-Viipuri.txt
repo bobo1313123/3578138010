@@ -10,7 +10,7 @@ state = {
 		add_core_of = FIN
 		add_core_of = KAR
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			air_base = 4
 			anti_air_building = 3
 			3060 = {
@@ -27,6 +27,8 @@ state = {
 			3187 = {
 				bunker = 2
 			}
+	industrial_complex = 2
+	arms_factory = 1
 		}
 		victory_points = {
 			3061 6
@@ -60,7 +62,7 @@ state = {
 	provinces = {
 		52 3060 6082 6167 9100 9150 9206 11056 11162 13100 18441 3061 6186 9183 9105 3050 6150 3187 6052 9176 3133 11046 6153
 	}
-	manpower = 723926
+	manpower = 554097
 	buildings_max_level_factor = 1.000
 	state_category = city
 	local_supplies = 0.000

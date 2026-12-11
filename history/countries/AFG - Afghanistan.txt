@@ -1,4 +1,4 @@
-capital = 2185
+capital = 267
 load_focus_tree = generic_focus
 if = {
 	limit = {

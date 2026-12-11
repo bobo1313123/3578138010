@@ -24,6 +24,6 @@ state = {
 		}
 	}
 	state_category = tiny_island
-	manpower = 4342
+	manpower = 4863
 	buildings_max_level_factor = 1.000
 }

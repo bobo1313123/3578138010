@@ -3,8 +3,8 @@ state = {
 	name = "STATE_1532"
 
 	history = {
-		owner = NRO
-		add_core_of = GER
+owner = NRO
+add_core_of = NRO
 		add_core_of = NRO
 		add_core_of = UKR
 		add_core_of = CRI
@@ -25,7 +25,7 @@ state = {
 	provinces = {
 		3686
 	}
-	manpower = 161897
+manpower = 110273
 	buildings_max_level_factor = 1.000
 	state_category = city
 }

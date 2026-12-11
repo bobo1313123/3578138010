@@ -2,16 +2,16 @@ state = {
 	id = 605
 	name = "STATE_605"
 	resources = {
-		aluminium = 2.000
+		aluminium = 1
 	}
 
 	history = {
 		owner = CHI
 		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			air_base = 3
 			infrastructure = 5
+			industrial_complex = 1
 		}
 		victory_points = {
 			4925 35
@@ -28,7 +28,7 @@ state = {
 	provinces = {
 		4925 8734 12141 19843 19922
 	}
-	manpower = 7782374
+	manpower = 4553180
 	buildings_max_level_factor = 2.000
 	state_category = large_town
 	local_supplies = 0.000

@@ -1,7 +1,7 @@
 state = { #Population Done
 	id = 570
 	name = "STATE_570" # Novosibirsk
-	manpower = 2386000
+	manpower = 2672039
 
 	state_category = city
 
@@ -12,6 +12,7 @@ state = { #Population Done
 		buildings = {
 			infrastructure = 4
 			air_base = 1
+	industrial_complex = 2
 		}
 		victory_points = {
 			4734 5

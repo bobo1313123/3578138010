@@ -10,6 +10,7 @@ state = {
 		add_core_of = VIN
 		add_core_of = VIC
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 5
 			air_base = 4
 			radar_station = 2
@@ -22,7 +23,7 @@ state = {
 	provinces = {
 		4401
 	}
-	manpower = 1580898
+	manpower = 823579
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 	local_supplies = 0.000

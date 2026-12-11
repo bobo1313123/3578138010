@@ -10,9 +10,9 @@ state = {
 		owner = CAN
 		add_core_of = CAN
 		buildings = {
-			industrial_complex = 1
 			infrastructure = 4
 			radar_station = 2
+	industrial_complex = 1
 		}
 		victory_points = {
 			777 1

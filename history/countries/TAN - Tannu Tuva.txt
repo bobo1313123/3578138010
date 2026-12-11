@@ -1,5 +1,12 @@
 capital = 329
 
+CHI = {
+	set_autonomy = {
+		target = TAN
+		autonomy_state = Governorate
+	}
+}
+
 oob = "TAN_1936"
 
 # Starting tech

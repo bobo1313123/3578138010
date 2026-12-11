@@ -2,15 +2,13 @@ state = {
 	id = 2393
 	name = "STATE_2393"
 	resources = {
-		aluminium = 14
+		aluminium = 7
 	}
 
 	history = {
 		owner = GXI
 		add_core_of = GUX
 		add_core_of = GXI
-		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 2
 		}
@@ -20,12 +18,13 @@ state = {
 		victory_points = {
 			19506 3
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		1625 19568 10459 4077 4628 4085 12436 19506 10431 19532
 	}
-	manpower = 3231081
+	manpower = 1982336
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

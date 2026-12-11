@@ -11,9 +11,9 @@ state = {
 		add_core_of = CAN
 		add_core_of = USA
 		buildings = {
-			industrial_complex = 2
-			arms_factory = 1
-			infrastructure = 8
+			infrastructure = 5
+	industrial_complex = 11
+	arms_factory = 1
 		}
 		victory_points = {
 			749 15

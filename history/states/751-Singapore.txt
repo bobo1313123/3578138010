@@ -4,7 +4,7 @@ state = {
 	provinces = {
 		12299
 	}
-	manpower = 1711053
+	manpower = 1051255
 
 	state_category = city
 
@@ -18,7 +18,9 @@ state = {
 			12299 30
 		}
 		buildings = {
-			infrastructure = 6
+			industrial_complex = 2
+			arms_factory = 1
+			infrastructure = 5
 			air_base = 8
 			anti_air_building = 3
 			12299 = {

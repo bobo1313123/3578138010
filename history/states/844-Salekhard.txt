@@ -23,7 +23,7 @@ state = { #Population Done
 			4669 1
 		}
 	}
-	manpower = 38000
+	manpower = 42556
 	state_category = pastoral
 	buildings_max_level_factor = 1.000
 }

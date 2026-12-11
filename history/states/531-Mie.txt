@@ -1,7 +1,7 @@
 state = {
 	id = 531
 	name = "STATE_531" # Kansai
-	manpower = 1572005
+	manpower = 1061209
 	state_category = town
 
 	history = {

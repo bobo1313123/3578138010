@@ -15,13 +15,15 @@ state = {
 				naval_base = 9
 				coastal_bunker = 2
 			}
+	industrial_complex = 3
+	arms_factory = 1
 		}
 	}
 
 	provinces = {
 		3988 4109 16182
 	}
-	manpower = 1968434
+	manpower = 1612465
 	buildings_max_level_factor = 1.000
 	state_category = city
 	local_supplies = 0.000

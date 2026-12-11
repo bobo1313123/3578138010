@@ -14,7 +14,7 @@ state = {
 			8000 = { naval_base = 1 }
 		}
 	}
-	manpower = 38141
+manpower = 30729
 	buildings_max_level_factor = 1.000
 	state_category = tiny_island
 }

@@ -14,6 +14,8 @@ state = { #Population Done
 		buildings = {
 			infrastructure = 2
 			air_base = 3
+	industrial_complex = 2
+	arms_factory = 1
 		}
 		victory_points = {
 			6275 3
@@ -28,7 +30,7 @@ state = { #Population Done
 			11225 30
 		}
 	}
-	manpower = 1846000
+	manpower = 2067303
 	state_category = city
 	buildings_max_level_factor = 1.000
 }

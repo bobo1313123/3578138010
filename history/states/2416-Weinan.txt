@@ -6,7 +6,6 @@ state = {
 		owner = CHI
 		add_core_of = CHI
 		add_core_of = SHX
-		add_core_of = PRC
 		victory_points = {
 			5007 3
 		}
@@ -27,7 +26,7 @@ state = {
 	provinces = {
 		7301 19617 12156 16836 5007 16864
 	}
-	manpower = 4450705
+	manpower = 2603943
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

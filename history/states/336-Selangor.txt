@@ -11,6 +11,7 @@ state = {
 		add_core_of = MAL
 		add_claim_by = MLY
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 4
 			radar_station = 2
 			10297 = {
@@ -30,7 +31,7 @@ state = {
 	provinces = {
 		4412 10297 19103 14696 19341
 	}
-	manpower = 1180413
+	manpower = 725232
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 	local_supplies = 0.000

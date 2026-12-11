@@ -30,7 +30,7 @@ state = {
 	provinces = {
 		657 687 3076 9635 18201 18206 18214 18217
 	}
-	manpower = 617963
+	manpower = 623918
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 	local_supplies = 0.000

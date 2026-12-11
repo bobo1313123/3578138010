@@ -24,7 +24,7 @@ state = {
 			16345 6
 		}
 		buildings = {
-			infrastructure = 6
+			infrastructure = 5
 			dockyard = 1
 			industrial_complex = 6
 			arms_factory = 2

@@ -16,7 +16,7 @@ state = {
 			16022 1
 		}
 	}
-	manpower = 957175
+	manpower = 672753
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 }

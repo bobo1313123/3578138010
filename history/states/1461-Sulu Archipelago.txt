@@ -21,7 +21,7 @@ state = {
 	provinces = {
 		10184 12245 14738
 	}
-	manpower = 579719
+	manpower = 300366
 	buildings_max_level_factor = 1.000
 	state_category = tiny_island
 }

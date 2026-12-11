@@ -1,4 +1,4 @@
-capital = 1910 
+capital = 441 
 
 set_research_slots = 3
 add_political_power = 2000

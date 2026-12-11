@@ -3,15 +3,14 @@ state = {
 	name = "STATE_2352"
 
 	resources = {
-		aluminium = 6
-		steel = 14
-		oil = 4
+		aluminium = 3
+		steel = 7
+		oil = 2
 	}
 
 	history = {
 		owner = CHI
 		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 3
 		}
@@ -36,7 +35,7 @@ state = {
 	provinces = {
 		19924 19860 19837 4130 12086 19827 19893
 	}
-	manpower = 5419162
+	manpower = 3170552
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

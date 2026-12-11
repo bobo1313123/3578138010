@@ -3,28 +3,27 @@ state = {
 	name = "STATE_2475"
 
 	resources = {
-		rubber = 48
+		rubber = 24
 	}
 
 	history = {
 		owner = GAD
-		add_core_of = CHI
 		add_core_of = GAD
 		add_core_of = GXI
 		add_core_of = GXC
-		add_core_of = PRC
 		victory_points = {
 			1038 4
 		}
 		buildings = {
 			infrastructure = 2
 		}
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		1038 11963 19762
 	}
-	manpower = 837284
+	manpower = 558309
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

@@ -1,7 +1,7 @@
 state = {
 	id = 535
 	name = "STATE_535" # Ishikawa
-	manpower = 1004745
+	manpower = 678270
 	state_category = town
 
 	resources = {

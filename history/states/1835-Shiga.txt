@@ -1,7 +1,7 @@
 state = {
 	id = 1835
 	name = "STATE_1835"
-	manpower = 899446
+	manpower = 607187
 
 	state_category = town
 

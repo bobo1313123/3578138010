@@ -6,13 +6,12 @@ state = {
 		owner = ZJG
 		add_core_of = ZJG
 		add_core_of = SHH
-		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
 			infrastructure = 4
 			9974 = {
 				naval_base = 2
 			}
+			industrial_complex = 1
 		}
 		victory_points = {
 			7058 5
@@ -21,12 +20,13 @@ state = {
 			9974 15
 		}
 		add_extra_state_shared_building_slots = 2
-	}
+			add_claim_by = CHI
+}
 
 	provinces = {
 		7058 19590 9974
 	}
-	manpower = 3694788
+	manpower = 2969980
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

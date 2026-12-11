@@ -6,14 +6,13 @@ state = {
 
 	history = {
 		owner = FWA
-		add_core_of = AYR
 		add_core_of = FWA
 		add_core_of = NGR
 		buildings = {
 			infrastructure = 1
 		}
 	}
-
+	impassable = yes
 	provinces = {
 		4913 14240 14258 14271 14278
 	}

@@ -11,7 +11,7 @@ state = {
 			infrastructure = 1
 		}
 	}
-
+	impassable = yes
 	provinces = {
 		2068 10868 14214 14228 14255 14267 14291 14300
 	}

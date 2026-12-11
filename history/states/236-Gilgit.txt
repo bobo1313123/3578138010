@@ -3,11 +3,10 @@ state = {
 	name = "STATE_236"
 
 	history = {
-		owner = AFG
-		add_core_of = IND
-		add_core_of = AFG
+		owner = KAS
+		add_core_of = KAS
+		add_core_of = RAJ
 		add_core_of = PAK
-		add_core_of = KHL
 		victory_points = {
 			16009 1
 		}

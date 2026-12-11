@@ -3,9 +3,8 @@ state = {
 	name = "STATE_1178"
 
 	history = {
-		owner = SUD
+		owner = COG
 		add_core_of = COG
-		add_core_of = SUD
 		victory_points = {
 			6027 4
 		}

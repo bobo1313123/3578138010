@@ -7,7 +7,6 @@ state = {
 
 	history = {
 		owner = FEM
-		add_core_of = SOR
 		add_core_of = FEM
 		add_core_of = SOV
 		add_claim_by = MAN

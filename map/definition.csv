@@ -17858,8 +17858,8 @@
 17857;246;126;113;land;false;steppe;5
 17858;233;251;193;land;false;steppe;5
 17859;208;189;253;land;false;steppe;5
-17860;16;168;121;land;false;jungle;0
-17861;29;150;130;land;false;jungle;0
+17860;16;168;121;land;false;jungle;5
+17861;29;150;130;land;false;jungle;5
 17862;208;201;252;land;false;hills;5
 17863;224;159;86;land;false;hills;5
 17864;92;81;253;land;false;hills;5
@@ -17878,8 +17878,8 @@
 17877;246;249;169;land;true;savanna;5
 17878;248;178;150;land;false;steppe;5
 17879;235;253;168;land;false;steppe;5
-17880;8;127;37;land;false;jungle;0
-17881;19;214;1;land;false;jungle;0
+17880;8;127;37;land;false;jungle;5
+17881;19;214;1;land;false;jungle;5
 17882;87;157;217;land;false;mountain;5
 17883;72;168;250;land;false;desert;5
 17884;255;174;227;land;false;desert;5

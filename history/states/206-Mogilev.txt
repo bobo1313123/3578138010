@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = SOV
-		add_core_of = OST
 		add_core_of = SOV
 		add_core_of = BLR
 		victory_points = {

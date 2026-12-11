@@ -8,7 +8,6 @@ state = {
 
 	history = {
 		owner = FEM
-		add_core_of = OMO
 		add_core_of = FEM
 		add_core_of = SOV
 		add_core_of = CKK
@@ -22,7 +21,6 @@ state = {
 			8162 2
 		}
 	}
-
 	provinces = {
 		5264 5880 5974 7268 8162 8475 8577 8645 13062 13063 13419
 	}

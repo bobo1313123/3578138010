@@ -3,8 +3,9 @@ state = {
 	name = "STATE_1403"
 
 	history = {
-owner = SOV
+	owner = SOV
 	add_core_of = SOV
+	add_core_of = BLR
 		victory_points = {
 			277 1
 		}

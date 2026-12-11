@@ -6,7 +6,6 @@ state = {
 	history = {
 		owner = CHI
 		add_core_of = CHI
-		add_core_of = GXC
 		buildings = {
 			infrastructure = 1
 			air_base = 2

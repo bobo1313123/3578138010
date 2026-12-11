@@ -8,9 +8,9 @@ state = {
 	}
 
 	history = {
-		owner = FWA
+		owner = SUD
 		add_core_of = EGY
-		add_core_of = FWA
+		add_core_of = SUD
 		buildings = {
 			infrastructure = 1
 			radar_station = 2

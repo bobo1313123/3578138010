@@ -5,7 +5,7 @@ state = {
 	history = {
 		owner = PRU
 		add_core_of = PRU
-		add_core_of = BOL
+		add_claim_by = BOL
 		buildings = {
 			infrastructure = 1
 		}

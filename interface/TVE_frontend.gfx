@@ -1,0 +1,12 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_TVE_main_logo"
+		texturefile = "gfx/interface/TVE_main_logo.png"
+	}
+	spriteType = {
+		name = "GFX_TVE_menu_button"
+		texturefile = "gfx/interface/mainmenu/TVE_menu_button.png"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+}

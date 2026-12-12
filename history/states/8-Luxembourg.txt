@@ -11,11 +11,11 @@ state = { #Population Done
 
 	history = {
 		owner = HOL
-		add_core_of = GER
 		add_core_of = HOL
 		add_core_of = RHI
 		add_core_of = PRE
 		add_core_of = SPT
+		add_claim_by = GER
 		buildings = {
 			infrastructure = 5
 		}

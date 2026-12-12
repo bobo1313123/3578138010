@@ -57,6 +57,7 @@ add_ideas = {
 
 	### 副领袖 ###
 	GER_Hjalmar_Schacht
+	GER_wilhelm_ii
 
 	#副手（空缺，沙赫特已升任副领袖）
 }

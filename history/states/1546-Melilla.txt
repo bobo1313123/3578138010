@@ -5,10 +5,8 @@ state = {
 	}
 
 	history = {
-		owner = FRA
+		owner = SPR
 		add_core_of = IBR
-		add_core_of = FRA
-		add_core_of = ALG
 		victory_points = {
 			15112 7
 		}
@@ -23,7 +21,7 @@ state = {
 	provinces = {
 		15112
 	}
-	manpower = 79628
+manpower = 65409
 	buildings_max_level_factor = 1.000
 	state_category = enclave
 }

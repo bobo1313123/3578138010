@@ -1,7 +1,7 @@
 state = { #Population Done
 	id = 702
 	name = "STATE_702"
-	manpower = 188709
+manpower = 160000
 
 	state_category = tiny_island
 

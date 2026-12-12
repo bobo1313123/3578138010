@@ -1,4 +1,4 @@
-capital = 285
+capital = 1215
 oob = "AST_1935"
 set_stability = 0.58
 set_war_support = 0.28

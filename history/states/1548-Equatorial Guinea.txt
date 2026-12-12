@@ -3,10 +3,9 @@ state = {
 	name = "STATE_1548"
 
 	history = {
-		owner = SPR
+		owner = EQG
+		add_core_of = EQG
 		add_core_of = IBR
-		add_core_of = SPR
-		add_core_of = FWA
 		victory_points = {
 			15117 10
 		}

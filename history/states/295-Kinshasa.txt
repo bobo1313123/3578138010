@@ -28,7 +28,7 @@ state = {
 		5117 8193 12925 13899 13905 13907
 		2281 5786 6672
 	}
-	manpower = 3586781
+manpower = 1999153
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 }

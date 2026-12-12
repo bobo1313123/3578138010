@@ -4,9 +4,9 @@ state = { #Population Done
 
 	history = {
 		owner = YUG
-		add_core_of = CRO
 		add_core_of = YUG
 		add_core_of = BOS
+		add_claim_by = CRO
 		buildings = {
 			infrastructure = 2
 		}

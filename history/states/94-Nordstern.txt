@@ -4,9 +4,7 @@ state = {
 
 	history = {
 		owner = NOR
-		add_core_of = GER
 		add_core_of = NOR
-		add_core_of = SMI
 		victory_points = {
 			21 5
 		}

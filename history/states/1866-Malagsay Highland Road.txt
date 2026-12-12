@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = FRA
-		add_core_of = FRA
 		add_core_of = MAD
 		victory_points = {
 			15967 1
@@ -17,7 +16,7 @@ state = {
 	provinces = {
 		15965 15966 15967 15968 13574
 	}
-	manpower = 149058
+manpower = 453808
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 }

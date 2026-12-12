@@ -11,8 +11,8 @@ state = { #Population Done
 
 	history = {
 		owner = COL
-		add_core_of = PAN
 		add_core_of = COL
+		add_claim_by = PAN
 		buildings = {
 			infrastructure = 3
 			radar_station = 1

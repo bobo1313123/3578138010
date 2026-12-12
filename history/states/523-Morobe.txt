@@ -7,10 +7,10 @@ state = {
 	}
 
 	history = {
-		owner = AST
-		add_core_of = JAP
-		add_core_of = AST
+		owner = JAP
+		add_claim_by = AST
 		add_core_of = PNG
+		add_core_of = JAP
 		buildings = {
 			infrastructure = 2
 			radar_station = 2
@@ -33,7 +33,7 @@ state = {
 	provinces = {
 		4393 4418 5135 7365 7614 10251 10974 12154 12193 12237 12931
 	}
-	manpower = 810628
+manpower = 300000
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

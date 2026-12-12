@@ -13,7 +13,7 @@ manpower = 982534
 	history = {
 		owner = SWI
 		add_core_of = SWI
-		add_core_of = FRA
+		add_claim_by = FRA
 		victory_points = {
 			6666 10
 		}

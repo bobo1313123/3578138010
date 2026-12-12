@@ -10,7 +10,7 @@ state = {
 		add_core_of = CLC
 		add_core_of = CLL
 		add_core_of = COL
-		add_core_of = PRU
+		add_claim_by = PRU
 		buildings = {
 			infrastructure = 1
 		}

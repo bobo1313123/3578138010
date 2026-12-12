@@ -5,7 +5,6 @@ state = {
 	history = {
 		owner = FRA
 		add_core_of = SLG
-		add_core_of = FRA
 		add_core_of = ALG
 		buildings = {
 			infrastructure = 3
@@ -25,7 +24,7 @@ state = {
 	provinces = {
 		7008 18045 13232 13074 18028 12018 18051 3991 18053
 	}
-	manpower = 183710
+manpower = 140239
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 }

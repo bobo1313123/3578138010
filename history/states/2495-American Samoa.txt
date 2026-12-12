@@ -1,14 +1,14 @@
 state = {
 	id = 2495
 	name = "STATE_2495"
-	manpower = 12908
+manpower = 10000
 	state_category = small_island
 
 	history = {
-		owner = NZL
-		add_core_of = USA
-		add_core_of = NZL
+		owner = AST
+		add_core_of = AST
 		add_core_of = SAM
+		add_claim_by = USA
 		buildings = {
 			infrastructure = 3
 			air_base = 2

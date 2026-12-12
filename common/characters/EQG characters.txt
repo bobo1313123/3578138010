@@ -5,7 +5,7 @@ characters={
    		name = EQG_Gonzalo_Cuepo_Deliano
    		portraits = {
    		    civilian = {
-   		        large = GFX_EQG_Emilio_Archinardo_large
+   		        large = GFX_SPR_Gonzalo_Queipo_deLlano_large
    		    }
    		}
    		country_leader = {

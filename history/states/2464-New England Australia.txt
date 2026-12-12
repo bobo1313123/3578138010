@@ -5,6 +5,8 @@ state = {
 		owner = AST
 		add_core_of = AST
 		buildings = {
+			industrial_complex = 1
+
 			infrastructure = 4
 			7520 = {
 				coastal_bunker = 1
@@ -32,7 +34,7 @@ state = {
 	provinces = {
 		1537 1611 2163 2997 4453 4478 4658 7450 7471 7496 7520 7664 10388 10458 10500 12406
 	}
-	manpower = 739695
+manpower = 620000
 	buildings_max_level_factor = 1.000
 	state_category = town
 	local_supplies = 0.000

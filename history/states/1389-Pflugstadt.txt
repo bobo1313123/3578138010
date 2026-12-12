@@ -19,7 +19,7 @@ owner = POL
 	provinces = {
 		6580 9494 9558 11399 19166
 	}
-	manpower = 430000
+manpower = 658192
 	buildings_max_level_factor = 1.000
 	state_category = town
 	local_supplies = 0.000

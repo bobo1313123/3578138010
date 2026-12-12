@@ -1,5 +1,13 @@
 capital = 690
 
+CSA = {
+	set_autonomy = {
+		target = BAH
+		autonomy_state = autonomy_colony
+		freedom_level = 0.5
+	}
+}
+
 #oob = ""
 
 # Starting tech

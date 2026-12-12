@@ -7,9 +7,9 @@ state = { #Population Done
 
 	history = {
 		owner = COL
-		add_core_of = PAN
 		add_core_of = COL
-		add_core_of = BOL
+		add_claim_by = PAN
+		add_claim_by = BOL
 		buildings = {
 			infrastructure = 3
 			air_base = 1

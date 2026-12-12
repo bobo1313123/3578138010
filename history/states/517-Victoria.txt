@@ -10,6 +10,8 @@ state = {
 		owner = AST
 		add_core_of = AST
 		buildings = {
+			industrial_complex = 1
+
 			infrastructure = 5
 			radar_station = 1
 			dockyard = 2
@@ -48,7 +50,7 @@ state = {
 	provinces = {
 		1759 2130 2155 4776 4791 7755 7798 7811 10553 10581 10622 10637 12576 12932 19931
 	}
-	manpower = 2930366
+manpower = 1830000
 	buildings_max_level_factor = 1.250
 	state_category = large_city
 	local_supplies = 0.000

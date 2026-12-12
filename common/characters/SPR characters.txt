@@ -1,84 +1,199 @@
 characters = {
 	#领导人
-	#米格尔·普里莫·德里维拉
-    SPR_Miguel_Primo_Derivella = {
-        name = SPR_Miguel_Primo_Derivella
-        portraits = {
-            civilian = {
-				large = GFX_SPR_Miguel_Primo_Derivella_large
+	#弗兰塞斯克·坎博
+	SPR_Francesc_Cambo = {
+		name = SPR_Francesc_Cambo
+		portraits = {
+			civilian = {
+				large = GFX_leader_SPR_Francesc_Cambo
 			}
 		}
-        country_leader={
-			desc = SPR_Miguel_Primo_Derivella_desc
-			ideology= Spanish_Revivalism
-			traits= { SPR_dictator }
+		country_leader = {
+			desc = SPR_Francesc_Cambo_desc
+			ideology = Spanish_Revivalism_democratic
+			traits = { SPR_Bolivar_Bismarck }
 		}
-    }
-	#何塞·普里莫·德里维拉
-	SPR_Jose_Primo_Derivella = {
-        name = SPR_Jose_Primo_Derivella
-        portraits = {
-            civilian = {
-				large = GFX_SPR_Jose_Primo_Derivella_large
-			}
-		}
-    }
+	}
 	#唐·卡洛斯
 	SPR_Don_Carlos = {
-        name = SPR_Don_Carlos
-        portraits = {
-            civilian = {
+		name = SPR_Don_Carlos
+		portraits = {
+			civilian = {
 				large = GFX_SPR_Don_Carlos_large
 			}
 		}
-    }
-    #胡安·德·波旁
-	SPR_Juan_Deborbon = {
-        name = SPR_Juan_Deborbon
-        portraits = {
-            civilian = {
-				large = GFX_SPR_Juan_Deborbon_large
+	}
+	#新卡斯蒂利亚行动委员会党魁
+	#奥内西莫·雷东多
+	SPR_Onesimo_Redondo = {
+		name = SPR_Onesimo_Redondo
+		portraits = {
+			civilian = {
+				large = GFX_leader_unknown
 			}
 		}
-    }
-	#政治顾问
-	#塞拉洛·苏涅尔
-	SPR_Serralo_Sunier = {
-		name = SPR_Serralo_Sunier
-		portraits={
-			civilian={
-				small = GFX_SPR_Serralo_Sunier_small
+		country_leader = {
+			ideology = nazism_small
+		}
+	}
+	#独立君主制俱乐部党魁
+	#马丁内斯·阿尼多
+	SPR_Martinez_Anido = {
+		name = SPR_Martinez_Anido
+		portraits = {
+			civilian = {
+				large = GFX_leader_unknown
 			}
 		}
+		country_leader = {
+			ideology = authoritarianism_small
+		}
+	}
+	#卡洛斯正统派联盟党魁
+	#曼努埃尔·法勒·孔德
+	SPR_Manuel_Fal_Conde = {
+		name = SPR_Manuel_Fal_Conde
+		portraits = {
+			civilian = {
+				large = GFX_leader_unknown
+			}
+		}
+		country_leader = {
+			ideology = tttt_small
+		}
+	}
+	#西班牙工人社会党党魁
+	#拉尔戈·卡瓦列罗
+	SPR_Francisco_Largo_Caballero = {
+		name = SPR_Francisco_Largo_Caballero
+		portraits = {
+			civilian = {
+				large = GFX_leader_unknown
+			}
+		}
+		country_leader = {
+			ideology = progressivism_small
+		}
+	}
+	#伊比利亚无政府主义联盟党魁
+	#布埃纳文图拉·杜鲁蒂
+	SPR_Buenaventura_Durruti = {
+		name = SPR_Buenaventura_Durruti
+		portraits = {
+			civilian = {
+				large = GFX_leader_unknown
+			}
+		}
+		country_leader = {
+			ideology = socialism_small
+		}
+	}
+	#西班牙统一复兴党党魁
+	#何塞·马里亚·希尔·罗夫莱斯
+	SPR_Jose_Maria_Gil_Robles = {
+		name = SPR_Jose_Maria_Gil_Robles
+		portraits = {
+			civilian = {
+				large = GFX_leader_unknown
+			}
+		}
+		country_leader = {
+			ideology = Conservatism_small
+		}
+	}
+	#西班牙长枪党党魁
+	#何塞·安东尼奥·普里莫·德里维拉
+	SPR_Jose_Primo_Derivella = {
+		name = SPR_Jose_Primo_Derivella
+		portraits = {
+			civilian = {
+				large = GFX_SPR_Jose_Primo_Derivella_large
+			}
+		}
+		country_leader = {
+			ideology = fascism_small
+		}
+	}
+	#西班牙共产党党魁
+	#多洛雷丝·伊巴露丽
+	SPR_Dolores_Ibarruri = {
+		name = SPR_Dolores_Ibarruri
+		portraits = {
+			civilian = {
+				large = GFX_leader_unknown
+			}
+		}
+		country_leader = {
+			ideology = communism_small
+		}
+	}
+	#内阁
+	#曼努埃尔·阿萨尼亚
+	SPR_Manuel_Azana = {
+		name = SPR_Manuel_Azana
 		advisor = {
 			slot = political_advisor
-			idea_token = SPR_Serralo_Sunier_pol
-			desc = SPR_Serralo_Sunier_desc
-			traits = { SPR_Smooth_operator }
+			idea_token = SPR_Manuel_Azana
+			traits = { SPR_Next_Prime_Minister }
 			cost = 0
 			can_be_fired = no
 		}
 	}
-	#弗朗西斯科·佛朗哥
-	SPR_Francisco_Franco = {
-		name = SPR_Francisco_Franco
-		portraits={
-			civilian={
-				large = GFX_SPR_Francisco_Franco_civ_large
-				small = GFX_SPR_Francisco_Franco_small
-			}
-			army={
-				large = GFX_SPR_Francisco_Franco_army_large
-				small = GFX_SPR_Francisco_Franco_small
+	#华金·查帕普列塔
+	SPR_Joaquin_Chapaprieta = {
+		name = SPR_Joaquin_Chapaprieta
+		portraits = {
+			civilian = {
+				small = GFX_SPR_Joaquin_Chapaprieta_small
 			}
 		}
 		advisor = {
 			slot = political_advisor
-			idea_token = SPR_Francisco_Franco_pol
-			desc = SPR_Francisco_Franco_desc
-			traits = { SPR_Europes_youngest_general }
+			idea_token = SPR_Joaquin_Chapaprieta
+			traits = { SPR_Frugal_Financier }
 			cost = 0
 			can_be_fired = no
+		}
+	}
+	#何塞·卡尔沃·索特沃
+	SPR_Jose_Calvo_Sotelo = {
+		name = SPR_Jose_Calvo_Sotelo
+		portraits = {
+			civilian = {
+				small = GFX_SPR_Jose_Calvo_Sotelo_small
+			}
+		}
+		country_leader = {
+			ideology = democracy_small
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = SPR_Jose_Calvo_Sotelo
+			traits = { SPR_Silver_Tongue }
+			cost = 0
+			can_be_fired = no
+		}
+	}
+	#多明戈·巴泰特
+	SPR_Domingo_Batet = {
+		name = SPR_Domingo_Batet
+		advisor = {
+			slot = army_chief
+			idea_token = SPR_Domingo_Batet
+			traits = { SPR_Republican_General }
+			cost = 0
+			can_be_fired = no
+		}
+	}
+	#元帅
+	#弗朗西斯科·佛朗哥
+	SPR_Francisco_Franco = {
+		name = SPR_Francisco_Franco
+		portraits={
+			army={
+				large = GFX_SPR_Francisco_Franco_army_large
+				small = GFX_SPR_Francisco_Franco_small
+			}
 		}
 		field_marshal = {
 			traits = { war_hero brilliant_strategist career_officer trickster }
@@ -89,58 +204,6 @@ characters = {
 			logistics_skill = 3
 		}
 	}
-	#何塞·希尔-罗夫莱斯
-	SPR_Jose_GilRobles = {
-		name = SPR_Jose_GilRobles
-		portraits={
-			civilian={
-				small = GFX_SPR_Jose_GilRobles_small
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = SPR_Jose_GilRobles_pol
-			desc = SPR_Jose_GilRobles_desc
-			traits = { SPR_Lawyer }
-			cost = 0
-			can_be_fired = no
-		}
-	}
-	#何塞·卡尔沃·索特沃
-	SPR_Jose_Calvo_Sotelo = {
-		name = SPR_Jose_Calvo_Sotelo
-		portraits={
-			civilian={
-				small = GFX_SPR_Jose_Calvo_Sotelo_small
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = SPR_Jose_Calvo_Sotelo_pol
-			desc = SPR_Jose_Calvo_Sotelo_desc
-			traits = { SPR_Mauras_Disciple }
-			cost = 0
-			can_be_fired = no
-		}
-	}
-	#华金·查帕普列塔
-	SPR_Joaquin_Chapaprieta = {
-		name = SPR_Joaquin_Chapaprieta
-		portraits={
-			civilian={
-				small = GFX_SPR_Joaquin_Chapaprieta_small
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = SPR_Joaquin_Chapaprieta_pol
-			desc = SPR_Joaquin_Chapaprieta_desc
-			traits = { SPR_Independent_Labour_Minister }
-			cost = 0
-			can_be_fired = no
-		}
-	}
-	#元帅
 	#达马索·贝伦格尔
 	SPR_Damaso_Berenguer = {
 		name = SPR_Damaso_Berenguer

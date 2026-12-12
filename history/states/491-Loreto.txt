@@ -5,7 +5,7 @@ state = {
 	history = {
 		owner = EMZ
 		add_core_of = EMZ
-		add_core_of = PRU
+		add_claim_by = PRU
 		victory_points = {
 			15457 5
 		}

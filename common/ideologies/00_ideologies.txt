@@ -200,6 +200,9 @@ ideologies = {
 			classical_liberalism = { #古典自由主义
 				can_be_randomly_selected = no
 			}
+			Spanish_Revivalism_democratic = { #西班牙复兴主义—民主派
+				can_be_randomly_selected = no
+			}
 		}
 
 		dynamic_faction_names = {
@@ -346,6 +349,7 @@ ideologies = {
 		
 		ai_give_core_state_control_threshold = 0 # Extra threshold value added to DIPLOMATIC_ACTION_PROPOSE_SCORE for this ideology to give back core state control to other country
 	}
+
 
 	Authoritarianism = { #威权主义
 
@@ -533,6 +537,9 @@ ideologies = {
 
 		types = {
 			nazism_small = {
+			}
+			anarchism_spanish = { #无政府主义-西班牙
+				can_be_randomly_selected = no
 			}
 		}
 

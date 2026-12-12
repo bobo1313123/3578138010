@@ -181,14 +181,14 @@ guiTypes = {
 			}
 			instantTextboxType = {
 				name = "elections"
-				position = { x = 85 y = 90 }
+				position = { x = -1000 y = 90 }
 				font = "hoi_16mbs"
 				text = "elections"
 				maxWidth = 160
 				maxHeight = 32
 				vertical_alignment = center
 			}
-			
+
 			#instantTextboxType = {
 			#	name = "faction_name"
 			#	position = { x = 125 y = -35 }

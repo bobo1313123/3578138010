@@ -1,0 +1,39 @@
+guiTypes = {
+	containerWindowType = {
+		name = "election_note_container_politics"
+		position = { x = 188 y = 278 }
+		size = { width = 175 height = 44 }
+		clipping = no
+
+		instantTextboxType = {
+			name = "election_note_text"
+			position = { x = 9 y = 0 }
+			font = "hoi_16mbs"
+			text = "[GetElectionLineText]"
+			maxWidth = 160
+			maxHeight = 44
+			multiline = yes
+			format = left
+			alwaystransparent = yes
+		}
+	}
+
+	containerWindowType = {
+		name = "election_note_container_diplomacy"
+		position = { x = 263 y = 160 }
+		size = { width = 175 height = 44 }
+		clipping = no
+
+		instantTextboxType = {
+			name = "election_note_text"
+			position = { x = 0 y = 0 }
+			font = "hoi_16mbs"
+			text = "[GetElectionLineText]"
+			maxWidth = 160
+			maxHeight = 44
+			multiline = yes
+			format = left
+			alwaystransparent = yes
+		}
+	}
+}

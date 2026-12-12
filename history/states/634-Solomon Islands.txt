@@ -3,10 +3,10 @@ state = {
 	name = "STATE_634"
 
 	history = {
-		owner = AST
-		add_core_of = JAP
-		add_core_of = AST
+		owner = JAP
+		add_claim_by = AST
 		add_core_of = SOL
+		add_core_of = JAP
 		buildings = {
 			infrastructure = 2
 			radar_station = 3
@@ -35,7 +35,7 @@ state = {
 	provinces = {
 		1042 1085 1269 1358 1370 4226 4252 4292 4378 7437 10234 10291 10319 12265
 	}
-	manpower = 206774
+manpower = 95000
 	buildings_max_level_factor = 1
 	state_category = tiny_island
 }

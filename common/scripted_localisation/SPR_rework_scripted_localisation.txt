@@ -1,0 +1,25 @@
+defined_text = {
+	name = GetElectionLineText
+	text = {
+		trigger = {
+			tag = SPR
+		}
+		localization_key = SPR_ELECTION_NOTE
+	}
+	text = {
+		localization_key = POLITICS_NOELECTIONS
+	}
+}
+
+defined_text = {
+	name = GetIdeologySubtypeDesc
+	text = {
+		trigger = {
+			has_country_leader_ideology = Spanish_Revivalism_democratic
+		}
+		localization_key = Spanish_Revivalism_democratic_desc
+	}
+	text = {
+		localization_key = "[GetIdeologySubtype]"
+	}
+}

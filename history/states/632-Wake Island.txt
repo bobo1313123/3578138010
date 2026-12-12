@@ -5,9 +5,8 @@ state = {
 	state_category = tiny_island
 
 	history = {
-		owner = BOG
+		owner = JAP
 		add_core_of = JAP
-		add_core_of = BOG
 		add_core_of = GUM
 		buildings = {
 			infrastructure = 1

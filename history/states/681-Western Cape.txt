@@ -19,6 +19,7 @@ state = {
 			13493 3
 		}
 		buildings = {
+			industrial_complex = 1
 			infrastructure = 5
 			radar_station = 4
 			synthetic_refinery = 2
@@ -34,7 +35,7 @@ state = {
 	provinces = {
 		12589 13486 13487 13488 13490 13492 13493 13494 13496 13498 17829 17830 17834 17836 17837 17839
 	}
-	manpower = 3925711
+	manpower = 2153088
 	buildings_max_level_factor = 1.000
 	state_category = city
 	local_supplies = 0.000

@@ -5,9 +5,9 @@ state = {
 	state_category = wasteland
 
 	history = {
-		owner = BOG
-		add_core_of = CHL
-		add_core_of = BOG
+		owner = AST
+		add_core_of = AST
+		add_claim_by = CHL
 	}
 	provinces = {
 		19955

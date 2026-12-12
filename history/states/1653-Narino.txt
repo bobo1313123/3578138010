@@ -10,7 +10,7 @@ state = {
 		add_core_of = CLC
 		add_core_of = CLL
 		add_core_of = COL
-		add_core_of = BOL
+		add_claim_by = BOL
 		victory_points = {
 			2322 10
 		}

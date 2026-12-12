@@ -1,0 +1,30 @@
+state = {
+	id = 333
+	name = "STATE_333"
+	resources = {
+		rubber = 6
+		aluminium = 2
+	}
+
+	history = {
+		owner = MAL
+		add_core_of = NRB
+		add_core_of = MAL
+		victory_points = {
+			1208 5
+		}
+		buildings = {
+			infrastructure = 3
+			air_base = 4
+			synthetic_refinery = 1
+		}
+	}
+
+	provinces = {
+		1208 19216
+	}
+	manpower = 159955
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

@@ -1,28 +1,39 @@
-state = {
+state = { #Population Done
 	id = 100
 	name = "STATE_100"
-	manpower = 115870
-	
-	state_category = rural
-	
-	
+	manpower = 120000
+
+	state_category = small_island
+
 	history = {
 		owner = ICE
-		victory_points = { 12674 1 }
-		buildings = {
-			infrastructure = 1
-			dockyard = 1
-			12674 = {
-				naval_base = 1
-			}
-			industrial_complex = 1
-		}
-		# add_core_of = DEN
 		add_core_of = ICE
+		victory_points = {
+			4861 1
+		}
+		victory_points = {
+			12674 10
+		}
+		buildings = {
+			infrastructure = 3
+			anti_air_building = 1
+			radar_station = 4
+			air_base = 5
+			12674 = {
+				naval_base = 4
+				coastal_bunker = 3
+				bunker = 1
+			}
+			12689 = {
+				naval_base = 1
+				coastal_bunker = 2
+			}
+			4861 = {
+				coastal_bunker = 2
+			}
+		}
 	}
 	provinces = {
-		4861 12674 12689 13266 13267 13268 13271
+		4861 12674 12689
 	}
-
-	local_supplies = 0.0 
 }

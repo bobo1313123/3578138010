@@ -1,0 +1,26 @@
+state = {
+	id = 2153
+	name = "STATE_2153"
+
+	history = {
+owner = SYR
+	add_core_of = SYR
+		buildings = {
+			infrastructure = 4
+			1065 = {
+				naval_base = 4
+			}
+			synthetic_refinery = 1
+		}
+		victory_points = {
+			1065 15
+		}
+	}
+
+	provinces = {
+		1065
+	}
+manpower = 82875
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+}

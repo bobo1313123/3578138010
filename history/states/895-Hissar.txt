@@ -1,0 +1,32 @@
+state = {
+	id = 895
+	name = "STATE_895"
+
+	history = {
+		owner = KHL
+		add_core_of = IND
+		add_core_of = KHL
+		add_core_of = RAJ
+		victory_points = {
+			2002 5
+		}
+		victory_points = {
+			16037 2
+		}
+		victory_points = {
+			18895 1
+		}
+		buildings = {
+			radar_station = 1
+			infrastructure = 4
+		}
+	}
+
+	provinces = {
+		2002 16037 18895
+	}
+	manpower = 1401123
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

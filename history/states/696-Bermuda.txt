@@ -1,25 +1,27 @@
-state={
-	id=696
-	name="STATE_696"
-	manpower=37516
-	state_category = small_island
+state = { #Population Done
+	id = 696
+	name = "STATE_696"
+	manpower = 39320
+	state_category = tiny_island
 
-	history={
-		owner = CAN
-		victory_points = {
-			13010 1
-		}
+	history = {
+	owner = SPR
+	add_core_of = SPR
+		add_claim_by = ENG
 		buildings = {
 			infrastructure = 2
+			air_base = 2
+			radar_station = 5
 			13010 = {
-				naval_base = 1
+				naval_base = 3
 			}
 		}
-	}
-	
-	provinces={
-		13010 
+		victory_points = {
+			13010 2
+		}
 	}
 
-	local_supplies=0.0 
+	provinces = {
+		13010
+	}
 }

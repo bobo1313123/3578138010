@@ -1,0 +1,35 @@
+state = {
+	id = 1280
+	name = "STATE_1280"
+
+	resources = {
+		aluminium = 1
+	}
+
+	history = {
+		owner = YUG
+		add_core_of = CRO
+		add_core_of = YUG
+		add_core_of = BOS
+		add_core_of = HRZ
+		victory_points = {
+			6889 2
+		}
+		victory_points = {
+			18173 1
+		}
+		buildings = {
+			infrastructure = 3
+			6889 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = {
+		984 3924 6889 15616 18173
+	}
+	manpower = 291206
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+}

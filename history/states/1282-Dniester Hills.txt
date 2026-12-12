@@ -1,0 +1,27 @@
+state = {
+	id = 1282
+	name = "STATE_1282"
+manpower = 1117755
+
+	state_category = rural
+
+
+	history = {
+		owner = UKR
+		add_core_of = TNS
+		add_core_of = UKR
+		buildings = {
+			infrastructure = 4
+		}
+		victory_points = {
+			741 6
+		}
+		victory_points = {
+			754 1
+		}
+	}
+
+	provinces = {
+		741 9714 754 9576 16162
+	}
+}

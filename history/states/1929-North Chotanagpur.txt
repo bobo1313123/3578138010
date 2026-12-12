@@ -1,0 +1,30 @@
+state = {
+	id = 1929
+	name = "STATE_1929"
+	resources = {
+		steel = 24.000
+	}
+
+	history = {
+		owner = RAJ
+		add_core_of = AZH
+		add_core_of = RAJ
+		victory_points = {
+			12035 4
+		}
+		victory_points = {
+			18840 5
+		}
+		buildings = {
+			infrastructure = 4
+		}
+	}
+
+	provinces = {
+		1637 12035 16104 18840
+	}
+	manpower = 2498657
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

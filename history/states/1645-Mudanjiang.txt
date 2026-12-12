@@ -1,0 +1,30 @@
+state = {
+	id = 1645
+	name = "STATE_1645"
+
+	history = {
+		owner = CHI
+		add_core_of = CHI
+		buildings = {
+			infrastructure = 4
+		}
+		victory_points = {
+			3791 25
+		}
+		victory_points = {
+			6811 1
+		}
+		victory_points = {
+			9766 2
+		}
+	}
+
+	provinces = {
+		783 3791 6811 9766 10376 11893 11906 19551
+	}
+	manpower = 949457
+
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+	local_supplies = 0.000
+}

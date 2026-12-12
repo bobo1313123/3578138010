@@ -1,0 +1,29 @@
+state = {
+	id = 492
+	name = "STATE_492"
+	resources = {
+		tungsten = 2.000
+	}
+
+	history = {
+		owner = BOL
+		add_core_of = PRU
+		add_core_of = BOL
+		buildings = {
+			infrastructure = 3
+			air_base = 1
+			industrial_complex = 2
+		}
+		victory_points = {
+			15499 10
+		}
+	}
+
+	provinces = {
+		2210 15498 15499
+	}
+	manpower = 281686
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

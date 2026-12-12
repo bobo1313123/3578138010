@@ -1,35 +1,50 @@
-
 state = {
 	id = 536
 	name = "STATE_536"
-	manpower = 2812000
-	
-	state_category = rural
+	resources = {
+		steel = 2.000
+	}
 
 	history = {
-
 		owner = JAP
 		add_core_of = JAP
-
+		add_extra_state_shared_building_slots = 2
 		buildings = {
-			infrastructure = 2
+			infrastructure = 5
+			air_base = 6
+			1399 = {
+				naval_base = 1
+			}
+			3962 = {
+				naval_base = 3
+			}
+			anti_air_building = 2
+			radar_station = 4
+			industrial_complex = 1
+			arms_factory = 1
 		}
-
 		victory_points = {
-			10444 15 # Sapporo
+			1512 1
 		}
 		victory_points = {
-			12421 5 # Asahikawa
+			3962 10
 		}
 		victory_points = {
-			3962 2 # Hakodate
+			10444 25
 		}
-
+		victory_points = {
+			12421 10
+		}
+		victory_points = {
+			12493 1
+		}
 	}
 
 	provinces = {
-		3962 7532 10444 10512 12421 12493 
+		1399 1512 1515 1642 3962 4576 4646 7532 7595 10444 10512 12352 12421 12493 13037 19445 19468 19484
 	}
-
-	local_supplies = 0.0 
+	manpower = 3537279
+	buildings_max_level_factor = 1.000
+	state_category = city
+	local_supplies = 0.000
 }

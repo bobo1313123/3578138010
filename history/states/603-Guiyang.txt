@@ -1,0 +1,27 @@
+state = {
+	id = 603
+	name = "STATE_603"
+
+	history = {
+		owner = CHI
+		add_core_of = GUZ
+		add_core_of = CHI
+		buildings = {
+			infrastructure = 4
+		}
+		victory_points = {
+			10616 21
+		}
+		victory_points = {
+			19602 2
+		}
+	}
+
+	provinces = {
+		10616 19527 19602 19611
+	}
+	manpower = 1179612
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+	local_supplies = 0.000
+}

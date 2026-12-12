@@ -1,0 +1,24 @@
+state = {
+	id = 2529
+	name = "STATE_2529"
+
+	history = {
+		owner = BLR
+		add_core_of = BLR
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+		}
+		victory_points = {
+			3412 1
+		}
+	}
+
+	provinces = {
+		535 3412 3496 6579 9520 11441 11503 14537
+	}
+	manpower = 379086
+	buildings_max_level_factor = 1.000
+	state_category = city
+	local_supplies = 0.000
+}

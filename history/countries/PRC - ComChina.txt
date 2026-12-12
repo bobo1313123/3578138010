@@ -108,20 +108,20 @@ save_global_event_target_as = WTT_communist_china
 	}
 	set_country_flag = PRC_joined_CHI_against_JAP
 	remove_opinion_modifier = { target = CHI modifier = hostile_status }
-	add_state_claim = 612
-	add_state_claim = 611
-	add_state_claim = 714
-	add_state_claim = 717
-	add_state_claim = 328
-	add_state_claim = 716
-	add_state_claim = 715
-	add_state_claim = 610
+	add_state_claim = 1642
+	add_state_claim = 2407
+	add_state_claim = 801
+	add_state_claim = 1638
+	add_state_claim = 1713
+	add_state_claim = 1265
+	add_state_claim = 2240
+	add_state_claim = 1640
 	add_state_claim = 609
-	add_state_claim = 597
-	add_state_claim = 614
-	add_state_claim = 525
+	add_state_claim = 2339
+	add_state_claim = 2364
+	add_state_claim = 1816
 	add_state_claim = 608
-	add_state_claim = 615
+	add_state_claim = 2417
 	add_state_claim = 527
 
 	add_ideas = {
@@ -134,9 +134,6 @@ save_global_event_target_as = WTT_communist_china
 	set_technology = {
 		tech_mountaineers = 1
 		#doctrines
-		air_superiority = 1
-		pocket_defence = 1
-		defence_in_depth = 1
 
 		#electronics
 		electronic_mechanical_engineering = 1

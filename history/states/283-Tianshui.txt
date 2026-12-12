@@ -1,0 +1,29 @@
+state = {
+	id = 283
+	name = "STATE_283"
+
+	history = {
+		owner = CHI
+		add_core_of = GAN
+		add_core_of = CHI
+		add_core_of = XSM
+		victory_points = {
+			1933 4
+		}
+		victory_points = {
+			19513 7
+		}
+		buildings = {
+			infrastructure = 2
+			radar_station = 2
+		}
+	}
+
+	provinces = {
+		556 1933 7911 19513 19534 19703
+	}
+	manpower = 1560017
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

@@ -1,4 +1,4 @@
-capital = 1078
+capital = 596
 
 set_research_slots = 3
 
@@ -31,7 +31,7 @@ create_country_leader = {
     name = "Leader Name"
     picture = "gfx/leaders/ZJG/ZJG_leader.dds"
     expire = "1965.1.1"
-    ideology = Authoritarianism
+    ideology = authoritarianism_small
     traits = {
     }
 }

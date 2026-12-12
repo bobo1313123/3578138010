@@ -1,24 +1,25 @@
-state = {
+state = { #Population Done
 	id = 177
 	name = "STATE_177"
-	manpower = 365500
-	
-	state_category = rural
-	
+	manpower = 350000
+
+	state_category = small_island
+
 	history = {
-
-		victory_points = {
-			9793 1
-		}
-
 		owner = SPR
+		add_core_of = IBR
 		add_core_of = SPR
-		add_claim_by = CAT
-
+		victory_points = {
+			7114 1
+		}
+		victory_points = {
+			9793 10
+		}
+		add_extra_state_shared_building_slots = 1
 		buildings = {
-			infrastructure = 3 #was: 6
-			air_base = 1
-			dockyard = 2
+			infrastructure = 5
+			radar_station = 3
+			air_base = 3
 			9793 = {
 				naval_base = 2
 			}
@@ -26,9 +27,6 @@ state = {
 				naval_base = 1
 			}
 		}
-		
 	}
-	
 	provinces = { 7114 9793 9845 }
-	local_supplies = 0.0 
 }

@@ -1,8 +1,11 @@
-﻿capital = 7
+capital = 7
 load_focus_tree = generic_focus
-oob = "HOL_1936"
+
+# 内战触发器
+country_event = { id = TFE_HOL_EVENT.1 days = 151 }
+
+oob = "HOL_1935"
 set_cosmetic_tag = HOL_BEL_LUX
-#set_country_flag = tfe_second_leader
 if = {
 	limit = { has_dlc = "Man the Guns" }
 		set_naval_oob = "HOL_1936_naval_mtg"
@@ -125,6 +128,8 @@ add_ideas = {
 
 
 
+
+recruit_character = TVE_HOL_LEADERS
 recruit_character = HOL_hendrikus_colijn
 recruit_character = HOL_anton_mussert
 recruit_character = HOL_lou_de_visser
@@ -167,49 +172,49 @@ if = {
 }
 
 set_party_name = {
-	ideology = communism
+	ideology = communism_small
 	name = HOL_communism_1
 	long_name = HOL_communism_1
 }
 set_party_name = {
-	ideology = Socialism
+	ideology = socialism_small
 	name = HOL_Socialism_1
 	long_name = HOL_Socialism_1
 }
 set_party_name = {
-	ideology = Liberalism
+	ideology = liberalism_small
 	name = HOL_Liberalism_1
 	long_name = HOL_Liberalism_1
 }set_party_name = {
-	ideology = Democracy
+	ideology = communism_small
 	name = HOL_Democracy_1
 	long_name = HOL_Democracy_1
 }set_party_name = {
-	ideology = Conservatism
+	ideology = Conservatism_small
 	name = HOL_Conservatism_1
 	long_name = HOL_Conservatism_1
 }set_party_name = {
-	ideology = nazism
+	ideology = nazism_small
 	name = HOL_nazism_1
 	long_name = HOL_nazism_1
 }
 set_party_name = {
-	ideology = Progressivism
+	ideology = progressivism_small
 	name = no_party_rule
 	long_name = no_party_rule
 }
 set_party_name = {
-	ideology = Authoritarianism
+	ideology = authoritarianism_small
 	name = no_party_rule
 	long_name = no_party_rule
 }
 set_party_name = {
-	ideology = tttt
+	ideology = tttt_small
 	name = no_party_rule
 	long_name = no_party_rule
 }
 set_party_name = {
-	ideology = fascism
+	ideology = fascism_small
 	name = no_party_rule
 	long_name = no_party_rule
 }
@@ -231,7 +236,6 @@ set_popularities = {
 set_convoys = 150
 set_stability = 0.75
 
-recruit_character = TVE_HOL_LEADERS
 
 ### VARIANTS ###
 # 1936 Start #

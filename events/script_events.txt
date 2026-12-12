@@ -1,4 +1,4 @@
-add_namespace = script_events
+﻿add_namespace = script_events
 add_namespace = TVE_News
 #奥匈帝国民族叛乱
 country_event = {
@@ -15,29 +15,28 @@ country_event = {
 		}
 		country_lock_all_division_template = no
 		news_event = { id = TVE_News.15 }
-		764 = {
-			set_demilitarized_zone = no
+		744 = {
 		}
 		SLO = {
-			transfer_state = 70
-			transfer_state = 71
+			transfer_state = 2211
+			transfer_state = 1762
 		}
 		YUG = {
-			transfer_state = 764
+			transfer_state = 968
 		}
 		HUN = {
 			transfer_state = 664
 			transfer_state = 73
+			transfer_state = 1292
 			transfer_state = 155
-			transfer_state = 974
-			transfer_state = 973
+			transfer_state = 155
 			transfer_state = 43
 			transfer_state = 154
 			transfer_state = 45
 		}
 		SLV = {
+			transfer_state = 770
 			transfer_state = 102
-			transfer_state = 853
 		}
 		declare_war_on = {
 			target = HUN
@@ -816,8 +815,8 @@ country_event = {
 		}
 		news_event = { id = TVE_News.8 }
 		MLY = {
-			transfer_state = 1044
-			transfer_state = 1046
+			transfer_state = 805
+			transfer_state = 808
 			every_state = {
 				limit = {
 					is_core_of = MAL
@@ -826,7 +825,7 @@ country_event = {
 			}
 		}
 		SIA = {
-			transfer_state = 1045
+			transfer_state = 803
 		}
 		MAL = {
 			declare_war_on = {
@@ -871,9 +870,8 @@ country_event = {
 		news_event = { id = TVE_News.9 }
 		TUR = {
 			transfer_state = 342
-			transfer_state = 345
+			transfer_state = 344
 			183 = {
-				set_demilitarized_zone = yes
 			}
 			add_named_threat = {
 				threat = 3
@@ -919,13 +917,10 @@ country_event = {
 			limit = {
 				is_owned_by = RAJ
 			}
-			set_demilitarized_zone = yes
 			add_core_of = RAJ
-			439 = {
-				set_demilitarized_zone = no
+			437 = {
 			}
-			992 = {
-				set_demilitarized_zone = no
+			970 = {
 				remove_core_of = RAJ
 			}
 		}
@@ -953,67 +948,66 @@ country_event = {
 			limit = {
 				is_owned_by = RAJ
 			}
-			set_demilitarized_zone = no
 		}
 		add_named_threat = {
 			threat = 10.000
 			name = ENG_CIVIL_WAR
 		}
 		AFG = {
-			transfer_state = 988
-			transfer_state = 987
+			transfer_state = 1533
 			transfer_state = 442
+			transfer_state = 1896
 		}
-		442 = {
+		440 = {
 			add_core_of = AFG
 		}
-		987 = {
+		965 = {
 			add_core_of = AFG
 		}
-		988 = {
+		966 = {
 			add_core_of = AFG
 		}
 		KAS = {
 			transfer_state = 441
-			transfer_state = 787
+			transfer_state = 236
 		}
 		KHL = {
-			transfer_state = 440
-			transfer_state = 445
-			transfer_state = 986
+			transfer_state = 433
+			transfer_state = 929
+			transfer_state = 1444
 		}
 		SIN = {
-			transfer_state = 443
+			transfer_state = 749
 		}
 		BLC = {
 			transfer_state = 444
-			transfer_state = 1012
+			transfer_state = 1534
 		}
 		RAS = {
-			transfer_state = 982
+			transfer_state = 967
 		}
 		MYS = {
-			transfer_state = 425
+			transfer_state = 438
 		}
 		HYD = {
 			transfer_state = 427
 		}
 		SKK = {
-			transfer_state = 985
+			transfer_state = 1341
 		}
 		RJP = {
-			transfer_state = 433
-			transfer_state = 989
+			transfer_state = 1920
+			transfer_state = 1478
 		}
 		TGB = {
-			transfer_state = 428
-			transfer_state = 429
+			transfer_state = 1314
+			transfer_state = 894
 			country_event = {
 				id = script_events.13
 			}
 		}
 		FIR = {
-			transfer_state = 439
+			transfer_state = 980
 			every_state = {
 				limit = {
 					is_core_of = RAJ
@@ -1042,9 +1036,9 @@ country_event = {
 			set_politics = { ruling_party = fascism elections_allowed = no }
 		}
 		BOG = {
-			transfer_state = 423
+			transfer_state = 932
 			transfer_state = 424
-			transfer_state = 983
+			transfer_state = 931
 			set_autonomy = {
 				target = MYS
 				autonomy_state = autonomy_dominion
@@ -1089,17 +1083,6 @@ country_event = {
 			threat = 5
 			name = ENG_CIVIL_WAR
 		}
-		684 = { set_demilitarized_zone = yes }
-		633 = { set_demilitarized_zone = yes }
-		630 = { set_demilitarized_zone = yes }
-		631 = { set_demilitarized_zone = yes }
-		629 = { set_demilitarized_zone = yes }
-		727 = { set_demilitarized_zone = yes }
-		639 = { set_demilitarized_zone = yes }
-		725 = { set_demilitarized_zone = yes }
-		642 = { set_demilitarized_zone = yes }
-		643 = { set_demilitarized_zone = yes }
-		636 = { set_demilitarized_zone = yes }
 		BOG = {
 			add_timed_idea = {
 				idea = FengSuoLand
@@ -1130,26 +1113,26 @@ country_event = {
 			name = ENG_CIVIL_WAR
 		}
 		ANA = {
-			transfer_state = 883
-			transfer_state = 886
-			transfer_state = 767
-			transfer_state = 551
-			transfer_state = 887
-			transfer_state = 549
-			transfer_state = 885
-			transfer_state = 884
+			transfer_state = 1121
+			transfer_state = 1135
+			transfer_state = 1127
+			transfer_state = 1122
+			transfer_state = 1128
+			transfer_state = 1130
+			transfer_state = 1131
+			transfer_state = 1129
 			transfer_state = 548
 			transfer_state = 559
 			transfer_state = 269
-			transfer_state = 547
-			transfer_state = 844
-			transfer_state = 903
-			transfer_state = 904
-			transfer_state = 905
+			transfer_state = 1095
+			transfer_state = 1094
+			transfer_state = 1094
+			transfer_state = 1096
+			transfer_state = 1093
 			transfer_state = 546
-			transfer_state = 900
-			transfer_state = 901
-			transfer_state = 902
+			transfer_state = 1197
+			transfer_state = 1199
+			transfer_state = 1189
 			set_cosmetic_tag = anarchy_color
 		}
 		EGY = {
@@ -1195,7 +1178,7 @@ country_event = {
 				autonomous_state = autonomy_dominion
 				freedom_level = 0.75
 			}
-			transfer_state = 1043
+			transfer_state = 751
 		}
 		if = {
 			limit = {
@@ -1206,7 +1189,7 @@ country_event = {
 				autonomous_state = autonomy_dominion
 				freedom_level = 0.75
 			}
-			transfer_state = 1043
+			transfer_state = 751
 		}
 		if = {
 			limit = {
@@ -1229,7 +1212,7 @@ country_event = {
 				type = annex_everything
 			}
 			NIR = {
-				transfer_state = 119
+				transfer_state = 1315
 			}
 			set_autonomy = {
 				target = NIR
@@ -1409,7 +1392,7 @@ country_event = {
 			base = 100
 		}
 		FPH = {
-			transfer_state = 623
+			transfer_state = 1456
 			every_state = {
 				limit = {
 					is_core_of = PHI

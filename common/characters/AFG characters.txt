@@ -1,0 +1,17 @@
+characters={
+	#领导人
+	#哈比布拉汗·巴拉克扎伊
+	AFG_Habibullah_Khan = {
+		name = AFG_Habibullah_Khan
+		portraits = {
+			civilian = {
+				large = GFX_AFG_Habibullah_Khan_large
+			}
+		}
+		country_leader = {
+			desc = AFG_Habibullah_Khan_desc
+			ideology = tttt_small
+			traits = {  }
+		}
+	}
+}

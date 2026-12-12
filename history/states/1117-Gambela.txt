@@ -1,0 +1,25 @@
+state = {
+	id = 1117
+	name = "STATE_1117"
+
+	history = {
+		owner = ETH
+		add_core_of = IEA
+		add_core_of = ETH
+		add_core_of = GBA
+		victory_points = {
+			7912 3
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		7912 15568 17906
+	}
+	manpower = 67863
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

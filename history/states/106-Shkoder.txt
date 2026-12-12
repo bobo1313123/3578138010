@@ -1,0 +1,31 @@
+state = {
+	id = 106
+	name = "STATE_106"
+	resources = {
+		chromium = 6.000
+	}
+
+	history = {
+		owner = ALB
+		add_core_of = ALB
+		add_core_of = KOS
+		add_core_of = SER
+		victory_points = {
+			11762 1
+		}
+		victory_points = {
+			14673 4
+		}
+		buildings = {
+			infrastructure = 4
+		}
+	}
+
+	provinces = {
+		9780 11762 14673 14674 14675 16200 18159
+	}
+manpower = 209808
+	buildings_max_level_factor = 1.000
+	state_category = rural
+	local_supplies = 0.000
+}

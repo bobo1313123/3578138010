@@ -1,0 +1,36 @@
+state = {
+	id = 93
+	name = "STATE_93"
+
+	manpower = 2800000
+	state_category = rural
+
+	history = {
+		owner = PUK
+		add_core_of = PUK
+		add_core_of = UKR
+		add_claim_by = NRO
+		victory_points = {
+			422 1
+		}
+		victory_points = {
+			474 5
+		}
+		victory_points = {
+			6435 3
+		}
+		victory_points = {
+			11543 1
+		}
+		add_extra_state_shared_building_slots = 1
+
+		buildings = {
+			infrastructure = 4
+	industrial_complex = 1
+		}
+	}
+
+	provinces = {
+		422 474 513 572 6435 6520 6557 11543 18221 18242
+	}
+}

@@ -1,0 +1,28 @@
+state = {
+	id = 2273
+	name = "STATE_2273"
+
+	history = {
+		owner = INS
+		add_core_of = INS
+		victory_points = {
+			19355 10
+		}
+		buildings = {
+			infrastructure = 4
+			air_base = 1
+			dockyard = 1
+			19355 = {
+				naval_base = 3
+			}
+		}
+	}
+
+	provinces = {
+		19355 19302 10194
+	}
+	manpower = 400915
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

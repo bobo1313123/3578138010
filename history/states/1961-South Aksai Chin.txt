@@ -1,0 +1,19 @@
+state = {
+	id = 1961
+	name = "STATE_1961"
+	history = {
+		owner = TIB
+		add_core_of = TIB
+		buildings = {
+			infrastructure = 1
+		}
+			add_claim_by = CHI
+}
+	provinces = {
+		5042 16157 18878
+	}
+	manpower = 695
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+	local_supplies = 0.000
+}

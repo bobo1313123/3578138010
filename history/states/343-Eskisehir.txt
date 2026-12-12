@@ -1,0 +1,41 @@
+state = {
+	id = 343
+	name = "STATE_343"
+manpower = 754628
+	resources = {
+		chromium = 50
+	}
+
+	state_category = town
+
+	history = {
+		owner = TUR
+		add_core_of = TUR
+		victory_points = {
+			856 1
+		}
+		victory_points = {
+			3951 15
+		}
+		victory_points = {
+			6877 2
+		}
+		victory_points = {
+			6945 3
+		}
+		victory_points = {
+			9878 4
+		}
+		victory_points = {
+			11831 4
+		}
+		buildings = {
+			infrastructure = 4
+			air_base = 1
+		}
+	}
+
+	provinces = {
+		856 981 3856 3983 6877 6945 9878 11796 11831 11907 3951 909 6808 3907
+	}
+}

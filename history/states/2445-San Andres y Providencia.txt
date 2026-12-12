@@ -1,0 +1,25 @@
+state = {
+	id = 2445
+	name = "STATE_2445"
+	manpower = 11796
+	state_category = tiny_island
+
+	history = {
+	owner = SPR
+	add_core_of = SPR
+		add_claim_by = COL
+		buildings = {
+			infrastructure = 3
+			2582 = {
+				naval_base = 2
+			}
+		}
+		victory_points = {
+			2582 1
+		}
+	}
+
+	provinces = {
+		2582
+	}
+}

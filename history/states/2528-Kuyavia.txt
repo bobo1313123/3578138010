@@ -1,0 +1,26 @@
+state = {
+	id = 2528
+	name = "STATE_2528"
+
+	history = {
+		owner = POL
+		add_core_of = POL
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+		}
+		victory_points = {
+			9546 7
+			6401 5
+			3230 5
+		}
+	}
+
+	provinces = {
+		493 548 584 3230 6401 9439 9508 9546 11428 11515
+	}
+	manpower = 379086
+	buildings_max_level_factor = 1.000
+	state_category = city
+	local_supplies = 0.000
+}

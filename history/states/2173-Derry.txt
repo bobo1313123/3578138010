@@ -1,0 +1,26 @@
+state = {
+	id = 2173
+	name = "STATE_2173"
+
+	history = {
+		owner = IRE
+		add_core_of = ULS
+		add_core_of = IRE
+		add_core_of = FRL
+		add_core_of = NIR
+		victory_points = {
+			276 5
+		}
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces = {
+		276
+	}
+manpower = 165451
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

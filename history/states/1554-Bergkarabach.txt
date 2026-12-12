@@ -1,0 +1,25 @@
+state = {
+	id = 1554
+	name = "STATE_1554"
+
+	history = {
+		owner = RCA
+		add_core_of = CAU
+		add_core_of = RCA
+		add_core_of = AZR
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			18342 2
+		}
+	}
+
+	provinces = {
+		1467 9715 18342
+	}
+manpower = 146151
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

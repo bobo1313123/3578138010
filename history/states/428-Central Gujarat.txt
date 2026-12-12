@@ -1,0 +1,35 @@
+state = {
+	id = 428
+	name = "STATE_428"
+
+	history = {
+		owner = WIS
+		add_core_of = IND
+		add_core_of = WIS
+		add_extra_state_shared_building_slots = 3
+		victory_points = {
+			7165 4
+		}
+		victory_points = {
+			9975 30
+		}
+		victory_points = {
+			11952 15
+		}
+		victory_points = {
+			18990 4
+		}
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 3
+		}
+	}
+
+	provinces = {
+		7165 9975 11952 12092 16068 16069 16070 18990
+	}
+	manpower = 5462602
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

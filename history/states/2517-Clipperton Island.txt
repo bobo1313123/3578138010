@@ -1,0 +1,18 @@
+state = {
+	id = 2517
+	name = "STATE_2517"
+	manpower = 0
+	state_category = wasteland
+
+	history = {
+		owner = MEX
+		add_core_of = MEX
+		buildings = {
+			infrastructure = 0
+		}
+	}
+
+	provinces = {
+		19995
+	}
+}

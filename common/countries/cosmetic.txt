@@ -1,197 +1,226 @@
 #汤化龙的土黄民国
 ROC_TangsDemo = {
-	color = rgb { 200 150 45 }
-	color_ui = rgb { 200 150 45 }
+	color = rgb { 153 128 72 }
+	color_ui = rgb { 139 116 65 }
 }
 #墨索里尼的民族共和国
 LBV_Mussolini_first = {
-	color = rgb { 126 24 42 }
-	color_ui = rgb { 126 24 42 }
+	color = rgb { 135 117 95 }
+	color_ui = rgb { 123 106 86 }
+}
+#开局纽芬兰
+NFL_England_guardian = {
+	color = rgb { 170 91 99 }
+	color_ui = rgb { 156 81 89 }
+}
+#奥斯曼海德拉巴
+HYD_Osman = {
+	color = rgb { 132 157 149 }
+	color_ui = rgb { 117 145 136 }
+}
+#斯拉沃尼亚形态
+CRO_Slavonija = {
+	color = rgb { 171 165 153 }
+	color_ui = rgb { 158 151 137 }
+}
+#撒丁西班牙驻军
+SPM_Garrison_tag = {
+	color = rgb { 206 134 97 }
+	color_ui = rgb { 209 135 97 }
+}
+#叙利亚王国
+SYR_Kingdom = {
+	color = rgb { 110 124 164 }
+	color_ui = rgb { 96 111 153 }
+}
+#约旦哈希姆王国
+JOR_Hashim = {
+	color = rgb { 118 135 172 }
+	color_ui = rgb { 102 121 162 }
+}
+#第聂伯东岸军区
+NRO_RUS_Puppet = {
+	color = rgb { 91 122 96 }
+	color_ui = rgb { 83 111 87 }
+}
+#尼日尔南岸联邦
+NGA_South_niger = {
+	color = rgb { 180 145 110 }
+	color_ui = rgb { 171 132 93 }
 }
 
 bo_luo_di_sea = {
-	color = rgb { 138 155 116 }
-	color_ui = rgb { 138 155 116 }
+	color = rgb { 159 173 141 }
+	color_ui = rgb { 145 161 124 }
 }
 HUN_EMPIRE_neutrality_TVE = {
-	color = rgb { 209 199 199 }
-	color_ui = rgb { 209 199 199 }
-}
-RKR_UKR_IND = {
-	color = rgb { 191 253 0 }
-	color_ui = rgb { 209 199 199 }
+	color = rgb { 171 165 153 }
+	color_ui = rgb { 158 151 137 }
 }
 CZE_AUS_EMPIRE = {
-	color = rgb { 209 199 199 }
-	color_ui = rgb { 209 199 199 }
+	color = rgb { 171 165 153 }
+	color_ui = rgb { 158 151 137 }
 }
 HUN_INDE_TVE = {
-	color = rgb { 100 188 0 }
-	color_ui = rgb { 100 188 0 }
+	color = rgb { 116 217 0 }
+	color_ui = rgb { 105 197 0 }
 }
 SIL_POL = {
-	color = rgb { 165 87 146 }
-	color_ui = rgb { 165 87 146 }
+	color = rgb { 179 111 163 }
+	color_ui = rgb { 170 94 152 }
 }
 SHL_RED ={
-	color = rgb { 255 46 0 }
-	color_ui = rgb { 255 46 0 }
+	color = rgb { 255 78 40 }
+	color_ui = rgb { 255 56 13 }
 }
 AUS_POPCOLOR = {
-	color = rgb { 117 117 117 }
-	color_ui = rgb { 117 117 117 }
+	color = rgb { 151 148 150 }
+	color_ui = rgb { 138 134 136 }
 }
 DEN_POPCOLOR = {
-	color = rgb { 153 116 93 }
-	color_ui = rgb { 199 151 121 }
+	color = rgb { 170 136 114 }
+	color_ui = rgb { 204 160 132 }
 }
 AUS_DEC_COLOR ={
-	color = rgb { 117 117 117 }
-	color_ui = rgb { 117 117 117 }
+	color = rgb { 135 135 135 }
+	color_ui = rgb { 123 123 123 }
 }
 TRA_ROM_ANT = {
-	color = rgb { 215 196 72 }
-	color_ui = rgb { 255 255 120 }
+	color = rgb { 174 167 118 }
+	color_ui = rgb { 164 156 101 }
 }
 ROC = {
-	color = rgb { 55 64 130 }
-	color_ui = rgb { 55 64 130 }
+	color = rgb { 93 101 171 }
+	color_ui = rgb { 96 104 174 }
 }
 ENG_NEW_color = {
-	color = rgb { 157 43 45 }
-	color_ui = rgb { 255 73 121 }
+	color = rgb { 155 81 82 }
+	color_ui = rgb { 141 74 75 }
 }
 TUR_Authoritarianism = {
-	color = rgb { 117 0 5 }
-	color_ui = rgb { 79 0 3 }
+	color = rgb { 131 78 81 }
+	color_ui = rgb { 119 71 74 }
 }
 BOG_color = {
-	color = rgb { 157 43 45 }
-	color_ui = rgb { 80  165  10 }
-}
-ITALY_color = {
-	color = rgb { 0 102 0 }
-	color_ui = rgb { 0 102 0 }
-}
-ITALY_color_TTS = {
-	color = rgb { 0 102 0 }
-	color_ui = rgb { 0 102 0 }
-}
-FNA_color = {
-	color = rgb { 47 74 163 }
-	color_ui = rgb { 47 74 163 }
+	color = rgb { 136 108 85 }
+	color_ui = rgb { 124 98 77 }
 }
 FNA_MOR_color = {
-	color = rgb { 47 74 163 }
-	color_ui = rgb { 47 74 163 }
+	color = rgb { 83 97 173 }
+	color_ui = rgb { 85 101 178 }
 }
 FNA_TUN_color = {
-	color = rgb { 47 74 163 }
-	color_ui = rgb { 47 74 163 }
+	color = rgb { 108 120 160 }
+	color_ui = rgb { 96 108 148 }
 }
 FREE_RAJ_COLOR = {
-	color = rgb { 204 102 0 }
-	color_ui = rgb { 47 74 163 }
+	color = rgb { 168 128 93 }
+	color_ui = rgb { 154 116 83 }
 }
 SCO_color = {
-	color = rgb { 102 178 255 }
-	color_ui = rgb { 102  178  255 }
+	color = rgb { 144 182 209 }
+	color_ui = rgb { 141 182 211 }
 }
 WLS_color = {
-	color = rgb { 76 153 0 }
-	color_ui = rgb { 76  153  0 }
+	color = rgb { 108 172 87 }
+	color_ui = rgb { 110 177 89 }
 }
 BSR_color = {
-	color = rgb { 97 2 89 }
-	color_ui = rgb { 97  2  89 }
+	color = rgb { 111 61 122 }
+	color_ui = rgb { 121 63 134 }
 }
 BRC_color = {
-	color = rgb { 187 10 64 }
-	color_ui = rgb { 187  10  64 }
+	color = rgb { 191 70 96 }
+	color_ui = rgb { 196 73 99 }
 }
 anarchy_color = {
 	color = rgb { 0 0 0 }
 	color_ui = rgb { 0 0 0 }
 }
 ENG_IRE = {
-	color = rgb { 157 43 45 }
-	color_ui = rgb { 80  165  10 }
+	color = rgb { 191 74 76 }
+	color_ui = rgb { 195 77 79 }
 }
 PAP_color = {
-	color = rgb { 67 127 63 }
-	color_ui = rgb { 80  165  10 }
+	color = rgb { 90 143 92 }
+	color_ui = rgb { 92 151 94 }
 }
 AUS_COLOR = {
-	color = rgb { 255 255 255 }
-	color_ui = rgb { 255 255 255 }
+	color = rgb { 196 196 196 }
+	color_ui = rgb { 178 178 178 }
 }
 KAZ_color = {
-	color = rgb { 14 115 229 }
-	color_ui = rgb { 14 115 229 }
-}
-
-AUS_CRO = {
-	color = rgb { 209 199 199 }
-	color_ui = rgb { 209 199 199 }
+	color = rgb { 86 124 166 }
+	color_ui = rgb { 78 113 151 }
 }
 
 YUG_BOS = {
-	color = rgb { 0 205 116 }
-	color_ui = rgb { 13 217 200 }
+	color = rgb { 94 143 119 }
+	color_ui = rgb { 85 130 108 }
 }
 SPR_puppet_CUB = {
-	color = rgb { 213 164 15 }
-	color_ui = rgb { 213 164 15 }
+	color = rgb { 174 154 96 }
+	color_ui = rgb { 162 142 83 }
 }
 SPR_puppet_DOM = {
-	color = rgb { 213 164 15 }
-	color_ui = rgb { 213 164 15 }
+	color = rgb { 168 151 95 }
+	color_ui = rgb { 155 138 84 }
 }
 SPR_puppet_EQG = {
-	color = rgb { 213 164 15 }
-	color_ui = rgb { 213 164 15 }
+	color = rgb { 182 166 115 }
+	color_ui = rgb { 173 155 97 }
 }
 SPR_puppet_MOR = {
-	color = rgb { 213 164 15 }
-	color_ui = rgb { 213 164 15 }
+	color = rgb { 160 141 87 }
+	color_ui = rgb { 145 128 79 }
 }
 SPR_puppet_VEN = {
-	color = rgb { 213 164 15 }
-	color_ui = rgb { 213 164 15 }
+	color = rgb { 180 163 121 }
+	color_ui = rgb { 170 151 103 }
 }
 SPR_puppet_PHI = {
-	color = rgb { 213 164 15 }
-	color_ui = rgb { 213 164 15 }
+	color = rgb { 175 159 116 }
+	color_ui = rgb { 165 147 99 }
 }
 POR_puppet_MZB = {
-	color = rgb { 39 116 70 }
-	color_ui = rgb { 51 151 91 }
+	color = rgb { 95 125 102 }
+	color_ui = rgb { 86 114 93 }
 }
 ARG_puppet_PAR = {
-	color = rgb { 50 64 90 }
-	color_ui = rgb { 189 204 255 }
+	color = rgb { 98 107 124 }
+	color_ui = rgb { 89 97 113 }
 }
 COL_CCW = {
-	color = rgb { 109 20 2 }
-	color_ui = rgb { 255 243 118 }
+	color = rgb { 125 23 2 }
+	color_ui = rgb { 255 242 102 }
 }
 ECU_CCW = {
-	color = rgb { 211 211 46 }
-	color_ui = rgb { 255 190 127 }
+	color = rgb { 218 218 79 }
+	color_ui = rgb { 255 177 102 }
 }
 WLA_CCW = {
-	color = rgb { 204 0 51 }
-	color_ui = rgb { 255 190 127 }
+	color = rgb { 156 108 113 }
+	color_ui = rgb { 143 97 101 }
 }
 RIG_CCW = {
-	color = rgb { 184 134 11 }
-	color_ui = rgb { 255 190 127 }
+	color = rgb { 165 143 87 }
+	color_ui = rgb { 150 130 79 }
 }
 MAY_CCW = {
-	color = rgb { 81 81 81 }
-	color_ui = rgb { 255 190 127 }
+	color = rgb { 103 103 103 }
+	color_ui = rgb { 94 94 94 }
 }
 MIS_CCW = {
-	color = rgb { 6 54 98 }
-	color_ui = rgb { 255 190 127 }
+	color = rgb { 79 99 122 }
+	color_ui = rgb { 72 90 111 }
+}
+
+# 尼德兰王国（内战复辟后）
+HOL_KINGDOM = {
+	color = rgb { 213 160 108 }
+	color_ui = rgb { 206 145 85 }
+}
+ARG_puppet_URG = {
+	color = rgb { 113 117 128 }
+	color_ui = rgb { 103 106 116 }
 }

@@ -1,54 +1,141 @@
-
-state={
-	id=378
-	name="STATE_378"
-	manpower = 3877248
-	
-	state_category = metropolis
-	
-	resources={
-		oil=180 # was: 350
-		aluminium=8 # was: 14
+state = {
+	id = 378
+	name = "STATE_378"
+	resources = {
+		oil = 100.000
+		aluminium = 10.000
 	}
 
-	history={
+	history = {
 		owner = SCF
+		add_core_of = USA
+		add_core_of = SCF
 		buildings = {
-			infrastructure = 3 #was: 6
-			arms_factory = 2
-			industrial_complex = 6
-			dockyard = 2
+			industrial_complex = 14
+			arms_factory = 3
+			infrastructure = 5
+			dockyard = 3
 			air_base = 10
-			1562 = {
-				naval_base = 10
+			radar_station = 5
+			610 = {
+				naval_base = 2
+			}
+			3678 = {
+				naval_base = 1
 			}
 			9671 = {
-				naval_base = 4
+				naval_base = 1
 			}
 			9814 = {
 				naval_base = 5
 			}
-			610 = {
-				naval_base = 1
+			1562 = {
+				naval_base = 10
 			}
 		}
-		add_core_of = USA
 		victory_points = {
-			9671 25
+			610 1
 		}
 		victory_points = {
-			9713 1 
+			677 3
 		}
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 7
-			}
+		victory_points = {
+			823 1
+		}
+		victory_points = {
+			941 5
+		}
+		victory_points = {
+			986 1
+		}
+		victory_points = {
+			1562 25
+		}
+		victory_points = {
+			3588 3
+		}
+		victory_points = {
+			3677 1
+		}
+		victory_points = {
+			3678 5
+		}
+		victory_points = {
+			3840 1
+		}
+		victory_points = {
+			4518 10
+		}
+		victory_points = {
+			6681 3
+		}
+		victory_points = {
+			6694 3
+		}
+		victory_points = {
+			6699 5
+		}
+		victory_points = {
+			6876 1
+		}
+		victory_points = {
+			6881 1
+		}
+		victory_points = {
+			7517 2
+		}
+		victory_points = {
+			7986 1
+		}
+		victory_points = {
+			9637 1
+		}
+		victory_points = {
+			9671 30
+		}
+		victory_points = {
+			9697 1
+		}
+		victory_points = {
+			9713 55
+		}
+		victory_points = {
+			9814 50
+		}
+		victory_points = {
+			9855 1
+		}
+		victory_points = {
+			9911 1
+		}
+		victory_points = {
+			10387 3
+		}
+		victory_points = {
+			10483 3
+		}
+		victory_points = {
+			11658 1
+		}
+		victory_points = {
+			11757 5
+		}
+		victory_points = {
+			11795 3
+		}
+		victory_points = {
+			11859 3
+		}
+		victory_points = {
+			14635 20
 		}
 	}
 
-	provinces={
-		610 677 710 766 768 781 1432 1601 3588 3644 3677 3678 3840 4331 4518 6482 6665 6681 6694 6699 6745 6757 6772 6861 6876 7667 9637 9671 9697 9713 9730 10159 11763 11658 11698
+	provinces = {
+		610 677 710 766 768 781 823 941 986 1432 1562 1601 1651 3588 3644 3677 3678 3784 3840 4331 4518 4657 4727 6482 6665 6681 6694 6699 6745 6757 6772 6861 6876 6881 7517 7667 7986 9637 9671 9697 9713 9730 9814 9855 9911 10159 10387 10483 11658 11698 11757 11763 11795 11859 11876 12303 12374 14635 17308
 	}
-
-	local_supplies=0.0 
+	manpower = 6292319
+	buildings_max_level_factor = 1.000
+	state_category = metropolis
+	local_supplies = 0.000
 }

@@ -1,0 +1,29 @@
+state = {
+	id = 1158
+	name = "STATE_1158"
+	resources = {
+	}
+
+	history = {
+		owner = FWA
+		add_core_of = IBR
+		add_core_of = FWA
+		add_core_of = MRT
+		add_claim_by = MOR
+		victory_points = {
+			14296 1
+		}
+		buildings = {
+			infrastructure = 1
+			radar_station = 1
+		}
+	}
+
+	provinces = {
+		14275 14282 14289 14290 14296 18017
+	}
+	manpower = 14831
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+	local_supplies = 0.000
+}

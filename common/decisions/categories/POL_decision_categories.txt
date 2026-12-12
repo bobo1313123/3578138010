@@ -59,7 +59,7 @@ POL_peasant_strike_category = {
 POL_organize_the_peasants_strike = {
 
 	on_map_area = {
-		state = 92
+		state = 1384
 		name = POL_expand_the_strike_name
 		zoom = 250
 	}
@@ -355,7 +355,7 @@ POL_promote_falangism_decisions = {
 	}
 
 	on_map_area = {
-		state = 318
+		state = 1728
 		name = POL_promote_falangism_caribbean
 		zoom = 500
 	}

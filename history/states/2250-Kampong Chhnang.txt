@@ -1,0 +1,28 @@
+state = {
+	id = 2250
+	name = "STATE_2250"
+
+	resources = {
+		rubber = 4
+	}
+
+	history = {
+		owner = VIN
+		add_core_of = VIN
+		add_core_of = CAM
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			19102 1
+		}
+	}
+
+	provinces = {
+		19099 19102 10289
+	}
+	manpower = 265960
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

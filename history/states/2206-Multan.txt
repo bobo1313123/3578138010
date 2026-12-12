@@ -1,0 +1,30 @@
+state = {
+	id = 2206
+	name = "STATE_2206"
+	resources = {
+	}
+
+	history = {
+		owner = KHL
+		add_core_of = IND
+		add_core_of = KHL
+		add_core_of = PAK
+		buildings = {
+			infrastructure = 4
+		}
+		victory_points = {
+			8007 2
+		}
+		victory_points = {
+			16026 20
+		}
+	}
+
+	provinces = {
+		16026 8007 18917
+	}
+	manpower = 1915945
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+	local_supplies = 0.000
+}

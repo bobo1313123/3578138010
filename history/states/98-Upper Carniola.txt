@@ -1,0 +1,30 @@
+state = {
+	id = 98
+	name = "STATE_98"
+
+	history = {
+		owner = AUS
+		add_core_of = GER
+		add_core_of = AUS
+		victory_points = {
+			9596 3
+		}
+		buildings = {
+			infrastructure = 4
+			3631 = {
+				bunker = 4
+			}
+			9596 = {
+				bunker = 5
+			}
+		}
+	}
+
+	provinces = {
+		3631 9596
+	}
+	manpower = 178938
+	buildings_max_level_factor = 1.000
+	state_category = rural
+	local_supplies = 0.000
+}

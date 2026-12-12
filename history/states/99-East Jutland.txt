@@ -1,0 +1,37 @@
+state = {
+	id = 99
+	name = "STATE_99"
+	resources = {
+		aluminium = 10.000
+	}
+
+	history = {
+		owner = DEN
+		add_core_of = DEN
+		victory_points = {
+			3277 4
+		}
+		victory_points = {
+			4030 4
+		}
+		victory_points = {
+			6364 10
+		}
+		buildings = {
+			infrastructure = 5
+			dockyard = 1
+			6364 = {
+				naval_base = 3
+			}
+	industrial_complex = 2
+		}
+	}
+
+	provinces = {
+		3277 6364 4030
+	}
+	manpower = 755256
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

@@ -1,4 +1,11 @@
-﻿capital = 329
+capital = 329
+
+CHI = {
+	set_autonomy = {
+		target = TAN
+		autonomy_state = Governorate
+	}
+}
 
 oob = "TAN_1936"
 
@@ -58,8 +65,6 @@ add_ideas = {
 		infantry_weapons = 1
 
 		#doctrines
-		grand_battle_plan = 1
-		trench_warfare = 1
 
 		#electronics
 		electronic_mechanical_engineering = 1

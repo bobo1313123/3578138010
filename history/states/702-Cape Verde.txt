@@ -1,31 +1,28 @@
-state = {
+state = { #Population Done
 	id = 702
 	name = "STATE_702"
-	manpower = 150600
-	
-	state_category = small_island
+	manpower = 188709
 
-	history = { 
+	state_category = tiny_island
 
+	history = {
 		owner = POR
+		add_core_of = IBR
+		add_core_of = POR
 		add_core_of = CBV
-
 		victory_points = {
-			13014 1 # Praia
+			13014 5
 		}
-
 		buildings = {
 			infrastructure = 2
-			13014 ={
+			air_base = 1
+			13014 = {
 				naval_base = 1
 			}
 		}
-
 	}
 
 	provinces = {
-		13014 
+		13014
 	}
-
-	local_supplies = 0.0 
 }

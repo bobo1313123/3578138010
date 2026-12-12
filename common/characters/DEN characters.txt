@@ -1,0 +1,22 @@
+characters={
+	#领导人
+	#亚历山德琳
+	DEN_Alexandrine = {
+		name= DEN_Alexandrine
+		portraits={
+			civilian={
+				large=GFX_DEN_Alexandrine_large
+			}
+		}
+		country_leader={
+			desc = DEN_Alexandrine_desc
+			ideology = Conservatism_small
+			traits= {  }
+		}
+		country_leader={
+			desc = DEN_Alexandrine_desc
+			ideology = authoritarianism_small
+			traits= {  }
+		}
+	}
+}

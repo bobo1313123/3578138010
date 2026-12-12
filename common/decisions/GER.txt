@@ -563,7 +563,7 @@ GER_operational_planning_category = {
 						#type = armor
 					}
 					divisions_in_state = {
-						state = 977
+						state = 35
 						size > 5
 						#type = armor
 					}
@@ -573,7 +573,7 @@ GER_operational_planning_category = {
 						#type = armor
 					}
 					divisions_in_state = {
-						state = 980
+						state = 34
 						size > 5
 						#type = armor
 					}
@@ -1566,15 +1566,12 @@ GER_fortify_the_vaterland_cat = {
 		available = {
 			51 = { #Rineland
 				is_fully_controlled_by = ROOT
-				is_demilitarized_zone = no
 			}
 			42 = { #Moselland
 				is_fully_controlled_by = ROOT
-				is_demilitarized_zone = no
 			}
 			978 = { #Baden
 				is_fully_controlled_by = ROOT
-				is_demilitarized_zone = no
 			}
 			NOT = { has_country_flag = GER_constructing_forts_flag }
 		}
@@ -1598,7 +1595,7 @@ GER_fortify_the_vaterland_cat = {
 			NOT = { 
 				has_full_control_of_state = 51 #Rineland
 				has_full_control_of_state = 42 #Moselland
-				has_full_control_of_state = 978 #Baden
+				has_full_control_of_state = 956 #Baden
 			}
 		}
 
@@ -1860,15 +1857,15 @@ GER_fortify_the_vaterland_cat = {
 						state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
 						bunker < 10
 						OR = { #From the Baltic to Azov
-							state = 813 #Virumaa
-							state = 209 #Pskov
-							state = 210 #Nevel
+							state = 1396 #Virumaa
+							state = 2452 #Pskov
+							state = 207 #Nevel
 							state = 207 #Vitebsk
-							state = 206 #Minsk
+							state = 1404 #Minsk
 							state = 204 #Bobruysk
-							state = 194 #Mozyr
+							state = 1429 #Mozyr
 							state = 202 #Kyiv
-							state = 203 #Cherkasy
+							state = 202 #Cherkasy
 							state = 226 #Dnipropetrovsk
 							state = 200 #Zaporozhe
 						}
@@ -1894,7 +1891,7 @@ GER_fortify_the_vaterland_cat = {
 						add_building_construction = {
 							type = bunker
 							level = 2
-							province = 4640
+							province = 9120
 							instant_build = yes
 						}
 					}
@@ -1908,18 +1905,18 @@ GER_fortify_the_vaterland_cat = {
 				}
 				hidden_effect = {
 					209 = {
-						add_building_construction = {
-							type = bunker
-							level = 1
-							province = 415
-							instant_build = yes
-						}
 						add_building_construction = {
 							type = bunker
 							level = 1
 							province = 3310
 							instant_build = yes
 						}
+						add_building_construction = {
+							type = bunker
+							level = 1
+							province = 1181
+							instant_build = yes
+						}
 					}
 				}
 			}
@@ -1934,19 +1931,19 @@ GER_fortify_the_vaterland_cat = {
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 3333
+							province = 9357
 							instant_build = yes
 						}
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 11259
+							province = 6249
 							instant_build = yes
 						}
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 9386
+							province = 9323
 							instant_build = yes
 						}
 					}
@@ -1963,19 +1960,13 @@ GER_fortify_the_vaterland_cat = {
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 323
-							instant_build = yes
-						}
-						add_building_construction = {
-							type = bunker
-							level = 2
 							province = 11241
 							instant_build = yes
 						}
 						add_building_construction = {
 							type = bunker
-							level = 1
-							province = 11220
+							level = 2
+							province = 14572
 							instant_build = yes
 						}
 						add_building_construction = {
@@ -1984,6 +1975,12 @@ GER_fortify_the_vaterland_cat = {
 							province = 3331
 							instant_build = yes
 						}
+						add_building_construction = {
+							type = bunker
+							level = 1
+							province = 342
+							instant_build = yes
+						}
 					}
 				}
 			}
@@ -1998,13 +1995,13 @@ GER_fortify_the_vaterland_cat = {
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 9289
+							province = 342
 							instant_build = yes
 						}
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 3378
+							province = 331
 							instant_build = yes
 						}
 					}
@@ -2021,7 +2018,7 @@ GER_fortify_the_vaterland_cat = {
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 6373
+							province = 13297
 							instant_build = yes
 						}
 					}
@@ -2038,19 +2035,19 @@ GER_fortify_the_vaterland_cat = {
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 6319
+							province = 3203
 							instant_build = yes
 						}
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 9249
+							province = 489
 							instant_build = yes
 						}
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 3507
+							province = 18224
 							instant_build = yes
 						}
 					}
@@ -2073,7 +2070,7 @@ GER_fortify_the_vaterland_cat = {
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 3543
+							province = 14532
 							instant_build = yes
 						}
 						add_building_construction = {
@@ -2102,25 +2099,25 @@ GER_fortify_the_vaterland_cat = {
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 11454
+							province = 11530
 							instant_build = yes
 						}
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 488
+							province = 9491
 							instant_build = yes
 						}
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 3468
+							province = 6507
 							instant_build = yes
 						}
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 6478
+							province = 6495
 							instant_build = yes
 						}
 					}
@@ -2137,13 +2134,13 @@ GER_fortify_the_vaterland_cat = {
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 9433
+							province = 9463
 							instant_build = yes
 						}
 						add_building_construction = {
 							type = bunker
 							level = 2
-							province = 11437
+							province = 486
 							instant_build = yes
 						}
 					}
@@ -2160,19 +2157,19 @@ GER_fortify_the_vaterland_cat = {
 						add_building_construction = {
 							type = bunker
 							level = 2
-							province = 11405
+							province = 472
 							instant_build = yes
 						}
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 6596
+							province = 18234
 							instant_build = yes
 						}
 						add_building_construction = {
 							type = bunker
 							level = 1
-							province = 11700
+							province = 9729
 							instant_build = yes
 						}
 					}
@@ -2195,11 +2192,11 @@ GER_fortify_the_vaterland_cat = {
 				factor = 2
 				is_historical_focus_on = yes
 			}
-			modifier = { #Save CP for the offensive
+			modifier = {
 				factor = 0
 				focus_progress = {
-				    focus = GER_war_with_the_ussr
-				    progress > 0.01
+					focus = GER_war_with_the_ussr
+					progress > 0.01
 				}
 				NOT = {
 					has_completed_focus = GER_war_with_the_ussr
@@ -2213,16 +2210,13 @@ GER_fortify_the_vaterland_cat = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = GER_controls_norway_tt
-				925 = { #Finnmark
+				896 = { #Finnmark
 					state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
 				}
-				924 = { #Troms
+				2142 = { #Troms
 					state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
 				}
 				144 = { #Nordland
-					state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
-				}
-				923 = { #Helgeland
 					state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
 				}
 				143 = { #Trondelag
@@ -2231,13 +2225,16 @@ GER_fortify_the_vaterland_cat = {
 				142 = { #Vestlandet
 					state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
 				}
-				922 = { #Agder
+				898 = { #Agder
 					state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
 				}
-				921 = { #Telemark
+				2136 = { #East Agder
 					state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
 				}
-				110 = { #Oslo
+				899 = { #Telemark
+					state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
+				}
+				897 = { #Oslo
 					state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
 				}
 			}
@@ -2263,16 +2260,13 @@ GER_fortify_the_vaterland_cat = {
 			custom_trigger_tooltip = {
 				tooltip = GER_not_controls_norway_tt
 				OR = {
-					925 = { #Finnmark
+					896 = { #Finnmark
 						state_is_fully_controlled_by_ROOT_subject_or_faction_member = no
 					}
-					924 = { #Troms
+					2142 = { #Troms
 						state_is_fully_controlled_by_ROOT_subject_or_faction_member = no
 					}
 					144 = { #Nordland
-						state_is_fully_controlled_by_ROOT_subject_or_faction_member = no
-					}
-					923 = { #Helgeland
 						state_is_fully_controlled_by_ROOT_subject_or_faction_member = no
 					}
 					143 = { #Trondelag
@@ -2281,13 +2275,16 @@ GER_fortify_the_vaterland_cat = {
 					142 = { #Vestlandet
 						state_is_fully_controlled_by_ROOT_subject_or_faction_member = no
 					}
-					922 = { #Agder
+					898 = { #Agder
 						state_is_fully_controlled_by_ROOT_subject_or_faction_member = no
 					}
-					921 = { #Telemark
+					2136 = { #East Agder
 						state_is_fully_controlled_by_ROOT_subject_or_faction_member = no
 					}
-					110 = { #Oslo
+					899 = { #Telemark
+						state_is_fully_controlled_by_ROOT_subject_or_faction_member = no
+					}
+					897 = { #Oslo
 						state_is_fully_controlled_by_ROOT_subject_or_faction_member = no
 					}
 				}
@@ -2314,4 +2311,59 @@ GER_fortify_the_vaterland_cat = {
 			every_state = {
 				limit = { 
 					state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
-					OR = { #From Finnmark to V
+					OR = { #Finnmark to Gothenburg
+						state = 896
+						state = 2142
+						state = 144
+						state = 143
+						state = 142
+						state = 898
+						state = 2136
+						state = 899
+						state = 897
+						state = 140
+					}
+					coastal_bunker < 10
+					is_coastal = yes 
+				}
+				add_building_construction = {
+					type = coastal_bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+				    }
+				}
+			}
+			every_state = {
+				limit = { 
+					state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
+					OR = { #Finnmark to Gothenburg
+						state = 896
+						state = 2142
+						state = 144
+						state = 143
+						state = 142
+						state = 898
+						state = 2136
+						state = 899
+						state = 897
+						state = 140
+					}
+					coastal_bunker < 10
+					is_coastal = yes 
+					naval_base > 1
+				}
+				add_building_construction = {
+					type = coastal_bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+				    }
+				}
+			}
+		}
+	}
+
+}

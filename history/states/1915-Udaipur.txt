@@ -1,0 +1,33 @@
+state = {
+	id = 1915
+	name = "STATE_1915"
+
+
+	history = {
+		owner = RJP
+		add_core_of = IND
+		add_core_of = RJP
+		victory_points = {
+			4149 4
+		}
+		victory_points = {
+			12829 10
+		}
+		victory_points = {
+			16057 2
+		}
+		victory_points = {
+			16065 1
+		}
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces = {
+		16057 16065 12829 13481 16056 4149
+	}
+	manpower = 2146811
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+}

@@ -1,0 +1,29 @@
+state = {
+	id = 1606
+	name = "STATE_1606"
+	resources = {
+		oil = 2.000
+	}
+
+	history = {
+		owner = MPQ
+		add_core_of = MPQ
+		add_core_of = ARG
+		buildings = {
+			radar_station = 1
+			air_base = 1
+			infrastructure = 2
+		}
+		victory_points = {
+			15006 1
+		}
+	}
+
+	provinces = {
+		15000 15006 15052 17536 17546
+	}
+	manpower = 52908
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

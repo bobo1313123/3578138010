@@ -1,4 +1,4 @@
-﻿capital = 85 #Danzig
+﻿capital = 5 #Danzig
 
 set_research_slots = 3
 

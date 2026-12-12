@@ -1,0 +1,36 @@
+state = {
+	id = 1334
+	name = "STATE_1334"
+	resources = {
+		oil = 40.000
+	}
+
+	history = {
+		owner = IRQ
+		add_core_of = BKU
+		add_core_of = IRQ
+		add_core_of = KUR
+		add_core_of = ASY
+		add_claim_by = IRQ
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			6826 10
+		}
+		victory_points = {
+			15758 5
+		}
+		victory_points = {
+			15759 4
+		}
+	}
+
+	provinces = {
+		6826 15758 15759 15761 16290 16294 18469
+	}
+manpower = 273689
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

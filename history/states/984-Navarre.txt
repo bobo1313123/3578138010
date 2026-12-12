@@ -1,0 +1,27 @@
+state = {
+	id = 984
+	name = "STATE_984"
+
+	history = {
+		owner = SPR
+		add_core_of = IBR
+		add_core_of = SPR
+		victory_points = {
+			3933 10
+		}
+		victory_points = {
+			6878 1
+		}
+		buildings = {
+			infrastructure = 4
+		}
+	}
+
+	provinces = {
+		3737 3931 3933 6878 9842 9857 15116
+	}
+	manpower = 851119
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

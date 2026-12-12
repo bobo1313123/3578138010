@@ -1,31 +1,29 @@
-state={
-	id=686
-	name="STATE_686"
-	manpower = 1543913
-	
-	state_category = rural
+state = { #Population Done
+	id = 686
+	name = "STATE_686"
+	manpower = 3434982
 
-	history={
-		add_core_of = PUE
-		owner = BAS
-		add_claim_by = BAS
-		victory_points = {
-			1440 1 
-		}
+	state_category = small_island
+
+	history = {
+	owner = USA
+	add_core_of = USA
 		buildings = {
-			infrastructure = 2
-			industrial_complex = 1
+			infrastructure = 4
+			dockyard = 1
 			air_base = 4
+			radar_station = 5
 			1440 = {
 				naval_base = 3
-
 			}
+		}
+		add_extra_state_shared_building_slots = 2
+		victory_points = {
+			1440 20
 		}
 	}
 
-	provinces={
-		1440 4155 
+	provinces = {
+		1440
 	}
-
-	local_supplies=0.0 
 }

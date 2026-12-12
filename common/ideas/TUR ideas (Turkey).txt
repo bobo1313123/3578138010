@@ -1,0 +1,129 @@
+ideas = {
+	country = {
+		#大维齐尔内阁
+		TUR_grand_vizier_cabinet = {
+			on_add = { log = "[GetLogRoot]: add idea TUR_grand_vizier_cabinet" }
+			picture = grand_vizier_cabinet
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.10
+				political_power_factor = 0.10
+				consumer_goods_factor = -0.10
+			}
+		}
+		#暗流涌动
+		TUR_undercurrents = {
+			on_add = { log = "[GetLogRoot]: add idea TUR_undercurrents" }
+			picture = undercurrents
+			allowed = { always = no }
+			modifier = {
+				political_power_gain = -0.2
+				stability_factor = -0.20
+				war_support_factor = -0.10
+				economy_cost_factor = 0.15
+				trade_laws_cost_factor = 0.15
+				mobilization_laws_cost_factor = 0.15
+			}
+		}
+		#哈里发之国
+		TUR_caliphate_nation = {
+			on_add = { log = "[GetLogRoot]: add idea TUR_caliphate_nation" }
+			picture = caliphate_nation
+			allowed = { always = no }
+			modifier = {
+				war_support_factor = 0.05
+				conscription_factor = 0.10
+				stability_factor = 0.05
+			}
+		}
+		#德奥友好协定
+		TUR_german_ottoman_friendship = {
+			on_add = {
+				log = "[GetLogRoot]: add idea TUR_german_ottoman_friendship"
+				GER = {
+					add_ai_strategy = {
+						type = send_lend_lease_desire
+						id = TUR
+			    		value = 1500
+					}
+					add_ai_strategy = {
+						type = send_volunteers_desire
+						id = TUR
+			    		value = 1500
+					}
+				}
+				AUS = {
+					add_ai_strategy = {
+						type = send_lend_lease_desire
+						id = TUR
+			    		value = 1500
+					}
+					add_ai_strategy = {
+						type = send_volunteers_desire
+						id = TUR
+			    		value = 1500
+					}
+				}
+			}
+			on_remove = {
+				GER = {
+					add_ai_strategy = {
+						type = send_lend_lease_desire
+						id = TUR
+			    		value = -1500
+					}
+					add_ai_strategy = {
+						type = send_volunteers_desire
+						id = TUR
+			    		value = -1500
+					}
+				}
+				AUS = {
+					add_ai_strategy = {
+						type = send_lend_lease_desire
+						id = TUR
+			    		value = -1500
+					}
+					add_ai_strategy = {
+						type = send_volunteers_desire
+						id = TUR
+			    		value = -1500
+					}
+				}
+			}
+			picture = german_ottoman_friendship
+			allowed = { always = no }
+			modifier = {
+				trade_opinion_factor = 0.25
+				offmap_civilian_factory = 2
+				custom_modifier_tooltip = TUR_german_ottoman_friendship_tt
+			}
+		}
+		#普遍文盲
+		TUR_widespread_illiteracy = {
+			on_add = { log = "[GetLogRoot]: add idea TUR_widespread_illiteracy" }
+			picture = widespread_illiteracy
+			allowed = { always = no }
+			modifier = {
+				research_speed_factor = -0.10
+				training_time_army_factor = 0.10
+				mobilization_speed = -0.10
+				production_factory_efficiency_gain_factor = -0.15
+				production_factory_max_efficiency_factor = -0.10
+			}
+		}
+		#经济危机的余波
+		TUR_aftermath_of_economic_crisis = {
+			on_add = { log = "[GetLogRoot]: add idea TUR_aftermath_of_economic_crisis" }
+			picture = aftermath_of_economic_crisis
+			allowed = { always = no }
+			modifier = {
+				industrial_capacity_factory = -0.20
+				consumer_goods_factor = 0.20
+				production_factory_max_efficiency_factor = -0.20
+				production_factory_efficiency_gain_factor = -0.20
+				production_speed_buildings_factor = -0.30
+			}
+		}
+	}
+}

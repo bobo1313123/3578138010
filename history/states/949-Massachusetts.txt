@@ -1,0 +1,49 @@
+state = {
+	id = 949
+	name = "STATE_949"
+	resources = {
+		steel = 20.000
+	}
+
+	history = {
+		owner = USA
+		add_core_of = USA
+		buildings = {
+			infrastructure = 5
+			radar_station = 2
+			nuclear_reactor = 1
+			dockyard = 2
+			air_base = 10
+			6732 = {
+				naval_base = 8
+			}
+	arms_factory = 2
+		}
+		victory_points = {
+			715 10
+		}
+		victory_points = {
+			905 5
+		}
+		victory_points = {
+			908 3
+		}
+		victory_points = {
+			3710 5
+		}
+		victory_points = {
+			3906 3
+		}
+		victory_points = {
+			6732 30
+		}
+	}
+
+	provinces = {
+		715 718 905 908 3710 3906 6732 17302
+	}
+	manpower = 4283168
+	buildings_max_level_factor = 1.000
+	state_category = metropolis
+	local_supplies = 0.000
+}

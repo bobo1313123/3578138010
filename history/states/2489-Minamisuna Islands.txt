@@ -1,0 +1,21 @@
+state = {
+	id = 2489
+	name = "STATE_2489"
+	manpower = 69
+	state_category = tiny_island
+	history = {
+		owner = CHI
+		add_core_of = CHI
+		buildings = {
+			infrastructure = 1
+			air_base = 2
+			radar_station = 3
+			19950 = {
+				naval_base = 1
+			}
+		}
+	}
+	provinces = {
+		19950
+	}
+}

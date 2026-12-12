@@ -45,24 +45,24 @@ news_event = { #阿根廷的吹哨人
 			nazism = 1
 		}
 		add_country_leader_role = {
-        character = ARG_Marcelo_Torquato_de_Alvial
-        promote_leader = yes
-        country_leader = {
-			desc = ARG_Marcelo_Torquato_de_Alvial_desc
-            ideology = liberal_radicalism
-			traits = {
-				ARG_head_of_government
-				ARG_prime_minister_number_one
+        	character = ARG_Marcelo_Torquato_de_Alvial
+        	promote_leader = yes
+        	country_leader = {
+				desc = ARG_Marcelo_Torquato_de_Alvial_desc
+            	ideology = liberal_radicalism
+				traits = {
+					ARG_head_of_government
+					ARG_prime_minister_number_one
+				}
+        	}
+    	}
+		hidden_effect = {
+			swap_ideas = {
+				remove_idea = ARG_Marcelo_Torquato_de_Alvial
+				add_idea = ARG_Amedeo_II
 			}
-        }
-    }
-	hidden_effect = {
-		swap_ideas = {
-		remove_idea = ARG_Marcelo_Torquato_de_Alvial
-		add_idea = ARG_Amedeo_II
-	}
-	}
-	custom_effect_tooltip = second_leader_tt2
+		}
+		custom_effect_tooltip = second_leader_tt2
 	}
 }
 news_event = { #恩里克·马丁内斯接任总统
@@ -139,5 +139,17 @@ news_event = { #奉天靖难
 	option = {
 		name = Argentina_news.4.a
 		
+	}
+}
+
+country_event = { #新年
+	immediate = {log = "[GetDateText]: [Root.GetName]: event Argentina.1"}
+	id = Argentina.1
+	title = Argentina.1.t
+	desc = Argentina.1.d
+	is_triggered_only = yes
+
+	option = {
+		name = Argentina.1.a
 	}
 }

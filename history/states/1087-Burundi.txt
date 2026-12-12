@@ -1,0 +1,25 @@
+state = {
+	id = 1087
+	name = "STATE_1087"
+
+	history = {
+		owner = COG
+		add_core_of = GRO
+		add_core_of = COG
+		add_core_of = BRE
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			13900 5
+		}
+	}
+
+	provinces = {
+		13379 13900 14418
+	}
+	manpower = 457755
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

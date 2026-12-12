@@ -1,0 +1,26 @@
+state = {
+	id = 1294
+	name = "STATE_1294"
+
+	history = {
+owner = ALB
+	add_core_of = ALB
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			914 1
+		}
+		victory_points = {
+			6900 3
+		}
+	}
+
+	provinces = {
+		914 3854 6900 9295 16196 18188
+	}
+manpower = 200046
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

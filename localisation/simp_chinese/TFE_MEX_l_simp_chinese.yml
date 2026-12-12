@@ -13,8 +13,8 @@ MEX_samiuaier_lamosi_desc:0 "派别：§G雅典娜青年协会右派§!\n1897年
 MEX_fulangxisike_muxika:"弗朗西斯科·穆希卡" 
 MEX_fulangxisike_muxika_desc:0 "派别:§g军方§!\n1884年生于墨西哥米却肯州廷圭丁，父亲是教师，童年随家迁居多地，在不同学校完成小学。在青年时期成为记者，为自由派报纸撰稿，公开反对君主制在米却肯州萨莫拉创办反君主制小报，投身革命运动。在墨西哥革命期间战功赫赫，并且在后革命时期在土地在分配，保护劳工期间发挥了重大的作用，并且做为军方的代言人在政府中活动。\n“§g资本必须服务于人民，而非奴役人民；国家有责任平衡劳资，保护弱者。§!”——阐述革命经济理念时的讲演"
 ###############墨西哥派系名############################
-MEX_Communism_party:0 "雅典娜青年学会左派"
-MEX_Communism_party_long:0 "雅典娜青年学会左派"
+MEX_communism_party:0 "雅典娜青年学会左派"
+MEX_communism_party_long:0 "雅典娜青年学会左派"
 MEX_Socialism_party:0 "雅典娜青年协会中间派"
 MEX_Socialism_party_long:0 "雅典娜青年协会中间派"
 MEX_Progressivism_party:0 "雅典娜青年协会先锋派"
@@ -197,35 +197,3 @@ MEX_chenai_luoding_desc:"选票清点完毕，新总统宣誓就职，戒严解�
 
 MEX_cosmic_racism_desc:0 ""
 
-
-
-
-CAN:"加拿大联邦共和国"
- CAN_DEF:"加拿大联邦共和国"
- CAN_ADJ:"加拿大联邦共和国"
-
- #人物
- CAN_Mackenzie_King:"威廉·莱昂·麦肯齐·金"
-
-
- #意识形态和政党
- CAN_Communism_party:"加拿大共产党"
- CAN_Communism_party_long:"加拿大共产党"
- CAN_Socialism_party:"CCF平民合作联盟党"
- CAN_Socialism_party_long:"CCF平民合作联盟党"
- CAN_Progressivism_party:"CCF平民合作联盟党"
- CAN_Progressivism_party_long:"CCF平民合作联盟党"
- CAN_Liberalism_party:"加拿大自由党"
- CAN_Liberalism_party_long:"加拿大自由党"
- CAN_Democracy_party:"加拿大自由党"
- CAN_Democracy_party_long:"加拿大自由党"
- CAN_tttt_party:"保守党"
- CAN_tttt_party_long:"保守党"
- CAN_Conservatism_party:"保守党"
- CAN_Conservatism_party_long:"保守党"
- CAN_Authoritarianism_party:"保守党"
- CAN_Authoritarianism_party_long:"保守党"
- CAN_fascism_party:"无选举权组织"
- CAN_fascism_party_long:"无选举权组织"
- CAN_nazism_party:"魁北克人民解放阵线"
- CAN_nazism_party_long:"魁北克人民解放阵线"

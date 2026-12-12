@@ -1,0 +1,32 @@
+state = {
+	id = 639
+	name = "STATE_639"
+	manpower = 1131497
+	state_category = city
+
+	history = {
+		owner = JAP
+		add_core_of = JAP
+		buildings = {
+			infrastructure = 5
+			1158 = {
+				naval_base = 8
+			}
+			dockyard = 1
+			radar_station = 2
+		}
+		victory_points = {
+			1158 15
+		}
+		victory_points = {
+			9950 15
+		}
+		victory_points = {
+			10011 5
+		}
+	}
+
+	provinces = {
+		1158 9950 10011
+	}
+}

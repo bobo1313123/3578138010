@@ -1,0 +1,21 @@
+state = {
+	id = 2460
+	name = "STATE_2460"
+	history = {
+		owner = KAS
+		add_core_of = KAS
+		add_core_of = KHL
+		add_core_of = CHI
+		add_claim_by = TIB
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces = {
+		10821
+	}
+	manpower = 8311
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+	local_supplies = 0.000
+}

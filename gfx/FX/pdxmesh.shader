@@ -239,6 +239,18 @@ Code
 [[
 
 static const int PDXMESH_MAX_INFLUENCE = 4;
+static const float TNO_ORIGINAL_WATER_HEIGHT = 9.5f;
+
+float4 RaiseMeshToTnoWaterSurface( float4 vWorldPosition )
+{
+	// Ocean units are still anchored to HOI4's original water surface.
+	// Move those meshes by the same amount as TNO's graphically raised water.
+	float4 vWorldOrigin = mul( WorldMatrix, float4( 0.0f, 0.0f, 0.0f, 1.0f ) );
+	float vObjectOriginY = vWorldOrigin.y / vWorldOrigin.w;
+	float vIsOnOriginalWaterSurface = 1.0f - step( 0.001f, abs( vObjectOriginY - TNO_ORIGINAL_WATER_HEIGHT ) );
+	vWorldPosition.y += vIsOnOriginalWaterSurface * ( WATER_HEIGHT - TNO_ORIGINAL_WATER_HEIGHT ) * vWorldPosition.w;
+	return vWorldPosition;
+}
 
 ]]
 
@@ -257,7 +269,7 @@ VertexShader =
 			Out.vTangent = normalize( mul( CastTo3x3( WorldMatrix ), v.vTangent.xyz ) );
 			Out.vBitangent = normalize( cross( Out.vNormal, Out.vTangent ) * v.vTangent.w );
 		
-			Out.vPosition = mul( WorldMatrix, vPosition );
+			Out.vPosition = RaiseMeshToTnoWaterSurface( mul( WorldMatrix, vPosition ) );
 			Out.vPos_Height.xyz = Out.vPosition.xyz;
 			Out.vPos_Height.w = v.vPosition.y;
 			Out.vPos_Height /= WorldMatrix[3][3];
@@ -304,7 +316,7 @@ VertexShader =
 				vSkinnedBitangent += vBitangent * vWeight[i];
 			}
 		
-			Out.vPosition = mul( WorldMatrix, vSkinnedPosition );
+			Out.vPosition = RaiseMeshToTnoWaterSurface( mul( WorldMatrix, vSkinnedPosition ) );
 			Out.vPos_Height.xyz = Out.vPosition.xyz;
 			Out.vPos_Height.w = vSkinnedPosition.y;
 			Out.vPos_Height /= WorldMatrix[3][3];
@@ -331,7 +343,7 @@ VertexShader =
 		{
 		  	VS_OUTPUT_PDXMESHSHADOW Out;
 			float4 vPosition = float4( v.vPosition.xyz, 1.0 );
-			Out.vPosition = mul( WorldMatrix, vPosition );
+			Out.vPosition = RaiseMeshToTnoWaterSurface( mul( WorldMatrix, vPosition ) );
 			Out.vPosition = mul( ViewProjectionMatrix, Out.vPosition );
 			Out.vDepthUV0 = float4( Out.vPosition.zw, v.vUV0 );
 			return Out;
@@ -357,7 +369,7 @@ VertexShader =
 				vSkinnedPosition += mul( mat, vPosition ) * vWeight[i];
 			}
 		
-			Out.vPosition = mul( WorldMatrix, vSkinnedPosition );
+			Out.vPosition = RaiseMeshToTnoWaterSurface( mul( WorldMatrix, vSkinnedPosition ) );
 			Out.vPosition = mul( ViewProjectionMatrix, Out.vPosition );
 			Out.vDepthUV0 = float4( Out.vPosition.zw, v.vUV0 );
 			return Out;
@@ -482,7 +494,7 @@ PixelShader =
 			
 			lightingProperties._SpecularColor = vec3(vProperties.a);
 			#ifdef GLOSSINESS
-				lightingProperties._Glossiness = vProperties.g * 2048.0 * vProperties.g + 0.00001; // Small epsilon to avoid 0^0
+				lightingProperties._Glossiness = vProperties.g * 2560.0 * vProperties.g + 0.00001; // Small epsilon to avoid 0^0
 			#else
 				lightingProperties._Glossiness = SPECULAR_WIDTH;
 			#endif

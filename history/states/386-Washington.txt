@@ -1,39 +1,58 @@
 state = {
 	id = 386
-	name = "STATE_386" # Washington State
-	manpower = 234190
-	
-	state_category = large_town
+	name = "STATE_386"
 
 	history = {
-
 		owner = CAN
+		add_core_of = CAN
 		add_core_of = USA
-
 		buildings = {
-			infrastructure = 3 #was: 6
-			arms_factory = 2
-			industrial_complex = 2
-			dockyard = 1
-			air_base = 5
-
+			infrastructure = 5
+			dockyard = 2
+			air_base = 2
+			nuclear_reactor = 1
+			radar_station = 5
 			7315 = {
 				naval_base = 3
 			}
-
-			# Grand Coulee Dam
-			#10327 = { dam = 1 }
-
 		}
 		victory_points = {
-			1690 10 # Spokane
+			1690 10
 		}
-		
+		victory_points = {
+			4296 3
+		}
+		victory_points = {
+			7315 30
+		}
+		victory_points = {
+			7386 10
+		}
+		victory_points = {
+			10155 1
+		}
+		victory_points = {
+			10157 1
+		}
+		victory_points = {
+			10271 1
+		}
+		victory_points = {
+			10690 1
+		}
+		victory_points = {
+			12214 1
+		}
+		victory_points = {
+			12673 1
+		}
 	}
 
 	provinces = {
-		4747 10687 12673 10693 1690 10327
+		1320 1690 4296 4398 4747 7255 7315 7386 7414 7442 10155 10157 10198 10242 10271 10327 10687 10690 10693 12155 12214 12673 17293
 	}
-
-	local_supplies = 0.0 
+	manpower = 1650000
+	buildings_max_level_factor = 1.000
+	state_category = metropolis
+	local_supplies = 0.000
 }

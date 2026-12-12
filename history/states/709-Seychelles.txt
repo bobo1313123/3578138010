@@ -1,23 +1,29 @@
-state={
-	id=709
-	name="STATE_709"
-	manpower = 126703
-	
-	state_category = small_island
-	
-	history={
+state = {
+	id = 709
+	name = "STATE_709"
+
+	history = {
 		owner = BOG
+		add_core_of = ITA
+		add_core_of = BOG
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
+			air_base = 2
+			radar_station = 4
 			2188 = {
-				naval_base = 1
+				naval_base = 2
 			}
 		}
-	}
-	
-	provinces={
-		2188 
+		victory_points = {
+			2188 10
+		}
 	}
 
-	local_supplies=0.0 
+	provinces = {
+		2188
+	}
+	manpower = 126703
+	buildings_max_level_factor = 1.000
+	state_category = tiny_island
+	local_supplies = 0.000
 }

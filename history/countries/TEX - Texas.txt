@@ -1,8 +1,9 @@
-﻿capital = 375
+capital = 375
 
 set_stability = 0.5
 set_war_support = 0.25
-# Starting tech
+
+### 初始科技 ###
 set_technology = {
 	infantry_weapons = 1
 	gw_artillery = 1
@@ -12,7 +13,7 @@ set_technology = {
 	basic_train = 1
 }
 
-
+### 领导人 ###
 recruit_character = TEX_Kress_Houston #克雷斯·休斯顿
 
 add_ideas = {

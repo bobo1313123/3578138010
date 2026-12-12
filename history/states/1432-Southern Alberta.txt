@@ -1,0 +1,39 @@
+state = {
+	id = 1432
+	name = "STATE_1432"
+	resources = {
+		oil = 22.000
+	}
+
+	history = {
+		owner = CAN
+		add_core_of = CAN
+		add_core_of = CSA
+		add_core_of = USA
+		victory_points = {
+			1262 4
+		}
+		victory_points = {
+			3706 1
+		}
+		victory_points = {
+			7718 3
+		}
+		victory_points = {
+			14614 15
+		}
+		buildings = {
+			infrastructure = 5
+			radar_station = 1
+	industrial_complex = 1
+		}
+	}
+
+	provinces = {
+		1262 3706 7718 10684 14614 17274
+	}
+	manpower = 463887
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+	local_supplies = 0.000
+}

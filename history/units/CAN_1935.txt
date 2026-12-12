@@ -15,29 +15,16 @@ division_template = {#九步一炮
 	}
 	priority = 1
 }
-division_template = { #三民一铲
+division_template = { #三步一铲
 	name = "Jundui"				
 	role = militias	
 	regiments = {
-		militia = { x = 0 y = 0 }
-		militia = { x = 0 y = 1 }
-		militia = { x = 1 y = 0 }
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
 	}
 	support = {
 		engineer = { x = 0 y = 0 }
-	}
-	priority = 1
-}
-
-division_template = { #骑兵师
-	name = "Cavalry"
-	regiments = {
-		cavalry = { x = 0 y = 0 }
-		cavalry = { x = 0 y = 1 }
-		cavalry = { x = 0 y = 2 }
-		cavalry = { x = 1 y = 0 }
-		cavalry = { x = 1 y = 1 }
-		cavalry = { x = 1 y = 2 }
 	}
 	priority = 1
 }
@@ -49,9 +36,10 @@ units = {
 			name_order = 1
 		}
 		division_template = "National Guard"
-		location = 11725
+		location = 9743
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
+		start_manpower_factor = 1
 	}
 
 	division = {
@@ -60,9 +48,10 @@ units = {
 			name_order = 1
 		}
 		division_template = "National Guard"
-		location = 11728
+		location = 3640
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
+		start_manpower_factor = 1
 	}
 
 	division = {
@@ -71,9 +60,10 @@ units = {
 			name_order = 1
 		}
 		division_template = "National Guard"
-		location = 777
+		location = 10718
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
+		start_manpower_factor = 1
 	}
 
 	division = {
@@ -82,9 +72,10 @@ units = {
 			name_order = 1
 		}
 		division_template = "National Guard"
-		location = 3778
+		location = 12276
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
+		start_manpower_factor = 1
 	}
 
 	division = {
@@ -93,9 +84,10 @@ units = {
 			name_order = 1
 		}
 		division_template = "National Guard"
-		location = 3775
+		location = 9583
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
+		start_manpower_factor = 1
 	}
 
 	division = {
@@ -106,7 +98,8 @@ units = {
 		division_template = "Jundui"
 		location = 10230
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 1
+		start_manpower_factor = 1
 	}
 
 	division = {
@@ -115,66 +108,132 @@ units = {
 			name_order = 1
 		}
 		division_template = "Jundui"
-		location = 12223
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
-	}
-
-	division = {
-		division_name = {
-			is_name_ordered = yes
-			name_order = 1
-		}
-		division_template = "Jundui"
-		location = 1414
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
-	}
-
-	division = {
-		division_name = {
-			is_name_ordered = yes
-			name_order = 1
-		}
-		division_template = "Jundui"
-		location = 4347
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
-	}
-
-	division = {
-		division_name = {
-			is_name_ordered = yes
-			name_order = 1
-		}
-		division_template = "Jundui"
-		location = 10687
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
-	}
-
-	division = {
-		division_name = {
-			is_name_ordered = yes
-			name_order = 1
-		}
-		division_template = "Jundui"
-		location = 3513
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
-	}
-
-
-	division = {
-		division_name = {
-			is_name_ordered = yes
-			name_order = 1
-		}
-		division_template = "Cavalry"
-		location = 3775
+		location = 4419
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
+		start_manpower_factor = 1
 	}
+
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		division_template = "Jundui"
+		location = 1320
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		division_template = "Jundui"
+		location = 7414
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		division_template = "Jundui"
+		location = 10690
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		division_template = "Jundui"
+		location = 10198
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		division_template = "Jundui"
+		location = 10327
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		division_template = "Jundui"
+		location = 12214
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		division_template = "Jundui"
+		location = 4428
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		division_template = "Jundui"
+		location = 7753
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		division_template = "Jundui"
+		location = 7677
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+
+	division = {
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		division_template = "Jundui"
+		location = 10155
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+		start_manpower_factor = 1
+	}
+
 }
 
 instant_effect = {

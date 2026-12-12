@@ -651,7 +651,7 @@ country_event = {
 				}
 				every_other_country = {
 					limit = {
-						has_government = democratic
+						has_government = Democracy
 						not = {
 							OR = {
 								has_completed_focus = ENG_organize_the_blackshirts
@@ -1416,10 +1416,10 @@ country_event = {
 			subtract_from_temp_variable = { neutrality_support = fascism_support }
 			start_civil_war = {
 				ruling_party = neutrality
-				ideology = democratic
+				ideology = Democracy
 				size = 0.7
-				capital = 357
-				states = { 357 685 }
+				capital = 949
+				states = { 355 676 }
 				keep_unit_leaders = { 57 }
 			}
 			division_template = {
@@ -1447,7 +1447,7 @@ country_event = {
 			random_other_country = {
 				limit = {
 					original_tag = USA
-					has_government = democratic
+					has_government = Democracy
 				}
 				save_global_event_target_as = USA_civil_war_democrats
 				set_cosmetic_tag = USA_REBEL
@@ -1785,10 +1785,10 @@ country_event = {
 		effect_tooltip = {
 			start_civil_war = {
 				ruling_party = neutrality
-				ideology = democratic
+				ideology = Democracy
 				size = 0.7
-				capital = 357
-				states = { 357 685 }
+				capital = 949
+				states = { 355 676 }
 			}
 		}
 		if = {
@@ -1812,7 +1812,7 @@ country_event = {
 			random_other_country = {
 				limit = {
 					original_tag = USA
-					has_government = democratic
+					has_government = Democracy
 				}
 				every_unit_leader = {
 					limit = {
@@ -2558,10 +2558,10 @@ country_event = {
 		effect_tooltip = {
 			FROM = {
 				transfer_state = 740
-				transfer_state = 473
+				transfer_state = 739
+				transfer_state = 463
 				transfer_state = 739
 				transfer_state = 471
-				transfer_state = 864
 			}
 		}
 	}
@@ -2612,10 +2612,10 @@ country_event = {
 	option = { #agree
 		name = mtg_usa_canadian_corridor.2.a
 		transfer_state = 740
-		transfer_state = 473
+		transfer_state = 739
+		transfer_state = 463
 		transfer_state = 739
 		transfer_state = 471
-		transfer_state = 864
 	}
 }
 
@@ -2918,13 +2918,13 @@ country_event = {
 					limit = {
 						has_full_control_of_state = 118
 					}
-					transfer_state = 118
+					transfer_state = 1546
 				}
 				if = {
 					limit = {
-						has_full_control_of_state = 326
+						has_full_control_of_state = 324
 					}
-					transfer_state = 326
+					transfer_state = 593
 				}
 			}
 			if = {
@@ -2945,10 +2945,10 @@ country_event = {
 			}
 			else_if = {
 				limit = {
-					has_full_control_of_state = 336
+					has_full_control_of_state = 334
 				}
 				USA = {
-					transfer_state = 336
+					transfer_state = 751
 				}
 			}
 		}
@@ -2999,13 +2999,13 @@ country_event = {
 			limit = {
 				FROM = { has_full_control_of_state = 118 }
 			}
-			transfer_state = 118
+			transfer_state = 1546
 		}
 		if = {
 			limit = {
-				FROM = { has_full_control_of_state = 326 }
+				FROM = { has_full_control_of_state = 324 }
 			}
-			transfer_state = 326
+			transfer_state = 593
 		}
 		if = {
 			limit = {
@@ -3025,10 +3025,10 @@ country_event = {
 		}
 		else_if = {
 			limit = {
-				FROM = { has_full_control_of_state = 336 }
+				FROM = { has_full_control_of_state = 334 }
 			}
 			USA = {
-				transfer_state = 336
+				transfer_state = 751
 			}
 		}
 	}
@@ -3485,10 +3485,10 @@ country_event = {
 		}
 		effect_tooltip = {
 			FROM = {
-				transfer_state = 671
-				transfer_state = 670
-				transfer_state = 286
-				transfer_state = 741
+				transfer_state = 1452
+				transfer_state = 2244
+				transfer_state = 1749
+				transfer_state = 876
 			}
 		}
 	}
@@ -3536,10 +3536,10 @@ country_event = {
 	is_triggered_only = yes
 	option = { #agree
 		name = mtg_usa_secure_asia.8.a
-			transfer_state = 671
-			transfer_state = 670
-			transfer_state = 286
-			transfer_state = 741
+			transfer_state = 1452
+			transfer_state = 2244
+			transfer_state = 1749
+			transfer_state = 876
 	}
 }
 

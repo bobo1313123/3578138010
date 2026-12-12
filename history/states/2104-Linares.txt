@@ -1,0 +1,26 @@
+state = {
+	id = 2104
+	name = "STATE_2104"
+
+	history = {
+		owner = CHL
+		add_core_of = CHL
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			12984 1
+		}
+		victory_points = {
+			14828 2
+		}
+	}
+
+	provinces = {
+		14823 12984 14826 14828 17503
+	}
+	manpower = 112346
+	buildings_max_level_factor = 1.000
+	state_category = rural
+	local_supplies = 0.000
+}

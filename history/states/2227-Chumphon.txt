@@ -1,0 +1,28 @@
+state = {
+	id = 2227
+	name = "STATE_2227"
+
+	resources = {
+		tungsten = 8
+	}
+
+	history = {
+		owner = SIA
+		add_core_of = THA
+		add_core_of = SIA
+		buildings = {
+			infrastructure = 4
+		}
+		victory_points = {
+			1308 1
+		}
+	}
+
+	provinces = {
+		12220 4388 1308 19019
+	}
+	manpower = 258455
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

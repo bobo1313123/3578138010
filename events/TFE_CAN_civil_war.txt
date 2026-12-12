@@ -1,0 +1,93 @@
+add_namespace = TFE_CAN_CIVILWAR
+
+country_event = {
+	id = TFE_CAN_CIVILWAR.1
+	hidden = yes
+	is_triggered_only = no
+	fire_only_once = yes
+
+	trigger = {
+		tag = CAN
+		date > 1937.11.16
+	}
+
+	immediate = {
+		USA = {
+			transfer_state = 386
+			transfer_state = 385
+			transfer_state = 386
+		}
+
+		471 = {add_core_of = CPR}
+		468 = {add_core_of = CPR}
+		467 = {add_core_of = CPR}
+		469 = {add_core_of = CPR}
+		470 = {add_core_of = CPR}
+		842 = {add_core_of = CPR}
+		843 = {add_core_of = CPR}
+		674 = {add_core_of = CPR}
+		845 = {add_core_of = CPR}
+		465 = {add_core_of = CPR}
+		release = CPR
+		end_puppet = CPR
+		
+		
+		release = QUE
+		end_puppet = QUE
+		466 = {add_core_of = QUE}
+		
+
+		CAN = {
+			every_owned_state = {
+				add_claim_by = CPR
+				add_claim_by = NFL
+			}
+		}
+		QUE = {
+			every_owned_state = {
+				add_claim_by = CPR
+				add_claim_by = NFL
+			}
+		}
+		NFL = {
+			promote_character = NFL_George_VI
+		}
+		news_event = { id = TFE_CAN_NEWS.3 }
+		country_event = { id = TFE_CAN_CIVILWAR.2 days = 7 }
+	}
+}
+
+country_event = {
+	id = TFE_CAN_CIVILWAR.2
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+
+		QUE = { load_oob = "QUE_1935" }
+		CPR = { load_oob = "CPR_1935" }
+
+		CPR = {
+			declare_war_on = {
+				target = CAN
+				type = annex_everything
+			}
+		}
+		CAN = {
+			declare_war_on = {
+				target = QUE
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = NFL
+				type = annex_everything
+			}
+		}
+		NFL = {
+			declare_war_on = {
+				target = QUE
+				type = annex_everything
+			}
+		}
+	}
+}

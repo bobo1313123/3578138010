@@ -1,0 +1,41 @@
+state = {
+	id = 423
+	name = "STATE_423"
+	resources = {
+		steel = 6.000
+	}
+
+	history = {
+		victory_points = {
+			7363 7
+		}
+		victory_points = {
+			8067 10
+		}
+		victory_points = {
+			10274 20
+		}
+		victory_points = {
+			10808 2
+		}
+		victory_points = {
+			12247 10
+		}
+		owner = RAS
+		add_core_of = IND
+		add_core_of = RAS
+		add_extra_state_shared_building_slots = 3
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 4
+		}
+	}
+
+	provinces = {
+		7363 8067 10130 10274 10808 12247 12275 18983
+	}
+	manpower = 8459986
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

@@ -1,0 +1,17 @@
+state = {
+	id = 2309
+	name = "STATE_2309"
+
+	history = {
+		owner = INS
+		add_core_of = INS
+	}
+
+	provinces = {
+		4307 4262 19316
+	}
+	manpower = 60260
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+	local_supplies = 0.000
+}

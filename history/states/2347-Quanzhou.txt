@@ -1,0 +1,44 @@
+state = {
+	id = 2347
+	name = "STATE_2347"
+
+	resources = {
+		steel = 7
+	}
+
+	history = {
+		owner = FUJ
+		add_core_of = FUJ
+		buildings = {
+			infrastructure = 3
+			11986 = {
+				naval_base = 2
+			}
+		}
+		victory_points = {
+			7027 8
+		}
+		victory_points = {
+			7131 4
+		}
+		victory_points = {
+			11986 16
+		}
+		victory_points = {
+			19642 5
+		}
+		victory_points = {
+			19782 4
+		}
+		add_extra_state_shared_building_slots = 2
+			add_claim_by = CHI
+}
+
+	provinces = {
+		11986 7131 19782 19642 7027
+	}
+	manpower = 3387590
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

@@ -1,0 +1,33 @@
+state = {
+	id = 1782
+	name = "STATE_1782"
+	resources = {
+		oil = 2.000
+	}
+
+	history = {
+		owner = EGY
+		add_core_of = EGY
+		buildings = {
+			infrastructure = 3
+	industrial_complex = 1
+		}
+		victory_points = {
+			15773 10
+		}
+		victory_points = {
+			15774 10
+		}
+		victory_points = {
+			15775 6
+		}
+	}
+
+	provinces = {
+		7091 15773 15774 15775
+	}
+manpower = 1274335
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

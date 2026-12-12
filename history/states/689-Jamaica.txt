@@ -1,26 +1,35 @@
-state={
-	id=689
-	name="STATE_689"
-	manpower = 1075000
-	
-	state_category = town
+state = { #Population Done
+	id = 689
+	name = "STATE_689"
+	manpower = 1734000
 
-	history={
-		add_core_of = JAM
-		owner = SPR
-		add_claim_by = SPR
-		victory_points = {
-			12304 1 
-		}
+	state_category = small_island
+
+	history = {
+	owner = JAM
+	add_core_of = JAM
+		add_claim_by = ENG
+		add_extra_state_shared_building_slots = 2
 		buildings = {
-			infrastructure = 2
+		industrial_complex = 1
+			infrastructure = 3
+			dockyard = 1
+			air_base = 4
+			radar_station = 4
 			12304 = {
 				naval_base = 1
 			}
+			12477 = {
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			12304 4
+		}
+		victory_points = {
+			12477 1
 		}
 	}
-	
-	provinces={ 12304 12477 }
 
-	local_supplies=0.0 
+	provinces = { 12304 12477 }
 }

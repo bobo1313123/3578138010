@@ -1,0 +1,27 @@
+state = {
+	id = 2110
+	name = "STATE_2110"
+
+	history = {
+		owner = AUS
+		add_core_of = ITA
+		add_core_of = AUS
+		add_core_of = SLV
+		buildings = {
+			infrastructure = 4
+			14649 = {
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			14649 10
+		}
+	}
+
+	provinces = {
+		14649 18177
+	}
+	manpower = 93184
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+}

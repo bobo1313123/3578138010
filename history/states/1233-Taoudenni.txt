@@ -1,0 +1,22 @@
+state = {
+	id = 1233
+	name = "STATE_1233"
+
+	history = {
+		owner = FWA
+		add_core_of = AZW
+		add_core_of = FWA
+		add_core_of = MLI
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	impassable = yes
+	provinces = {
+		1115 14273 14297 14304 14319 14321
+	}
+	manpower = 12203
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+	local_supplies = 0.000
+}

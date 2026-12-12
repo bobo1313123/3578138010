@@ -1,0 +1,26 @@
+state = {
+	id = 1852
+	name = "STATE_1852"
+	manpower = 1312373
+
+	state_category = rural
+
+	history = {
+		owner = JAP
+		add_core_of = JAP
+		buildings = {
+			infrastructure = 5
+		}
+		victory_points = {
+			1091 10
+		}
+		victory_points = {
+			15893 5
+		}
+			add_claim_by = CHI
+}
+
+	provinces = {
+		15893 15891 1091
+	}
+}

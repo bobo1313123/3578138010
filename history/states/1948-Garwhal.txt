@@ -1,0 +1,25 @@
+state = {
+	id = 1948
+	name = "STATE_1948"
+
+	history = {
+		owner = KHL
+		add_core_of = IND
+		add_core_of = KHL
+		add_core_of = RAJ
+		victory_points = {
+			5157 10
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		3989 5157 13485 18872
+	}
+	manpower = 1522724
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

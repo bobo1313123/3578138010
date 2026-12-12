@@ -1,0 +1,37 @@
+state = {
+	id = 2331
+	name = "STATE_2331"
+
+	resources = {
+		oil = 12
+	}
+
+	history = {
+		owner = JSU
+		add_core_of = JSU
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			7142 4
+		}
+		victory_points = {
+			9953 5
+		}
+		victory_points = {
+			10095 5
+		}
+		victory_points = {
+			19801 5
+		}
+			add_claim_by = CHI
+}
+
+	provinces = {
+		10095 9953 19801 12067 7142 19806
+	}
+	manpower = 3870493
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

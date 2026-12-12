@@ -1,0 +1,32 @@
+state = {
+	id = 2356
+	name = "STATE_2356"
+
+	resources = {
+		steel = 1
+	}
+
+	history = {
+		owner = HNA
+		add_core_of = HNA
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			12053 5
+		}
+		victory_points = {
+			19465 11
+		}
+		add_extra_state_shared_building_slots = 1
+			add_claim_by = CHI
+}
+
+	provinces = {
+		12310 12017 12053 19465
+	}
+	manpower = 3919385
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

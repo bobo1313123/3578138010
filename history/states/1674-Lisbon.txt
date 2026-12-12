@@ -1,0 +1,33 @@
+state = {
+	id = 1674
+	name = "STATE_1674"
+	manpower = 668066
+
+	state_category = city
+
+	resources = {
+	}
+
+	history = {
+		owner = POR
+		add_core_of = IBR
+		add_core_of = POR
+		victory_points = {
+			15351 30
+		}
+		buildings = {
+			infrastructure = 5
+			15351 = {
+				naval_base = 6
+			}
+			dockyard = 2
+	industrial_complex = 3
+	arms_factory = 1
+		}
+	}
+
+	provinces = {
+		15351
+	}
+
+}

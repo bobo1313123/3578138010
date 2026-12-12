@@ -1,0 +1,48 @@
+state = {
+	id = 2379
+	name = "STATE_2379"
+
+	resources = {
+		steel = 5
+		aluminium = 4
+		rubber = 8
+		chromium = 2
+	}
+
+	history = {
+		owner = CHI
+		add_core_of = CHI
+		add_core_of = YUN
+		add_extra_state_shared_building_slots = 1
+		victory_points = {
+			1114 13
+		}
+		victory_points = {
+			1172 3
+		}
+		victory_points = {
+			1196 2
+		}
+		victory_points = {
+			4501 3
+		}
+		victory_points = {
+			10346 3
+		}
+		victory_points = {
+			19562 3
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+		}
+	}
+
+	provinces = {
+		1172 1653 1196 1114 4501 19562 10346 19564 1522
+	}
+	manpower = 2150196
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

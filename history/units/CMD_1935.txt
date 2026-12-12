@@ -35,7 +35,7 @@ units = {
 	
 	division = {
 		name = "I Batallón de Gendarmería"
-		location = 5165
+		location = 17525
 		division_template = "Batallón de Gendarmería del Chaco"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5

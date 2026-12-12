@@ -1,0 +1,26 @@
+state = { #Population Done
+	id = 1505
+	name = "STATE_1505"
+	manpower = 104049
+
+	state_category = rural
+
+	history = {
+		owner = ARG
+		add_core_of = ARG
+		buildings = {
+			infrastructure = 2
+	industrial_complex = 1
+		}
+		victory_points = {
+			12970 3
+		}
+		victory_points = {
+			14950 4
+		}
+	}
+
+	provinces = {
+		5152 5219 12970 14918 14944 14949 14950 14955
+	}
+}

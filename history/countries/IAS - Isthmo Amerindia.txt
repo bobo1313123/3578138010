@@ -1,4 +1,4 @@
-﻿capital = 493 #Cartagena
+﻿capital = 1657 #Cartagena
 
 oob = "CHL_1936"
 

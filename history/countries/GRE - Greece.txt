@@ -1,4 +1,4 @@
-﻿capital = 47
+capital = 1262
 load_focus_tree = generic_focus
 oob = "GRE_1936"
 if = {
@@ -45,7 +45,6 @@ set_technology = {
 	tech_recon = 1
 	tech_trucks = 1
 	gw_artillery = 1
-	trench_warfare = 1
 	fuel_silos = 1
 	synth_oil_experiments = 1
 }
@@ -205,7 +204,7 @@ set_convoys = 10
 			}
 		}
 	
-		set_party_name = { ideology = Authoritarianism long_name = GRE_metaxas_party_long name = GRE_metaxas_party }
+		set_party_name = { ideology = authoritarianism_small long_name = GRE_metaxas_party_long name = GRE_metaxas_party }
 	
 		set_variable = { var = GRE_debt_to_the_ifc_britain_var value = 5 }
 		set_variable = { var = GRE_debt_to_the_ifc_france_var value = 5 }
@@ -273,12 +272,7 @@ set_convoys = 10
 		support_weapons = 1
 
 		#doctrines
-		air_superiority = 1
-		grand_battle_plan = 1
-		trench_warfare = 1
 		
-		battlefleet_concentration = 1
-		convoy_sailing = 1
 
 		#electronics
 		electronic_mechanical_engineering = 1

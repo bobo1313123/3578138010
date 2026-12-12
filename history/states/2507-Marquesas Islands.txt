@@ -1,0 +1,26 @@
+state = {
+	id = 2507
+	name = "STATE_2507"
+	manpower = 6353
+	state_category = tiny_island
+
+	history = {
+		owner = FRA
+		add_core_of = USA
+		add_core_of = FRA
+		add_core_of = TAH
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+			19959 = {
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			19959 1
+		}
+	}
+	provinces = {
+		19952 19959
+	}
+}

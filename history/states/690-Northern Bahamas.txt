@@ -1,0 +1,39 @@
+state = { #Population Done
+	id = 690
+	name = "STATE_690"
+	manpower = 96738
+
+	state_category = small_island
+
+	history = {
+	owner = BAH
+	add_core_of = BAH
+		add_claim_by = ENG
+		buildings = {
+			infrastructure = 2
+			radar_station = 3
+			air_base = 2
+			10254 = {
+				naval_base = 1
+			}
+			4647 = {
+				naval_base = 1
+			}
+			7245 = {
+				naval_base = 1
+			}
+	industrial_complex = 1
+		}
+		victory_points = {
+			4647 1
+		}
+		victory_points = {
+			10254 3
+		}
+	}
+
+	provinces = {
+		4647 7245 10254
+	}
+
+}

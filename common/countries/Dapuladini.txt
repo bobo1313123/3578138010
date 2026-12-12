@@ -3,4 +3,4 @@
 graphical_culture = asian_gfx
 graphical_culture_2d = asian_2d	 
 	 
-color = { 3  41 171 } # { 76  97  121 }
+color = { 64 85 154 } # { 76  97  121 }

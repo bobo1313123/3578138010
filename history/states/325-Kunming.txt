@@ -1,0 +1,39 @@
+state = {
+	id = 325
+	name = "STATE_325"
+	resources = {
+		steel = 3
+		aluminium = 8
+		rubber = 4
+		tungsten = 4
+	}
+
+	history = {
+		owner = CHI
+		add_core_of = CHI
+		add_core_of = YUN
+		victory_points = {
+			7446 31
+		}
+		victory_points = {
+			19533 2
+		}
+		victory_points = {
+			19558 1
+		}
+		buildings = {
+			air_base = 2
+			infrastructure = 4
+			industrial_complex = 1
+		}
+		add_extra_state_shared_building_slots = 2
+	}
+
+	provinces = {
+		5756 7446 19533 19558
+	}
+	manpower = 1487495
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+	local_supplies = 0.000
+}

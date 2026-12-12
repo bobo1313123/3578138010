@@ -1,0 +1,24 @@
+state = {
+	id = 1984
+	name = "STATE_1984"
+	manpower = 207563
+
+
+	state_category = pastoral
+
+	history = {
+		owner = BUL
+		add_core_of = BUL
+		add_core_of = GRE
+		victory_points = {
+			893 3
+		}
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces = {
+		893 878
+	}
+}

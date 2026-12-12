@@ -1,0 +1,22 @@
+state = { #Population Done
+	id = 1448
+	name = "STATE_1448"
+manpower = 246118
+	state_category = rural
+	history = {
+		owner = TUR
+		add_core_of = TUR
+		add_core_of = RCA
+		add_core_of = ARM
+		victory_points = {
+			3714 2
+		}
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces = {
+		7454 789 11753 3714
+	}
+}

@@ -1,0 +1,32 @@
+state = {
+	id = 2202
+	name = "STATE_2202"
+	resources = {
+		oil = 4.000
+	}
+
+	history = {
+		owner = TRS
+		add_core_of = TRK
+		add_core_of = TRS
+		add_core_of = UZB
+		add_core_of = KKP
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			10435 1
+		}
+		victory_points = {
+			12324 3
+		}
+	}
+
+	provinces = {
+		1649 7618 10435 10485 12324 12465 18624 17294
+	}
+manpower = 235943
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

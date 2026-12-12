@@ -1,0 +1,30 @@
+state = {
+	id = 1673
+	name = "STATE_1673"
+	resources = {
+		tungsten = 39.000
+	}
+
+	history = {
+		owner = POR
+		add_core_of = IBR
+		add_core_of = POR
+		victory_points = {
+			924 3
+		}
+		victory_points = {
+			17983 1
+		}
+		buildings = {
+			infrastructure = 4
+		}
+	}
+
+	provinces = {
+		844 924 11768 17983
+	}
+	manpower = 384491
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

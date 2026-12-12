@@ -1,0 +1,28 @@
+state = {
+	id = 1126
+	name = "STATE_1126"
+
+	resources = {
+		steel = 4
+	}
+
+	history = {
+		owner = SYR
+		add_core_of = JOR
+		add_core_of = SYR
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			7170 1
+		}
+	}
+
+	provinces = {
+		7170 18591
+	}
+manpower = 150882
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

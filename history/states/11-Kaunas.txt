@@ -1,32 +1,29 @@
+state = {
+	id = 11
+	name = "STATE_11"
 
-state={
-	id=11
-	name="STATE_11"
+	resources = {
+		steel = 2
+	}
 
-	history={
+	history = {
 		owner = LIT
+		add_core_of = LIT
 		victory_points = {
-			6296 5
-		}
-		victory_points = {
-			9357 1 #Ukmerge
+			14574 10
 		}
 		buildings = {
-			infrastructure = 3
-			arms_factory = 1
-			industrial_complex = 3
-
+			infrastructure = 5
+	industrial_complex = 2
+	arms_factory = 1
 		}
-		add_core_of = LIT
-
 	}
 
-	provinces={
-		327 6296 6360 9357 9404 
+	provinces = {
+		14574
 	}
-
-	local_supplies=10.0 
-	manpower=971940
-	buildings_max_level_factor=1.000
-	state_category=town
+manpower = 183032
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+	local_supplies = 0.000
 }

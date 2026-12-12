@@ -1,0 +1,21 @@
+state = {
+	id = 741
+	name = "STATE_741"
+
+	history = {
+		owner = VIN
+		add_core_of = CAM
+		add_core_of = VIN
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		1620 7645 10204 12150 19016 19028
+	}
+	manpower = 88423
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+	local_supplies = 0.000
+}

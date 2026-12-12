@@ -1,0 +1,30 @@
+state = {
+	id = 1944
+	name = "STATE_1944"
+	resources = {
+		steel = 12.000
+	}
+
+	history = {
+		owner = RAJ
+		add_core_of = IND
+		add_core_of = RAJ
+		victory_points = {
+			1510 9
+		}
+		victory_points = {
+			12375 4
+		}
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces = {
+		1510 12375 18979
+	}
+	manpower = 2117997
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

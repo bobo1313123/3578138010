@@ -1,4 +1,4 @@
-﻿capital = 301 #Asuncion
+﻿capital = 1618 #Asuncion
 
 oob = "CHL_1936"
 

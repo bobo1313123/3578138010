@@ -1,0 +1,28 @@
+state = {
+	id = 1771
+	name = "STATE_1771"
+	manpower = 320385
+
+	state_category = large_town
+
+	history = {
+		owner = INS
+		add_core_of = INS
+		victory_points = {
+			12168 20
+		}
+		buildings = {
+			industrial_complex = 1
+			arms_factory = 1
+			infrastructure = 5
+			air_base = 1
+			12168 = {
+				bunker = 4
+			}
+		}
+	}
+
+	provinces = {
+		12168
+	}
+}

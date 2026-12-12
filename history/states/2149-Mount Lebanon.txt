@@ -1,0 +1,25 @@
+state = {
+	id = 2149
+	name = "STATE_2149"
+
+	history = {
+		owner = SYR
+		add_core_of = LEB
+		add_core_of = SYR
+		buildings = {
+			infrastructure = 4
+			air_base = 2
+		}
+		victory_points = {
+			792 1
+		}
+	}
+
+	provinces = {
+		792 18592
+	}
+manpower = 446078
+	buildings_max_level_factor = 1.000
+	state_category = rural
+	local_supplies = 0.000
+}

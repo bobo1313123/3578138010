@@ -1,0 +1,55 @@
+#瑟姆恐慌
+POL_Sejm_panic = {
+	icon = GFX_idea_Sejm_panic
+	#enable = {  }
+	political_power_cost = POL_political_power_cost
+	improve_relations_maintain_cost_factor = POL_improve_relations_maintain_cost_factor
+	trade_opinion_factor = POL_trade_opinion_factor
+	mobilization_laws_cost_factor = POL_mobilization_laws_cost_factor
+	trade_laws_cost_factor = POL_trade_laws_cost_factor
+	economy_cost_factor = POL_economy_cost_factor
+}
+#街头斗殴
+POL_Street_brawl = {
+	icon = GFX_idea_Street_brawl
+	#enable = {  }
+	civilian_factory_use = POL_civilian_factory_use
+	stability_factor = POL_stability_factor
+	conscription_factor = POL_conscription_factor
+	monthly_population = POL_monthly_population
+	mobilization_speed = POL_mobilization_speed
+	weekly_manpower = POL_weekly_manpower
+	industrial_capacity_factory = POL_industrial_capacity_factory
+	industrial_capacity_dockyard = POL_industrial_capacity_dockyard
+	production_speed_buildings_factor = POL_production_speed_buildings_factor
+	local_resources_factor = POL_local_resources_factor
+}
+#腐烂生蛆的血肉长城
+POL_Ramparts_of_Rotting_Flesh = {
+	icon = GFX_idea_Ramparts_of_Rotting_Flesh
+	#enable = {  }
+	conscription = POL_conscription
+	training_time_army_factor = POL_training_time_army_factor
+	army_org_factor = POL_army_org_factor
+	army_morale_factor = POL_army_morale_factor
+	land_reinforce_rate = POL_land_reinforce_rate
+	military_leader_cost_factor = POL_military_leader_cost_factor
+	army_attack_factor = POL_army_attack_factor
+	army_defence_factor = POL_army_defence_factor
+	army_core_attack_factor = POL_army_core_attack_factor
+	army_core_defence_factor = POL_army_core_defence_factor
+	experience_loss_factor = POL_experience_loss_factor
+	planning_speed = POL_planning_speed
+	max_planning_factor = POL_max_planning_factor
+	max_dig_in_factor = POL_max_dig_in_factor
+	resistance_growth_on_our_occupied_states = POL_resistance_growth_on_our_occupied_states
+}
+#人心欲壑
+POL_trench_desire = {
+	icon = GFX_modifier_POL_trench_desire
+	#enable = {  }
+	political_power_factor = POL_political_power_factor
+	consumer_goods_expected_value = POL_consumer_goods_expected_value
+	consumer_goods_factor = POL_consumer_goods_factor
+	research_speed_factor = POL_research_speed_factor
+}

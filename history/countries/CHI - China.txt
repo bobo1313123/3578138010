@@ -1,34 +1,13 @@
-﻿capital = 608 #北京
-
-oob = "CHI_1936"
-if = {
-	limit = { has_dlc = "Man the Guns" }
-		set_naval_oob = "CHI_1936_naval_mtg"
-	else = {
-		set_naval_oob = "CHI_1936_naval_legacy"
-	}
-}
-if = {
-	limit = { has_dlc = "By Blood Alone" }
-		set_air_oob = "CHI_1936_air_bba"
-	else = {
-		set_air_oob = "CHI_1936_air_legacy"
-		set_technology = {
-			early_fighter = 1
-			early_bomber = 1
-		}
-	}
-}
-set_cosmetic_tag = ROC_TangsDemo
-set_research_slots = 5
-
-#领导人
-recruit_character = CHI_Tang_Hualong #汤化龙
-
+capital = 608 #北京
 set_stability = 0.4
 set_war_support = 0.5
+starting_train_buffer = 0.7
+set_fuel_ratio = 0.5
+load_focus_tree = generic_focus
+set_research_slots = 5
+set_cosmetic_tag = ROC_TangsDemo
 
-# Starting tech
+### 初始科技 ###
 set_technology = {
 	infantry_weapons = 1
 	gw_artillery = 1
@@ -68,6 +47,9 @@ if = {
 		coastal_defense_ships = 1
 	}
 }
+
+### 领导人 ###
+recruit_character = CHI_Tang_Hualong #汤化龙
 
 add_ideas = {
 	### 初始民族精神 ###
@@ -1268,7 +1250,6 @@ if = {
 		basic_battery = 1
 		basic_cruiser_armor_scheme = 1
 		basic_heavy_battery = 1
-		basic_medium_battery = 1
 		basic_light_battery = 1
 		basic_heavy_armor_scheme = 1
 		early_ship_hull_submarine = 1
@@ -1281,7 +1262,5 @@ if = {
 		basic_ship_hull_heavy = 1
 		mtg_transport = 1
 		coastal_defense_ships = 1
-		improved_airplane_launcher = 1
 	}
-	set_naval_oob = "ITA_1936_naval_mtg"
 }

@@ -1,0 +1,30 @@
+state = {
+	id = 2128
+	name = "STATE_2128"
+	manpower = 35620
+
+
+	state_category = enclave
+
+	history = {
+		owner = GER
+		add_core_of = SWI
+		add_core_of = GER
+		add_core_of = SPT
+		add_core_of = WUR
+		buildings = {
+			infrastructure = 5
+			anti_air_building = 1
+			15831 = {
+				bunker = 5
+			}
+		}
+		victory_points = {
+			15831 3
+		}
+	}
+
+	provinces = {
+		15831
+	}
+}

@@ -1,0 +1,32 @@
+state = {
+	id = 876
+	name = "STATE_876"
+
+	resources = {
+		rubber = 4
+	}
+
+	history = {
+		owner = VIN
+		add_core_of = VIN
+		add_core_of = CAM
+		buildings = {
+			infrastructure = 2
+			radar_station = 1
+			7432 = {
+				naval_base = 2
+			}
+		}
+		victory_points = {
+			7432 1
+		}
+	}
+
+	provinces = {
+		7404 7432 10317
+	}
+	manpower = 302529
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

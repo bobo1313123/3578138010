@@ -1,0 +1,11 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			every_country = {
+				set_variable = { TFE_intro_tab = 1 }
+				set_variable = { TFE_intro_chapter = 1 }
+				set_variable = { TFE_intro_dirty = 1 }
+			}
+		}
+	}
+}

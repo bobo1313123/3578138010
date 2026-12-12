@@ -1,0 +1,22 @@
+state = {
+	id = 2323
+	name = "STATE_2323"
+	state_category = town
+
+	history = {
+		owner = TUR
+		add_core_of = GRE
+		add_core_of = TUR
+		add_core_of = CYP
+		buildings = {
+			infrastructure = 5
+		}
+		add_claim_by = TUR
+	}
+
+	provinces = {
+		19369
+	}
+manpower = 9742
+	buildings_max_level_factor = 1.000
+}

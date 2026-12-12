@@ -1,3 +1,7 @@
+focus = {
+	current = "USA_Political_rotation_end"
+	progress = 0
+}
 division_template = {
 	name = "Infantry Division2"
 	is_locked = yes
@@ -87,7 +91,7 @@ division_template = {
 units = {
 
 	division = {
-		name = "第一装甲师“老勇士”"
+		name = "第一游骑兵团"
 		location = 4760
 		division_template = "Motorized Light Tank Division"
 		start_experience_factor = 1
@@ -100,7 +104,7 @@ units = {
 	}
 
 	division = {
-		name = "第二装甲师“地狱之轮”"
+		name = "第二装甲师"
 		location = 4830
 		division_template = "Motorized Light Tank Division"
 		start_experience_factor = 1
@@ -127,7 +131,7 @@ units = {
 
 	division = {
 		name = "第2先锋步兵师“彩虹师”"
-		location = 10333
+		location = 598
 		division_template = "Infantry Division2"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
@@ -138,7 +142,7 @@ units = {
 	}
 	
 	division = {
-		name = "第3先锋步兵师"
+		name = "第3先锋步兵师“黑马军团”"
 		location = 12586
 		division_template = "Infantry Division2"
 		start_experience_factor = 0.2
@@ -296,6 +300,14 @@ units = {
 	#九步
 	division = {
 		name = "美利坚联邦国防军步兵第1师"
+		location = 11817
+		division_template = "Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+
+	division = {
+		name = "美利坚联邦国防军步兵第1师"
 		location = 702
 		division_template = "Infantry Division"
 		start_experience_factor = 0.2
@@ -304,23 +316,23 @@ units = {
 
 	division = {
 		name = "美利坚联邦国防军步兵第2师"
-		location = 1534
+		location = 3602
 		division_template = "Infantry Division"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 	}
 
 	division = {
-		name = "美利坚联邦国防军步兵第3师“坚如磐石”"
-		location = 4449
+		name = "美利坚联邦国防军步兵第3师"
+		location = 6778
 		division_template = "Infantry Division"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 	}
 
 	division = {
-		name = "美利坚联邦国防军步兵第4师“常春藤”"
-		location = 4449
+		name = "美利坚联邦国防军步兵第4师"
+		location = 9754
 		division_template = "Infantry Division"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
@@ -328,7 +340,7 @@ units = {
 
 	division = {
 		name = "美利坚联邦国防军步兵第5师"
-		location = 4540
+		location = 6916
 		division_template = "Infantry Division"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
@@ -336,7 +348,7 @@ units = {
 
 	division = {
 		name = "美利坚联邦国防军步兵第6师"
-		location = 4569
+		location = 11662
 		division_template = "Infantry Division"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
@@ -392,7 +404,7 @@ units = {
 
 	division = {
 		name = "美利坚联邦国防军步兵第13师"
-		location = 6823
+		location = 9721
 		division_template = "Infantry Division"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
@@ -416,7 +428,7 @@ units = {
 
 	division = {
 		name = "美利坚联邦国防军步兵第16师"
-		location = 7466
+		location = 10381
 		division_template = "Infantry Division"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
@@ -448,7 +460,7 @@ units = {
 
 	division = {
 		name = "美利坚联邦国防军步兵第19师"
-		location = 12405
+		location = 3880
 		division_template = "Infantry Division"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
@@ -464,7 +476,7 @@ units = {
 
 	division = {
 		name = "美利坚联邦国防军步兵第22师"
-		location = 11888
+		location = 6795
 		division_template = "Infantry Division"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
@@ -512,7 +524,7 @@ units = {
 
 	division = {
 		name = "美利坚联邦国防军步兵第28师"
-		location = 3957
+		location = 11722
 		division_template = "Infantry Division"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
@@ -520,7 +532,7 @@ units = {
 
 	division = {
 		name = "美利坚联邦国防军步兵第29师"
-		location = 11892
+		location = 9708
 		division_template = "Infantry Division"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
@@ -528,7 +540,7 @@ units = {
 
 	division = {
 		name = "美利坚联邦国防军步兵第30师"
-		location = 11892
+		location = 11665
 		division_template = "Infantry Division"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
@@ -536,8 +548,8 @@ units = {
 
 	#六坦
 	division = {
-		name = "第1机械化师"
-		location = 3917
+		name = "第1游骑兵机械化师"
+		location = 1436
 		division_template = "Medium Armor Division"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
@@ -547,8 +559,8 @@ units = {
 	}
 
 	division = {
-		name = "第2机械化师"
-		location = 7646
+		name = "第2游骑兵机械化师"
+		location = 3747
 		division_template = "Medium Armor Division"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
@@ -558,8 +570,8 @@ units = {
 	}
 
 	division = {
-		name = "第3机械化师"
-		location = 7466
+		name = "第3游骑兵机械化师"
+		location = 9693
 		division_template = "Medium Armor Division"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
@@ -569,7 +581,7 @@ units = {
 	}
 
 	division = {
-		name = "第4机械化师"
+		name = "第4游骑兵机械化师"
 		location = 7528
 		division_template = "Medium Armor Division"
 		start_experience_factor = 0.2
@@ -580,7 +592,7 @@ units = {
 	}
 
 	division = {
-		name = "第5机械化师"
+		name = "第5游骑兵机械化师"
 		location = 9760
 		division_template = "Medium Armor Division"
 		start_experience_factor = 0.2
@@ -592,8 +604,8 @@ units = {
 
 	#空降兵
 	division = {
-		name = "第101空降师“呼啸之鹰”"
-		location = 3917
+		name = "第101空降师"
+		location = 3702
 		division_template = "Pratrooper Division"
 		start_experience_factor = 1
 		start_equipment_factor = 1
@@ -601,7 +613,7 @@ units = {
 
 	division = {
 		name = "第102空降师"
-		location = 7646
+		location = 4445
 		division_template = "Pratrooper Division"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
@@ -609,7 +621,7 @@ units = {
 
 	division = {
 		name = "第103空降师"
-		location = 7466
+		location = 6717
 		division_template = "Pratrooper Division"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
@@ -641,7 +653,7 @@ units = {
 	}
 
 	division = {
-		name = "第1海军陆战师“大红一师”"
+		name = "第1海军陆战师"
 		location = 1582
 		division_template = "Marine Division"
 		start_experience_factor = 0.2

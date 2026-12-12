@@ -1,0 +1,42 @@
+ideas = {
+	country = {
+		### 初始民族精神 ###
+		#剥削机构
+		FWA_exploitation_institutions = {
+			on_add = { log = "[GetLogRoot]: add idea FWA_exploitation_institutions" }
+			picture = exploitation_institutions
+			allowed = { always = no }
+			modifier = {
+				local_resources_factor = 0.15
+				production_speed_buildings_factor = -0.40
+				extra_trade_to_overlord_factor = 1.50
+				cic_to_overlord_factor = 0.30
+				mic_to_overlord_factor = 0.30
+			}
+		}
+		#《新土著条例试行》
+		FWA_new_native_ordinance = {
+			on_add = { log = "[GetLogRoot]: add idea FWA_new_native_ordinance" }
+			picture = new_native_ordinance
+			allowed = { always = no }
+			modifier = {
+				stability_factor = -0.35
+				monthly_population = -0.15
+				consumer_goods_factor = -0.20
+				production_speed_rail_way_factor = 0.15
+			}
+		}
+		#桀骜不驯的驻军
+		FWA_unruly_garrison = {
+			on_add = { log = "[GetLogRoot]: add idea FWA_unruly_garrison" }
+			picture = unruly_garrison
+			allowed = { always = no }
+			modifier = {
+				army_infantry_attack_factor = 0.05
+				army_infantry_defence_factor = 0.05
+				conscription_factor = -1.0
+				custom_modifier_tooltip = FWA_unruly_garrison_tip
+			}
+		}
+	}
+}

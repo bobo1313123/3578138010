@@ -1,0 +1,29 @@
+state = {
+	id = 951
+	name = "STATE_951"
+
+	history = {
+		owner = USA
+		add_core_of = USA
+		buildings = {
+			infrastructure = 5
+		}
+		victory_points = {
+			3712 5
+		}
+		victory_points = {
+			3715 5
+		}
+		victory_points = {
+			10481 1
+		}
+	}
+
+	provinces = {
+		733 3712 3715 10481
+	}
+	manpower = 478408
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

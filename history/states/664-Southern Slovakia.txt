@@ -1,54 +1,33 @@
-state = {
-
+state = { #Population Done
 	id = 664
-
 	name = "STATE_664"
-
-	manpower = 854300
-
+	manpower = 970593
 	resources = {
-		steel = 13 # was: 20
-		chromium = 3 # was: 4
+		steel = 20
+		chromium = 4
 	}
-	
-	state_category = town
-	
-	history = {
 
+	state_category = town
+
+	history = {
 		owner = HUN
 		add_core_of = HUN
 		add_core_of = SLO
 		buildings = {
-			infrastructure = 3 #was: 6
-			industrial_complex = 3
+			infrastructure = 5
 		}
-
 		victory_points = {
-			6573 1 # Kosice
+			3716 2
 		}
-
-		# This should isntead be reclaimable through Hungarian focuses with ww
-		IF = {
-			limit = {
-				NOT = {
-					has_dlc = "Gotterdammerung"
-				}
-			}
-			add_claim_by = HUN
+		victory_points = {
+			6573 10
 		}
-		
-
-		1939.3.14 = {
-			owner = HUN
-			add_core_of = HUN
-			controller = HUN
-			remove_claim_by = HUN
+		victory_points = {
+			11679 2
 		}
 	}
-	
+
 	provinces = {
-		3565 3716 6561 6573 9537 11679 
+		3716 6561 6573 9537 11679
 	}
-
-	local_supplies = 3.0 
 }

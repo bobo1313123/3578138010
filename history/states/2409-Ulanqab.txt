@@ -1,0 +1,28 @@
+state = {
+	id = 2409
+	name = "STATE_2409"
+	resources = {
+		steel = 1
+	}
+
+	history = {
+		owner = CHI
+		add_core_of = CHI
+		add_core_of = SHX
+		add_core_of = MEN
+		victory_points = {
+			7048 1
+		}
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		1723 2087 4525 7048 10629 12331 12609 12880
+	}
+	manpower = 219926
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+	local_supplies = 0.000
+}

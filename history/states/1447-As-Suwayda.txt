@@ -1,0 +1,24 @@
+state = { #Population Done
+	id = 1447
+	name = "STATE_1447"
+manpower = 68390
+	state_category = rural
+	history = {
+		owner = SYR
+		add_core_of = SYR
+		add_core_of = SNS
+		buildings = {
+			infrastructure = 2
+			16268 = {
+				bunker = 4
+			}
+		}
+		victory_points = {
+			16268 5
+		}
+	}
+
+	provinces = {
+		16268 4486 16267
+	}
+}

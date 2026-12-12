@@ -1,4 +1,4 @@
-﻿division_template = {
+division_template = {
 	name = "División de Infantería del Altiplano"
 	
 	regiments = {
@@ -45,7 +45,7 @@ division_template = {
 units = {
 	division = {
 		name = "1.a División de Infantería del Altiplano"
-		location = 5230
+		location = 10996
 		division_template = "División de Infantería del Altiplano"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -63,7 +63,7 @@ units = {
 
 	division = {
 		name = "3.a División de Infantería del Altiplano"
-		location = 2174
+		location = 17489
 		division_template = "División de Infantería del Altiplano"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -72,7 +72,7 @@ units = {
 
 	division = {
 		name = "4.a División de Infantería del Altiplano"
-		location = 5179
+		location = 17512
 		division_template = "División de Infantería del Altiplano"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -81,7 +81,7 @@ units = {
 
 	division = {
 		name = "5.a División de Infantería del Altiplano"
-		location = 8157
+		location = 17545
 		division_template = "División de Infantería del Altiplano"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -91,7 +91,7 @@ units = {
 
 	division = {
 		name = "1.a División de Infantería de Reserva"
-		location = 10938
+		location = 17528
 		division_template = "División de Infantería de Reserva"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -100,7 +100,7 @@ units = {
 
 	division = {
 		name = "2.a División de Infantería de Reserva"
-		location = 10952
+		location = 15338
 		division_template = "División de Infantería de Reserva"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -109,7 +109,7 @@ units = {
 
 	division = {
 		name = "3.a División de Infantería de Reserva"
-		location = 10987
+		location = 17488
 		division_template = "División de Infantería de Reserva"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -118,7 +118,7 @@ units = {
 
 	division = {
 		name = "4.a División de Infantería de Reserva"
-		location = 12979
+		location = 15355
 		division_template = "División de Infantería de Reserva"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -127,7 +127,7 @@ units = {
 
 	division = {
 		name = "5.a División de Infantería de Reserva"
-		location = 2160
+		location = 5230
 		division_template = "División de Infantería de Reserva"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -137,7 +137,7 @@ units = {
 
 	division = {
 		name = "1.a División de Caballería del Chaco"
-		location = 5131
+		location = 14887
 		division_template = "División de Caballería del Chaco"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -146,7 +146,7 @@ units = {
 
 	division = {
 		name = "2.a División de Caballería del Chaco"
-		location = 8217
+		location = 13195
 		division_template = "División de Caballería del Chaco"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5

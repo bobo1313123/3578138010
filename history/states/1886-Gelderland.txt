@@ -1,0 +1,36 @@
+state = { #Population Done
+	id = 1886
+	name = "STATE_1886"
+	manpower = 1683407
+
+	state_category = town
+
+	history = {
+		owner = HOL
+		add_core_of = HOL
+		victory_points = {
+			6241 5
+		}
+		victory_points = {
+			6286 5
+		}
+		victory_points = {
+			11456 10
+		}
+		victory_points = {
+			13295 4
+		}
+		victory_points = {
+			15673 1
+		}
+		buildings = {
+			infrastructure = 5
+		}
+	}
+	resources = {
+	}
+
+	provinces = {
+		15673 15672 6286 9403 13295 9363 6241 11456
+	}
+}

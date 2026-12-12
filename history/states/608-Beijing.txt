@@ -1,32 +1,29 @@
+state = {
+	id = 608
+	name = "STATE_608"
 
-state={
-	id=608
-	name="STATE_608"
-	manpower = 9648400
-	
-	state_category = large_city
-
-	history={
+	history = {
 		owner = CHI
 		add_core_of = CHI
-		add_core_of = PRC
 		buildings = {
-			infrastructure = 3 #was: 5
-			industrial_complex = 2
+			infrastructure = 5
 			air_base = 3
-			10068 = {
-				naval_base = 2
-			}
-			
+			industrial_complex = 1
+			arms_factory = 1
 		}
 		victory_points = {
-			9843 20
+			9843 42
 		}
 	}
 
-	provinces={
-		9843 11761 13397 13398 13399 13400 13401 13402 13403 13404 13405 4140
+	resources = {
+		steel = 9
 	}
 
-	local_supplies=1.0 
+	provinces = {
+		9843 19772
+	}
+	manpower = 1974212
+	buildings_max_level_factor = 1.000
+	state_category = city
 }

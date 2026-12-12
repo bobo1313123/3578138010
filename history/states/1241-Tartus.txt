@@ -1,0 +1,27 @@
+state = {
+	id = 1241
+	name = "STATE_1241"
+
+	history = {
+		owner = SYR
+		add_core_of = SYR
+		victory_points = {
+			10087 2
+		}
+		victory_points = {
+			14683 1
+		}
+		buildings = {
+			infrastructure = 4
+			dockyard = 2
+		}
+	}
+
+	provinces = {
+		5528 10087 14683
+	}
+manpower = 274247
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

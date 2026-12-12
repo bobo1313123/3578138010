@@ -1,0 +1,27 @@
+state = {
+	id = 2294
+	name = "STATE_2294"
+	resources = {
+		rubber = 4
+	}
+
+	history = {
+		owner = MAL
+		add_core_of = MAL
+		add_claim_by = MLY
+		victory_points = {
+			12905 1
+		}
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		12905 19242
+	}
+	manpower = 70588
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

@@ -1,0 +1,24 @@
+state = {
+	id = 1965
+	name = "STATE_1965"
+manpower = 584988
+
+	state_category = pastoral
+
+
+	history = {
+		owner = UKR
+		add_core_of = TNS
+		add_core_of = UKR
+		victory_points = {
+			3757 1
+		}
+		buildings = {
+			infrastructure = 4
+		}
+	}
+
+	provinces = {
+		3757 3575 16163
+	}
+}

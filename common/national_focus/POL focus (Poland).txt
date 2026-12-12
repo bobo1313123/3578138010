@@ -1,0 +1,300 @@
+focus_tree={
+	id = TFE_poland_focus
+	country={
+		factor = 0
+		modifier={
+			add = 500
+			tag = POL
+		}
+	}
+	initial_show_position = {
+		x = 12
+		y = 0
+		offset = {
+			x = 0
+			y = 0
+			trigger = { }
+		}
+	}
+	#不能妥协的斗争
+	focus = {
+		id = POL_refuse_to_compromise
+		icon = GFX_goal_POL_refuse_to_compromise
+		cost = 2
+		x = 12
+		y = 0
+		allow_branch = {
+			has_government = Progressivism
+		}
+		available = {
+			has_government = Progressivism
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 30
+			country_event = {
+				id = tfe_poland_focus.1
+				days = 3
+			}
+		}
+	}
+	#嘉赏基本盘
+	focus = {
+		id = POL_reward_the_base
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = POL_refuse_to_compromise }
+		relative_position_id = POL_refuse_to_compromise
+		cost = 2
+		x = -4
+		y = 1
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = POL_trench_desire_template
+					add_idea = POL_reward_the_base_idea
+				}
+			}
+			hidden_effect = {
+				add_to_variable = {
+					var = POL_consumer_goods_expected_value
+					value = 0.03
+				}
+				add_to_variable = {
+					var = POL_political_power_factor
+					value = 0.10
+				}
+			}
+		}
+	}
+	#游说旁观者
+	focus = {
+		id = POL_Lobbying_onlookers
+		icon = GFX_goal_POL_Lobbying_onlookers
+		prerequisite = { focus = POL_refuse_to_compromise }
+		relative_position_id = POL_refuse_to_compromise
+		cost = 3
+		x = 0
+		y = 1
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = -25
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = POL_Street_brawl_template
+					add_idea = POL_Lobbying_onlookers_idea
+				}
+				swap_ideas = {
+					remove_idea = POL_trench_desire_template
+					add_idea = POL_Lobbying_onlookers_idea_2
+				}
+			}
+			hidden_effect = {
+				add_to_variable = {
+					var = POL_civilian_factory_use
+					value = -3
+				}
+				add_to_variable = {
+					var = POL_stability_factor
+					value = 0.05
+				}
+				add_to_variable = {
+					var = POL_mobilization_speed
+					value = 0.15
+				}
+				add_to_variable = {
+					var = POL_consumer_goods_expected_value
+					value = -0.05
+				}
+			}
+		}
+	}
+	#驱离示威者
+	focus = {
+		id = POL_Disperse_protesters
+		icon = GFX_goal_POL_Disperse_protesters
+		prerequisite = { focus = POL_refuse_to_compromise }
+		relative_position_id = POL_refuse_to_compromise
+		cost = 2
+		x = 4
+		y = 1
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_manpower = -1528
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = POL_Sejm_panic_template
+					add_idea = POL_Disperse_protesters_idea
+				}
+			}
+			hidden_effect = {
+				add_to_variable = {
+					var = POL_political_power_cost
+					value = -0.1
+				}
+			}
+			country_event = {
+				id = tfe_poland_focus.2
+				days = 2
+			}
+		}
+	}
+	#赎地分发
+	focus = {
+		id = POL_Distribution_of_redeemed_land
+		icon = GFX_goal_POL_Distribution_of_redeemed_land
+		prerequisite = { focus = POL_reward_the_base }
+		relative_position_id = POL_refuse_to_compromise
+		mutually_exclusive = { focus = POL_Mythologizing_Marshal_Again }
+		cost = 2
+		x = -6
+		y = 2
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			BLR = {
+				add_stability = -0.08
+			}
+			PUK = {
+				add_stability = -0.08
+			}
+			add_political_power = -15
+			add_popularity = {
+				ideology = Progressivism
+				popularity = 0.06
+			}
+			add_stability = 0.08
+		}
+	}
+	#再冠元帅
+	focus = {
+		id = POL_Mythologizing_Marshal_Again
+		icon = GFX_goal_POL_Mythologizing_Marshal_Again
+		prerequisite = { focus = POL_reward_the_base focus = POL_Disperse_protesters }
+		relative_position_id = POL_refuse_to_compromise
+		mutually_exclusive = { focus = POL_Distribution_of_redeemed_land }
+		cost = 3
+		x = -2
+		y = 2
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = POL_Ramparts_of_Rotting_Flesh_template
+					add_idea = POL_Mythologizing_Marshal_Again_idea
+				}
+			}
+			hidden_effect = {
+				add_to_variable = {
+					var = POL_training_time_army_factor
+					value = -0.15
+				}
+				add_to_variable = {
+					var = POL_army_org_factor
+					value = 0.05
+				}
+				add_to_variable = {
+					var = POL_planning_speed
+					value = 0.10
+				}
+				add_to_variable = {
+					var = POL_max_planning_factor
+					value = 0.05
+				}
+			}
+			country_event = {
+				id = tfe_poland_focus.3
+				days = 2
+			}
+		}
+	}
+	#联合人民党派系
+	focus = {
+		id = POL_Unite_Peoples_Party
+		icon = GFX_goal_POL_Unite_Peoples_Party
+		prerequisite = { focus = POL_Lobbying_onlookers }
+		relative_position_id = POL_refuse_to_compromise
+		cost = 2
+		x = 0
+		y = 2
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			custom_effect_tooltip = Democracy_add_to_coalition
+			hidden_effect = {
+				POL = {
+					set_temp_variable = { coalition_partner_var = token:Democracy }
+					add_to_coalition = yes
+				}
+				add_to_variable = {
+					var = POL_weekly_manpower
+					value = 45
+				}
+				add_to_variable = {
+					var = POL_monthly_population
+					value = 0.07
+				}
+				add_to_variable = {
+					var = POL_political_power_cost
+					value = -0.05
+				}
+				add_to_variable = {
+					var = POL_mobilization_laws_cost_factor
+					value = -0.10
+				}
+				add_to_variable = {
+					var = POL_trade_laws_cost_factor
+					value = -0.10
+				}
+				add_to_variable = {
+					var = POL_economy_cost_factor
+					value = -0.10
+				}
+			}
+			add_popularity = {
+				ideology = Progressivism
+				popularity = 0.05
+			}
+			add_political_power = 45
+			add_stability = -0.10
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = POL_Street_brawl_template
+					add_idea = POL_Unite_Peoples_Party_idea
+				}
+				swap_ideas = {
+					remove_idea = POL_Sejm_panic_template
+					add_idea = POL_Unite_Peoples_Party_idea_2
+				}
+			}
+		}
+	}
+	#认同部分诉求…
+	focus = {
+		id = POL_Agree_with_some_of_demands
+		icon = GFX_goal_POL_Agree_with_some_of_demands
+		prerequisite = { focus = POL_Lobbying_onlookers focus = POL_Disperse_protesters }
+		relative_position_id = POL_refuse_to_compromise
+		mutually_exclusive = { focus = POL_Fortifying_Piekna_Street }
+		cost = 2
+		x = 2
+		y = 2
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			
+		}
+	}
+	#在皮克纳街设防
+	focus = {
+		id = POL_Fortifying_Piekna_Street
+		icon = GFX_goal_POL_Fortifying_Piekna_Street
+		prerequisite = { focus = POL_Disperse_protesters }
+		relative_position_id = POL_refuse_to_compromise
+		mutually_exclusive = { focus = POL_Agree_with_some_of_demands }
+		cost = 2
+		x = 6
+		y = 2
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			
+		}
+	}
+}

@@ -1,0 +1,27 @@
+state = {
+	id = 1161
+	name = "STATE_1161"
+
+	history = {
+		owner = FRA
+		add_core_of = ILG
+		add_core_of = FRA
+		add_core_of = ALG
+		buildings = {
+			infrastructure = 4
+		}
+		victory_points = {
+			11939 1
+		}
+		victory_points = {
+			18085 4
+		}
+	}
+
+	provinces = {
+		18085 11939
+	}
+	manpower = 763788
+	buildings_max_level_factor = 1.000
+	state_category = rural
+}

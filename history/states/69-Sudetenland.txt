@@ -1,0 +1,45 @@
+state = { #Population Done
+	id = 69
+	name = "STATE_69"
+
+	resources = {
+		steel = 8
+	}
+
+	manpower = 4692523
+	state_category = town
+
+	history = {
+		owner = CZE
+		add_core_of = CZE
+		add_core_of = AUS
+		add_core_of = GER
+		victory_points = {
+			3583 4
+		}
+		victory_points = {
+			3585 5
+		}
+		victory_points = {
+			6470 2
+		}
+		victory_points = {
+			11401 7
+		}
+		victory_points = {
+			11432 7
+		}
+
+		buildings = {
+			infrastructure = 5
+			air_base = 2
+			nuclear_reactor = 1
+	industrial_complex = 4
+	arms_factory = 1
+		}
+	}
+
+	provinces = {
+		421 424 469 3414 3418 3583 3585 6470 6485 7857 9555 11401 11414 11432
+	}
+}

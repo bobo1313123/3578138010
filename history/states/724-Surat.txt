@@ -1,0 +1,37 @@
+state = {
+	id = 724
+	name = "STATE_724"
+	resources = {
+		rubber = 8
+		tungsten = 4
+		steel = 2
+	}
+
+	history = {
+		owner = SIA
+		add_core_of = THA
+		add_core_of = SIA
+		buildings = {
+			infrastructure = 5
+			radar_station = 1
+			air_base = 2
+			12201 = {
+				naval_base = 2
+			}
+		}
+		victory_points = {
+			1337 1
+		}
+		victory_points = {
+			12201 5
+		}
+	}
+
+	provinces = {
+		1281 1337 1394 4312 12201 19033 19147
+	}
+	manpower = 641534
+	buildings_max_level_factor = 1.000
+	state_category = rural
+	local_supplies = 0.000
+}

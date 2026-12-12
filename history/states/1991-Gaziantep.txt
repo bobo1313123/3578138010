@@ -1,0 +1,29 @@
+state = {
+	id = 1991
+	name = "STATE_1991"
+manpower = 390007
+
+
+	state_category = town
+
+	history = {
+		owner = TUR
+		add_core_of = TUR
+		victory_points = {
+			3889 3
+		}
+		victory_points = {
+			9912 2
+		}
+		victory_points = {
+			16245 10
+		}
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces = {
+		3889 16245 9893 9912 16244
+	}
+}

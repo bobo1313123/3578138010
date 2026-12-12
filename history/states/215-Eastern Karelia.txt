@@ -1,27 +1,40 @@
-state={
-	id=215
-	name="STATE_215"
-	resources={
-		steel=30 # was: 52.000
+state = {
+	id = 215
+	name = "STATE_215"
+	resources = {
+		steel = 18.000
 	}
 
-	history={
+	history = {
 		owner = SOV
-		buildings = {
-			infrastructure = 2
-
-		}
+		add_core_of = FIN
 		add_core_of = SOV
 		add_core_of = KAR
+		victory_points = {
+			3121 1
+		}
+		victory_points = {
+			9045 1
+		}
+		victory_points = {
+			9195 3
+		}
+		buildings = {
+			infrastructure = 4
+			anti_air_building = 2
+			11212 = { bunker = 3 }
+			11175 = { bunker = 3 }
+			6021 = { bunker = 3 }
+			94 = { bunker = 3 }
+		}
+		add_extra_state_shared_building_slots = 1
 	}
 
-	provinces={
-		36 80 86 94 134 155 157 170 176 2998 3008 3067 3071 3078 3189 6021 6029 6090 6096 6098 6159 6175 9045 9055 9074 9119 9195 9198 11045 11054 11094 11096 11146 11175 11181 11212 13130 
+	provinces = {
+		3 15 86 94 170 176 3008 3078 3121 3189 6021 6029 6090 6096 6159 9045 9055 9162 9195 11045 11094 11175 11212 18443
 	}
-	manpower=214858
-	
-	state_category = rural
-	buildings_max_level_factor=1.000
-
-	local_supplies=0.0 
+	manpower = 118369
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
 }

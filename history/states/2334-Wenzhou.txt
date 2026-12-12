@@ -1,0 +1,36 @@
+state = {
+	id = 2334
+	name = "STATE_2334"
+
+	history = {
+		owner = ZJG
+		add_core_of = ZJG
+		buildings = {
+			infrastructure = 3
+			1055 = {
+				naval_base = 2
+			}
+		}
+		victory_points = {
+			1055 19
+		}
+		victory_points = {
+			1195 2
+		}
+		victory_points = {
+			4013 5
+		}
+		victory_points = {
+			19504 2
+		}
+			add_claim_by = CHI
+}
+
+	provinces = {
+		1055 4013 1195 7086 11947 11920 19504 9972
+	}
+	manpower = 4124883
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+	local_supplies = 0.000
+}

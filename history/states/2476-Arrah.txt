@@ -1,0 +1,36 @@
+state = {
+	id = 2476
+	name = "STATE_2476"
+
+	history = {
+		owner = RAJ
+		add_core_of = IND
+		add_core_of = RAJ
+		victory_points = {
+			1569 1
+		}
+		victory_points = {
+			16100 7
+		}
+		victory_points = {
+			18914 3
+		}
+		buildings = {
+			infrastructure = 3
+			16100 = {
+				bunker = 3
+			}
+			18914 = {
+				bunker = 3
+			}
+		}
+	}
+
+	provinces = {
+		1569 16100 18914
+	}
+	manpower = 2910124
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

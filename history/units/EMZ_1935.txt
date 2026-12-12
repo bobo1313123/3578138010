@@ -1,4 +1,4 @@
-﻿division_template = {
+division_template = {
 	name = "División de Infantería Ecuatorial"
 	
 	regiments = {
@@ -24,7 +24,7 @@ division_template = {
 units = {
 	division = {
 		name = "1.a División de Infantería"
-		location = 5162
+		location = 15457
 		division_template = "División de Infantería Ecuatorial"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -33,7 +33,7 @@ units = {
 
 	division = {
 		name = "2.a División de Infantería"
-		location = 5162
+		location = 15458
 		division_template = "División de Infantería Ecuatorial"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5
@@ -42,7 +42,7 @@ units = {
 
 	division = {
 		name = "Brigada de Caballería"
-		location = 8213
+		location = 15456
 		division_template = "Brigada de Caballería Ecuatorial"
 		start_experience_factor = 0.1
 		start_equipment_factor = 0.5

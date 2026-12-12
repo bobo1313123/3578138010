@@ -1,0 +1,29 @@
+state = {
+	id = 113
+	name = "STATE_113"
+
+	history = {
+		owner = IRE
+		add_core_of = IRE
+		add_core_of = WLS
+		victory_points = {
+			11293 25
+		}
+		buildings = {
+			infrastructure = 5
+			air_base = 2
+			11293 = {
+				naval_base = 3
+			}
+	industrial_complex = 2
+	arms_factory = 1
+		}
+	}
+
+	provinces = {
+		11293
+	}
+manpower = 719011
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+}

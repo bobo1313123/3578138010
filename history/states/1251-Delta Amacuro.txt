@@ -1,0 +1,24 @@
+state = {
+	id = 1251
+	name = "STATE_1251"
+
+	history = {
+		owner = VEN
+		add_core_of = VEN
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			14424 3
+		}
+		add_extra_state_shared_building_slots = 1
+	}
+
+	provinces = {
+		10767 14424 17374
+	}
+	manpower = 15485
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

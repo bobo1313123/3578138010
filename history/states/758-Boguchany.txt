@@ -1,0 +1,26 @@
+state = { #Population Done
+	id = 758
+	name = "STATE_758"
+	provinces = {
+		4782 1697 1837 4842 7863 12523 7802
+	}
+	resources = {
+		oil = 8
+	}
+	history = {
+		owner = SOV
+		add_core_of = SBA
+		add_core_of = SOV
+		add_core_of = EVE
+		buildings = {
+			infrastructure = 2
+		}
+
+		victory_points = {
+			4782 4
+		}
+	}
+	state_category = rural
+	manpower = 70553
+	buildings_max_level_factor = 1.000
+}

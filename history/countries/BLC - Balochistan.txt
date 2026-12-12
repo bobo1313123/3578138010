@@ -1,4 +1,4 @@
-﻿capital = 988 
+﻿capital = 1533 
 
 set_research_slots = 2
 # Starting tech

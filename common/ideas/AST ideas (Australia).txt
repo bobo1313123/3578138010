@@ -1,0 +1,72 @@
+ideas = {
+	country = {
+		### 内战通用民族精神 ###
+		#太平洋条约
+		PAC_Pacific_Treaty = {
+			on_add = { log = "[GetLogRoot]: add idea PAC_Pacific_Treaty" }
+			picture = Pacific_Treaty
+			allowed = { always = no }
+			modifier = {
+				consumer_goods_factor = -0.08
+				political_power_factor = 0.10
+			}
+		}
+		### 初始民族精神 ###
+		#黄金，钢铁和羊毛
+		AST_gold_steel_and_wool = {
+			on_add = { log = "[GetLogRoot]: add idea AST_gold_steel_and_wool" }
+			picture = gold_steel_and_wool
+			allowed = { always = no }
+			modifier = {
+				local_resources_factor = 0.25
+				production_speed_buildings_factor = 0.05
+				consumer_goods_factor = 0.10
+			}
+		}
+		#澳新军团
+		AST_anzac = {
+			on_add = { log = "[GetLogRoot]: add idea AST_anzac" }
+			picture = anzac
+			allowed = { always = no }
+			modifier = {
+				send_volunteer_divisions_required = 3
+				army_attack_factor = 0.10
+				army_defence_factor = 0.10
+			}
+		}
+		#帝国的馈赠
+		AST_gift_of_the_empire = {
+			on_add = { log = "[GetLogRoot]: add idea AST_gift_of_the_empire" }
+			picture = gift_of_the_empire
+			allowed = { always = no }
+			modifier = {
+				industrial_capacity_dockyard = 0.10
+				industrial_capacity_factory = 0.05
+				research_speed_factor = 0.05
+				stability_factor = -0.05
+			}
+			equipment_bonus = {
+				ship_hull_carrier = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+				ship_hull_cruiser = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+				ship_hull_heavy = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+				ship_hull_light = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+				ship_hull_submarine = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+			}
+		}
+	}
+}

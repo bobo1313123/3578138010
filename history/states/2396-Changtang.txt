@@ -1,0 +1,20 @@
+state = {
+	id = 2396
+	name = "STATE_2396"
+	history = {
+		owner = TIB
+		add_core_of = TIB
+		buildings = {
+			infrastructure = 0
+		}
+			add_claim_by = CHI
+}
+	impassable = yes
+	provinces = {
+		5011
+	}
+	manpower = 366
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+	local_supplies = 0.000
+}

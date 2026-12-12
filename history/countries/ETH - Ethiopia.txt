@@ -1,4 +1,4 @@
-capital = 271
+capital = 1102
 load_focus_tree = generic_focus
 IF = {
 	limit = {
@@ -245,8 +245,6 @@ set_convoys = 5
 	set_technology = {
 
 		#doctrines
-		grand_battle_plan = 1
-		trench_warfare = 1
 
 		#electronics
 		electronic_mechanical_engineering = 1

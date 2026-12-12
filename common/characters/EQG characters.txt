@@ -1,0 +1,16 @@
+characters={
+	#领导人
+	#贡萨洛·奎波·德利亚诺
+	EQG_Gonzalo_Cuepo_Deliano = {
+   		name = EQG_Gonzalo_Cuepo_Deliano
+   		portraits = {
+   		    civilian = {
+   		        large = GFX_EQG_Emilio_Archinardo_large
+   		    }
+   		}
+   		country_leader = {
+   		    ideology = colonial_government_tttt
+   		    traits = { }
+   		}
+	}
+}

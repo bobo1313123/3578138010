@@ -1,0 +1,31 @@
+state = {
+	id = 812
+	name = "STATE_812"
+
+	history = {
+		owner = CHI
+		add_core_of = CHI
+		buildings = {
+			infrastructure = 5
+			10000 = {
+				naval_base = 4
+				coastal_bunker = 1
+			}
+			industrial_complex = 2
+		}
+		victory_points = {
+			10000 30
+		}
+		victory_points = {
+			19845 5
+		}
+	}
+
+	provinces = {
+		10000 19845 19857
+	}
+	manpower = 1764118
+	buildings_max_level_factor = 1.000
+	state_category = city
+	local_supplies = 0.000
+}

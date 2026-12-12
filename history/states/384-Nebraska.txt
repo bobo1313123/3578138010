@@ -1,27 +1,35 @@
+state = {
+	id = 384
+	name = "STATE_384"
 
-state={
-	id=384
-	name="STATE_384"
-	manpower = 1377962
-	
-	state_category = large_town
-
-	history={
+	history = {
 		owner = USA
-		buildings = {
-			infrastructure = 2
-			industrial_complex = 1
-		}
 		add_core_of = USA
-		victory_points = {
-			12586 10 
+		add_core_of = CSA
+		buildings = {
+			infrastructure = 4
 		}
-
+		victory_points = {
+			4749 1
+		}
+		victory_points = {
+			4760 1
+		}
+		victory_points = {
+			7852 3
+		}
+		victory_points = {
+			10676 5
+		}
+		victory_points = {
+			12586 15
+		}
 	}
 
-	provinces={
-		1683 3613 3708 3855 4749 4760 4830 7840 7852 10606 10676 12516 12586 
+	provinces = {
+		1683 3613 3855 4749 7840 7852 12516 12586 3708 4760 4830 10606 10676
 	}
-
-	local_supplies=0.0 
+	manpower = 1346898
+	buildings_max_level_factor = 1.000
+	state_category = town
 }

@@ -1,0 +1,35 @@
+state = {
+	id = 955
+	name = "STATE_955"
+	resources = {
+		steel = 2
+		aluminium = 1.5
+	}
+
+	history = {
+		owner = CHI
+		add_core_of = CHI
+		add_core_of = SHX
+		add_core_of = MEN
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			1959 1
+		}
+		victory_points = {
+			14948 2
+		}
+		victory_points = {
+			19563 1
+		}
+	}
+
+	provinces = {
+		1959 4960 8976 10854 12706 14948 16664 16696 19415 19541 19563 19595
+	}
+	manpower = 264059
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

@@ -1,62 +1,15 @@
-﻿capital = 797
-load_focus_tree = generic_focus
-set_autonomy = {
-	target = SYR
-	autonomous_state = autonomy_colony
-	freedom_level = 0.2
-}
-if = {
-	limit = {
-		NOT = {
-			has_dlc = "No Step Back"
-		}
-	}
-	set_oob = "TUR_1936"
-}
-if = {
-	limit = {
-		has_dlc = "No Step Back"
-	}
-	set_oob = "TUR_1936_nsb"
-}
-if = {
-	limit = { has_dlc = "Man the Guns" }
-		set_naval_oob = "TUR_1936_naval_mtg"
-	else = {
-		set_naval_oob = "TUR_1936_naval_legacy"
-	}
-}
-if = {
-	limit = { has_dlc = "By Blood Alone" }
-		set_air_oob = "TUR_1936_air_bba"
-		set_technology = { 
-			bba_early_transport_plane = 1
-		}
-	else = {
-		set_air_oob = "TUR_1936_air_legacy"
-		set_technology = {
-			early_fighter = 1
-			early_bomber = 1
-			CAS1 = 1
-			early_transport_plane = 1
-		}
-	}
-}
-
-
-###################
-#### 3D MODELS ####
-###################
-
-#Cosmetic tags used (3D models will look for these cosmetic tags when hooking themselves):
-#TUR_communism
-#TUR_Liberalism
-#TUR_fascism
-#TUR_Authoritarianism
-set_cosmetic_tag = TUR_Authoritarianism
-
+capital = 341
+oob = "TUR_1936"
+set_stability = 0.5
+set_war_support = 0.3
+starting_train_buffer = 0.8
+set_fuel_ratio = 0.8
 set_research_slots = 3
+set_convoys = 20
+set_cosmetic_tag = TUR_Authoritarianism
+load_focus_tree = generic_focus
 
+### 初始科技 ###
 set_technology = {
 	infantry_weapons = 1
 	infantry_weapons1 = 1
@@ -67,6 +20,8 @@ set_technology = {
 	gw_artillery = 1
 	interwar_antiair = 1
 	basic_train = 1
+
+	bba_early_transport_plane = 1
 }
 if = {
 	limit = {
@@ -116,147 +71,23 @@ if = {
 	}
 }
 
-1936.1.1 = {
-	if = { 
-		limit = { has_dlc = "Battle for the Bosporus" }	
-		set_variable = { var = TUR_kemalist_power_variable value = 5 }
-		797 = {
-			add_dynamic_modifier = { modifier = kemalist_loyalties }
-		}
-		341 = {
-			add_dynamic_modifier = { modifier = kemalist_loyalties }
-		}
-		340 = {
-			add_dynamic_modifier = { modifier = kemalist_loyalties }
-		}
-		339 = {
-			add_dynamic_modifier = { modifier = kemalist_loyalties }
-		}
-		354 = {
-			add_dynamic_modifier = { modifier = kemalist_loyalties }
-		}
-		350 = {
-			add_dynamic_modifier = { modifier = kurdish_agitation }
-		}
-		352 = {
-			add_dynamic_modifier = { modifier = kurdish_separatism }
-		}
-		800 = {
-			add_dynamic_modifier = { modifier = kurdish_separatism }
-		}
-		353 = {
-			add_dynamic_modifier = { modifier = kurdish_agitation }
-		}
-		798 = {
-			add_dynamic_modifier = { modifier = islamist_opposition }
-		}
-		349 = {
-			add_dynamic_modifier = { modifier = islamist_sedition }
-		}
-		348 = {
-			add_dynamic_modifier = { modifier = islamist_sedition }
-		}
-		345 = {
-			add_dynamic_modifier = { modifier = islamist_opposition }
-		}
-		344 = {
-			add_dynamic_modifier = { modifier = islamist_opposition }
-		}
-		355 = {
-			add_dynamic_modifier = { modifier = islamist_sedition }
-		}
-		356 = {
-			add_dynamic_modifier = { modifier = islamist_opposition }
-		}
-		add_ideas = {
-			limited_conscription
-			export_focus
-			civilian_economy
-			TUR_kemalist_army_officers_limited_power_loyal
-			TUR_sectarian_woes
-			TUR_disorganised_armed_forces
-			TUR_debt_council
-		}
-		
-		353 = {
-			start_resistance = yes
-			set_compliance = 20
-			set_resistance = 10
-			set_garrison_strength = 1.0
-		}
-		
-		350 = {
-			start_resistance = yes
-			set_compliance = 25
-			set_resistance = 15
-			set_garrison_strength = 1.0
-		}
-		
-		352 = {
-			start_resistance = yes
-			set_compliance = 10
-			set_resistance = 15
-			set_garrison_strength = 0.75
-		}
-		
-		800 = {
-			start_resistance = yes
-			set_compliance = 10
-			set_resistance = 15
-			set_garrison_strength = 0.75
-		}
-		set_variable = { var = TUR_kemalist_officers_loyalty value = 1 }
-		every_owned_state = {
-			limit = {
-				OR = {
-					state = 49
-					state = 342
-					state = 343
-					state = 346
-					state = 347
-				}
-			}
-			set_state_flag = TUR_ideological_battleground_state
-		}
-	
-		add_opinion_modifier = { 
-			target = GRE
-			modifier = BFTB_balkan_pact_ally
-		}
-		add_opinion_modifier = { 
-			target = ROM
-			modifier = BFTB_balkan_pact_ally
-		}
-		add_opinion_modifier = { 
-			target = YUG
-			modifier = BFTB_balkan_pact_ally
-		}
-		add_opinion_modifier = { 
-			target = BUL
-			modifier = BFTB_balkan_pact_enemy
-		}
-		add_opinion_modifier = { 
-			target = HUN
-			modifier = BFTB_balkan_pact_enemy
-		}
-	}
+### 领导人 ###
+recruit_character = TUR_II_Abdvlmecid #阿卜杜勒·迈吉德二世
 
-	if = { 
-		limit = { NOT = { has_dlc = "Battle for the Bosporus" }	}
-		add_ideas = {
-			limited_conscription
-			export_focus
-			civilian_economy
-		}
-	}
+add_ideas = {
+	### 初始民族精神 ###
+	TUR_grand_vizier_cabinet #大维齐尔内阁
+	TUR_undercurrents #暗流涌动
+	TUR_caliphate_nation #哈里发之国
+	TUR_german_ottoman_friendship #德奥友好协定
+	TUR_widespread_illiteracy #普遍文盲
+	TUR_aftermath_of_economic_crisis TUR_aftermath_of_economic_crisis
 }
-
-
 
 set_politics = {
 	ruling_party = Progressivism
-	last_election = "1935.2.8"
-	elections_allowed = yes
+	last_election = "1930.2.8"
+	elections_allowed = no
 }
 set_popularities = {
 	Liberalism = 6
@@ -270,8 +101,7 @@ set_popularities = {
 	fascism = 9
 	nazism = 2
 }
-recruit_character = II.Abdvlmecid
-set_convoys = 20
-set_stability = 0.5
-set_war_support = 0.3
+
+
+
 

@@ -1,0 +1,33 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_TFE_intro_window"
+		texturefile = "gfx/interface/TFE_intro/window.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_TFE_intro_empty"
+		texturefile = "gfx/interface/TFE_intro/empty.png"
+	}
+	spriteType = {
+		name = "GFX_TFE_intro_capbar"
+		texturefile = "gfx/interface/TFE_intro/capbar.png"
+	}
+	spriteType = {
+		name = "GFX_TFE_intro_bar"
+		texturefile = "gfx/interface/TFE_intro/bar.png"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_TFE_intro_plate"
+		size = { x = 230 y = 67 }
+		texturefile = "gfx/interface/TFE_intro/plate.png"
+		borderSize = { x = 12 y = 12 }
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_TFE_intro_plate_on"
+		size = { x = 230 y = 67 }
+		texturefile = "gfx/interface/TFE_intro/plate_on.png"
+		borderSize = { x = 12 y = 12 }
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+}

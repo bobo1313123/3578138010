@@ -1,0 +1,27 @@
+state = {
+	id = 417
+	name = "STATE_417"
+
+	history = {
+		owner = PER
+		add_core_of = PER
+		buildings = {
+			infrastructure = 5
+	industrial_complex = 1
+		}
+		victory_points = {
+			8040 10
+		}
+		victory_points = {
+			18809 2
+		}
+	}
+
+	provinces = {
+		8040 8125 15148 18797 18809
+	}
+manpower = 864450
+	buildings_max_level_factor = 1.000
+	state_category = rural
+	local_supplies = 0.000
+}

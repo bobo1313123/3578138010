@@ -1,0 +1,21 @@
+state = { ### POP, BUILDINGS/VP DONE
+	id = 840
+	name = "STATE_840"
+
+	history = {
+		owner = VIN
+		add_core_of = VIN
+		add_core_of = LAO
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		10330 10356 10456
+	}
+
+	manpower = 65443
+	state_category = wasteland
+	buildings_max_level_factor = 1.000
+}

@@ -1,0 +1,23 @@
+state = {
+	id = 1997
+	name = "STATE_1997"
+
+	history = {
+		owner = ENG
+		add_core_of = ENG
+		add_core_of = SCO
+		victory_points = {
+			16360 4
+		}
+		buildings = {
+			infrastructure = 5
+		}
+	}
+
+	provinces = {
+		159 16354 16355 16360 11306
+	}
+	manpower = 217807
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+}

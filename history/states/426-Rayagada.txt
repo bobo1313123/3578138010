@@ -1,0 +1,37 @@
+state = {
+	id = 426
+	name = "STATE_426"
+	resources = {
+		steel = 13.000
+		aluminium = 10.000
+	}
+
+	history = {
+		owner = RAJ
+		add_core_of = IND
+		add_core_of = RAJ
+		victory_points = {
+			7090 1
+		}
+		victory_points = {
+			18976 2
+		}
+		buildings = {
+			infrastructure = 3
+			18960 = {
+				bunker = 3
+			}
+			11978 = {
+				bunker = 3
+			}
+		}
+	}
+
+	provinces = {
+		7090 7372 10469 11924 11978 12241 18960 18967 18976
+	}
+	manpower = 2124199
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

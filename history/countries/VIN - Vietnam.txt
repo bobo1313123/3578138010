@@ -1,23 +1,25 @@
-﻿capital = 671 #Hanoi
-
-oob = "VIN_1936"
-
+capital = 1452
+oob = "VIN_1935"
+set_stability = 0.57
+set_war_support = 0.44
+set_convoys = 89
 set_research_slots = 3
+starting_train_buffer = 0.75
+set_fuel_ratio = 0.7
 
-# Starting tech
-# clone of France
+### 初始科技 ###
 set_technology = {
 	infantry_weapons = 1
 	infantry_weapons1 = 1
 	tech_support = 1
+	tech_engineers = 1
 	tech_recon = 1
 	tech_mountaineers = 1
 	tech_trucks = 1
 	motorised_infantry = 1
 	gw_artillery = 1
 	interwar_antiair = 1
-	trench_warfare = 1
-	
+	basic_train = 1
 }
 if = {
 	limit = {
@@ -91,64 +93,32 @@ if = {
 	}
 }
 
+### 领导人 ###
+recruit_character = VIN_Vua_Bao_Dai #保大帝
+
+add_ideas = {
+	### 初始民族精神 ###
+	VIN_new_phase_of_imperial_army #帝国陆军“新阶段”
+	VIN_shadow_government #影子政府
+	VIN_independence_movement #独立运动
+}
+
 set_politics = {
-	ruling_party = Liberalism
+	ruling_party = tttt
 	last_election = "1933.2.16"
 	election_frequency = 36
-	elections_allowed = yes
+	elections_allowed = no
 }
+
 set_popularities = {
-	Liberalism = 35
-	fascism = 15
-	communism = 15
-	Authoritarianism = 35
+	Communism = 5
+	Socialism = 0
+	Progressivism = 0
+	Liberalism = 0
+	Democracy = 5
+	Conservatism = 0
+	Authoritarianism = 15
+	tttt = 65
+	fascism = 10
+	nazism = 0
 }
-
-#NOTICE# please watch out for spelling, im using Vietnamese names as they spell them, game might not support these characters!
-
-create_country_leader = {
-	name = "Phan B^oi Ch^au" 
-	desc = ""
-	picture = GFX_portrait_Phan_Boi_Chau
-	expire = "1953.3.1"
-	ideology = fascism_small 
-	traits = {
-		
-	}
-}
-
-create_country_leader = {
-	name = "Ho Chí Minh" 
-	desc = ""
-	picture = GFX_portrait_Ho_Chi_Minh
-	expire = "1953.3.1"
-	ideology = communism_small
-	traits = {
-		
-	}
-}
-
-create_country_leader = {
-	name = "Ng^o Dình Diêm"
-	desc = ""
-	picture = GFX_portrait_Ngo_Dinh_Diem
-	expire = "1953.3.1"
-	ideology = Conservatism_small
-	traits = {
-		
-	}
-}
-
-create_country_leader = {
-	name = "Nguyen Tuong Tam"
-	desc = ""
-	picture = GFX_portrait_Nguyen_Tuong_Tam
-	expire = "1953.3.1"
-	ideology = authoritarianism_small
-	traits = {
-		
-	}
-}
-
-
-

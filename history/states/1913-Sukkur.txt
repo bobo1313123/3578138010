@@ -1,0 +1,29 @@
+state = {
+	id = 1913
+	name = "STATE_1913"
+
+
+	history = {
+		owner = SIN
+		add_core_of = IND
+		add_core_of = SIN
+		add_core_of = RAJ
+		add_core_of = PAK
+		victory_points = {
+			4382 3
+		}
+		victory_points = {
+			16019 15
+		}
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces = {
+		16019 1971 4382 16021
+	}
+	manpower = 625434
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+}

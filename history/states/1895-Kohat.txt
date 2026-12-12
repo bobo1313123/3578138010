@@ -1,0 +1,27 @@
+state = {
+	id = 1895
+	name = "STATE_1895"
+
+	history = {
+		owner = AFG
+		add_core_of = AFG
+		add_core_of = NWF
+		add_core_of = PAK
+		add_core_of = KHL
+		victory_points = {
+			15998 5
+		}
+		buildings = {
+			infrastructure = 3
+		}
+		add_claim_by = AFG
+	}
+
+	provinces = {
+		15998 16000 16001 18868
+	}
+manpower = 632017
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

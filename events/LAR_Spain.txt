@@ -50,14 +50,14 @@ country_event = {
 						set_cosmetic_tag = SPR_republican_spain
 					}
 					set_politics = {
-						ruling_party = democratic
+						ruling_party = Democracy
 					}
 					set_popularities = {
-						democratic = 50
+						Democracy = 50
 						neutrality = 11
 						communism = 39
 					}
-					#retire_ideology_leader = democratic
+					#retire_ideology_leader = Democracy
 					retire_ideology_leader = neutrality
 					retire_ideology_leader = communism
 				}
@@ -121,7 +121,7 @@ country_event = {
 					ruling_party = neutrality
 				}
 				add_popularity = {
-				    ideology = democratic
+				    ideology = Democracy
 				    popularity = -0.25
 				}
 				add_popularity = {
@@ -527,10 +527,10 @@ country_event = {
 					limit = {
 						check_variable = { var = SPA_garrison_control value = 1 compare = equals }
 						NOT = {
-							state = 290
-							state = 699
-							state = 783
-							state = 297
+							state = 1612
+							state = 1156
+							state = 1008
+							state = 1549
 						}
 					}
 					# Transfer states and set flag to prepare for post-Civil War de-coring
@@ -806,8 +806,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -842,8 +842,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -878,8 +878,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -914,8 +914,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -950,8 +950,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -986,8 +986,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -1029,8 +1029,8 @@ country_event = {
 										}
 									}
 									NOT = {
-										state = 790
-										state = 792
+										state = 983
+										state = 993
 									}
 								}
 							}
@@ -1065,8 +1065,8 @@ country_event = {
 										}
 									}
 									NOT = {
-										state = 790
-										state = 792
+										state = 983
+										state = 993
 									}
 								}
 							}
@@ -1101,8 +1101,8 @@ country_event = {
 										}
 									}
 									NOT = {
-										state = 790
-										state = 792
+										state = 983
+										state = 993
 									}
 								}
 							}
@@ -1137,8 +1137,8 @@ country_event = {
 										}
 									}
 									NOT = {
-										state = 790
-										state = 792
+										state = 983
+										state = 993
 									}
 								}
 							}
@@ -1326,8 +1326,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -1362,8 +1362,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -1398,8 +1398,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -1441,8 +1441,8 @@ country_event = {
 										}
 									}
 									NOT = {
-										state = 790
-										state = 792
+										state = 983
+										state = 993
 									}
 								}
 							}
@@ -1477,8 +1477,8 @@ country_event = {
 										}
 									}
 									NOT = {
-										state = 790
-										state = 792
+										state = 983
+										state = 993
 									}
 								}
 							}
@@ -1740,8 +1740,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -1791,8 +1791,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -1842,8 +1842,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -1893,8 +1893,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -1944,8 +1944,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -2014,8 +2014,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -2051,8 +2051,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -2088,8 +2088,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -2125,8 +2125,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -2162,8 +2162,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -2252,7 +2252,7 @@ country_event = {
 					limit = {
 						171 = { is_owned_by = ROOT }
 					}
-					set_capital = { state = 171 }
+					set_capital = { state = 982 }
 				}
 				else = {
 					random_owned_state = {
@@ -2280,7 +2280,7 @@ country_event = {
 					limit = {
 						165 = { is_owned_by = SPD }
 					}
-					SPD = { set_capital = { state = 165 } }
+					SPD = { set_capital = { state = 986 } }
 				}
 				else = {
 					random_owned_state = {
@@ -2336,7 +2336,7 @@ country_event = {
 					set_cosmetic_tag = SPR_republican_spain
 				}
 				SPA = {
-					retire_ideology_leader = democratic
+					retire_ideology_leader = Democracy
 					retire_ideology_leader = neutrality
 					retire_ideology_leader = communism
 					kill_country_leader = yes
@@ -2351,7 +2351,7 @@ country_event = {
 						}
 					}
 					set_popularities = {
-						democratic = 5
+						Democracy = 5
 						communism = 3
 						neutrality = 44
 						fascism = 48
@@ -2434,8 +2434,8 @@ country_event = {
 						has_country_flag = SPA_the_army_of_africa_flag
 					}
 					SPA = {
-						transfer_state = 290
-						290 = { set_state_flag = SPR_sided_with_nationalists_flag }
+						transfer_state = 1612
+						289 = { set_state_flag = SPR_sided_with_nationalists_flag }
 						division_template = {
 							name = "División del Ejército de África"
 							template_counter = 4
@@ -2630,10 +2630,10 @@ country_event = {
 					limit = {
 						check_variable = { var = SPA_garrison_control value = 1 compare = equals }
 						NOT = {
-							state = 290
-							state = 699
-							state = 783
-							state = 297
+							state = 1612
+							state = 1156
+							state = 1008
+							state = 1549
 						}
 					}
 					create_unit = {
@@ -2907,8 +2907,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -2944,8 +2944,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -2981,8 +2981,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -3018,8 +3018,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -3055,8 +3055,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -3092,8 +3092,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -3136,8 +3136,8 @@ country_event = {
 										}
 									}
 									NOT = {
-										state = 790
-										state = 792
+										state = 983
+										state = 993
 									}
 								}
 							}
@@ -3173,8 +3173,8 @@ country_event = {
 										}
 									}
 									NOT = {
-										state = 790
-										state = 792
+										state = 983
+										state = 993
 									}
 								}
 							}
@@ -3210,8 +3210,8 @@ country_event = {
 										}
 									}
 									NOT = {
-										state = 790
-										state = 792
+										state = 983
+										state = 993
 									}
 								}
 							}
@@ -3247,8 +3247,8 @@ country_event = {
 										}
 									}
 									NOT = {
-										state = 790
-										state = 792
+										state = 983
+										state = 993
 									}
 								}
 							}
@@ -3437,8 +3437,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -3473,8 +3473,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -3509,8 +3509,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -3552,8 +3552,8 @@ country_event = {
 										}
 									}
 									NOT = {
-										state = 790
-										state = 792
+										state = 983
+										state = 993
 									}
 								}
 							}
@@ -3588,8 +3588,8 @@ country_event = {
 										}
 									}
 									NOT = {
-										state = 790
-										state = 792
+										state = 983
+										state = 993
 									}
 								}
 							}
@@ -3852,8 +3852,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -3889,8 +3889,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -3926,8 +3926,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -3963,8 +3963,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -4000,8 +4000,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -4055,8 +4055,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -4092,8 +4092,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -4129,8 +4129,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -4166,8 +4166,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -4203,8 +4203,8 @@ country_event = {
 									}
 								}
 								NOT = {
-									state = 790
-									state = 792
+									state = 983
+									state = 993
 								}
 							}
 						}
@@ -4285,7 +4285,7 @@ country_event = {
 					limit = {
 						165 = { is_owned_by = ROOT }
 					}
-					set_capital = { state = 165 }
+					set_capital = { state = 986 }
 				}
 				else = {
 					random_owned_state = {
@@ -4311,7 +4311,7 @@ country_event = {
 						limit = {
 							171 = { is_owned_by = SPA }
 						}
-						SPA = { set_capital = { state = 171 } }
+						SPA = { set_capital = { state = 982 } }
 					}
 					else = {
 						random_owned_state = {
@@ -5285,21 +5285,21 @@ country_event = {
 					OR = {
 						any_owned_state = {
 							NOT = { state = 166 }
-							NOT = { state = 169 }
-							NOT = { state = 170 }
-							NOT = { state = 171 }
-							NOT = { state = 172 }
+							NOT = { state = 173 }
+							NOT = { state = 1002 }
+							NOT = { state = 982 }
+							NOT = { state = 984 }
 							NOT = { state = 174 }
 							NOT = { state = 176 }
-							NOT = { state = 788 }
-							NOT = { state = 789 }
-							NOT = { state = 791 }
+							NOT = { state = 996 }
+							NOT = { state = 988 }
+							NOT = { state = 995 }
 							check_variable = { var = SPA_garrison_control value = 2 compare = greater_than_or_equals }
 						}
 						any_owned_state = {
 							OR = {
-								state = 169
-								state = 170
+								state = 173
+								state = 1002
 							}
 							check_variable = { var = SPA_garrison_control value = 4 compare = equals }
 						}
@@ -5323,15 +5323,15 @@ country_event = {
 					any_owned_state = {
 						OR = {
 							state = 166
-							state = 169
-							state = 170
-							state = 171
-							state = 172
+							state = 173
+							state = 1002
+							state = 982
+							state = 984
 							state = 174
 							state = 176
-							state = 788
-							state = 789
-							state = 791
+							state = 996
+							state = 988
+							state = 995
 						}
 						check_variable = { var = SPA_garrison_control value = 4 compare = less_than }
 					}
@@ -5363,25 +5363,25 @@ country_event = {
 				limit = {
 					OR = {
 						state = 41
-						state = 165
+						state = 986
 						state = 166
 						state = 167
 						state = 168
-						state = 169
-						state = 170
-						state = 171
-						state = 172
+						state = 173
+						state = 1002
+						state = 982
+						state = 984
 						state = 173
 						state = 174
-						state = 175
+						state = 1002
 						state = 176
-						state = 788
-						state = 789
-						state = 790
-						state = 791
-						state = 792
-						state = 793
-						state = 794
+						state = 996
+						state = 988
+						state = 983
+						state = 995
+						state = 993
+						state = 999
+						state = 166
 					}
 				}
 				set_state_flag = SPR_unplanned_offensive_flag
@@ -5405,25 +5405,25 @@ country_event = {
 				limit = {
 					OR = {
 						state = 41
-						state = 165
+						state = 986
 						state = 166
 						state = 167
 						state = 168
-						state = 169
-						state = 170
-						state = 171
-						state = 172
+						state = 173
+						state = 1002
+						state = 982
+						state = 984
 						state = 173
 						state = 174
-						state = 175
+						state = 1002
 						state = 176
-						state = 788
-						state = 789
-						state = 790
-						state = 791
-						state = 792
-						state = 793
-						state = 794
+						state = 996
+						state = 988
+						state = 983
+						state = 995
+						state = 993
+						state = 999
+						state = 166
 					}
 				}
 				add_dynamic_modifier = {
@@ -5464,7 +5464,7 @@ country_event = {
 					ruling_party = neutrality
 				}
 				set_popularities = {
-					democratic = 13
+					Democracy = 13
 					neutrality = 82
 					fascism = 5
 				}
@@ -5472,13 +5472,13 @@ country_event = {
 			}
 			if = { # If SPA owns both of the historical Carlist states
 				limit = {
-					controls_state = 172
+					controls_state = 984
 					controls_state = 176
 				}
 				every_state = {
 					limit = {
 						OR = {
-							state = 172
+							state = 984
 							state = 176
 						}
 						is_controlled_by = ROOT
@@ -5490,10 +5490,10 @@ country_event = {
 				if = {
 					limit = {
 						num_of_controlled_states > 10
-						controls_state = 791
+						controls_state = 995
 					}
 					SPB = {
-						transfer_state = 791
+						transfer_state = 995
 					}
 				}
 				if = {
@@ -5508,10 +5508,10 @@ country_event = {
 				if = {
 					limit = {
 						num_of_controlled_states > 13
-						controls_state = 171
+						controls_state = 982
 					}
 					SPB = {
-						transfer_state = 171
+						transfer_state = 982
 					}
 				}
 				if = {
@@ -5523,11 +5523,11 @@ country_event = {
 						limit = {
 							any_neighbor_state = {
 								OR = {
-									state = 171
-									state = 172
+									state = 982
+									state = 984
 									state = 174
 									state = 176
-									state = 791
+									state = 995
 								}
 							}
 							has_state_flag = SPR_core_of_spain_flag
@@ -5542,11 +5542,11 @@ country_event = {
 						limit = {
 							any_neighbor_state = {
 								OR = {
-									state = 171
-									state = 172
+									state = 982
+									state = 984
 									state = 174
 									state = 176
-									state = 791
+									state = 995
 								}
 							}
 							has_state_flag = SPR_core_of_spain_flag
@@ -5563,19 +5563,19 @@ country_event = {
 				limit = {
 					OR = {
 						AND = {
-							controls_state = 172
+							controls_state = 984
 							NOT = { controls_state = 176 }
 						}
 						AND = {
 							controls_state = 176
-							NOT = { controls_state = 172 }
+							NOT = { controls_state = 984 }
 						}
 					}
 				}
 				every_state = {
 					limit = {
 						OR = {
-							state = 172
+							state = 984
 							state = 176
 						}
 						is_controlled_by = ROOT
@@ -5589,19 +5589,19 @@ country_event = {
 				limit = {
 					OR = {
 						AND = {
-							controls_state = 172
+							controls_state = 984
 							NOT = { controls_state = 176 }
 						}
 						AND = {
 							controls_state = 176
-							NOT = { controls_state = 172 }
+							NOT = { controls_state = 984 }
 						}
 					}
 				}
 				every_state = {
 					limit = {
 						OR = {
-							state = 172
+							state = 984
 							state = 176
 						}
 						is_controlled_by = ROOT
@@ -5614,17 +5614,17 @@ country_event = {
 					limit = {
 						num_of_controlled_states > 5
 						OR = {
-							controls_state = 171
+							controls_state = 982
 							controls_state = 174
-							controls_state = 791
+							controls_state = 995
 						}
 					}
 					random_state = {
 						limit = {
 							OR = {
-								state = 171
+								state = 982
 								state = 174
-								state = 791
+								state = 995
 							}
 							has_state_flag = SPR_core_of_spain_flag
 							is_controlled_by = ROOT
@@ -5653,21 +5653,21 @@ country_event = {
 			else_if = { # You're not getting out of a civil war by voluntarily giving up the targetable locations, pal!
 				limit = {
 					NOT = {
-						controls_state = 172
+						controls_state = 984
 						controls_state = 176
 					}
 					OR = {
-						controls_state = 171
+						controls_state = 982
 						controls_state = 174
-						controls_state = 791
+						controls_state = 995
 					}
 				}
 				random_state = {
 					limit = {
 						OR = {
-							state = 171
+							state = 982
 							state = 174
-							state = 791
+							state = 995
 						}
 						has_state_flag = SPR_core_of_spain_flag
 						is_controlled_by = ROOT
@@ -5681,17 +5681,17 @@ country_event = {
 					limit = {
 						num_of_controlled_states > 5
 						OR = {
-							controls_state = 171
+							controls_state = 982
 							controls_state = 174
-							controls_state = 791
+							controls_state = 995
 						}
 					}
 					random_state = {
 						limit = {
 							OR = {
-								state = 171
+								state = 982
 								state = 174
-								state = 791
+								state = 995
 							}
 							has_state_flag = SPR_core_of_spain_flag
 							is_controlled_by = ROOT
@@ -5720,11 +5720,11 @@ country_event = {
 			else_if = { # You're not getting out of a civil war by voluntarily giving up the targetable locations, pal!
 				limit = {
 					NOT = {
-						controls_state = 172
+						controls_state = 984
 						controls_state = 176
-						controls_state = 171
+						controls_state = 982
 						controls_state = 174
-						controls_state = 791
+						controls_state = 995
 					}
 				}
 				random_state = {
@@ -5821,9 +5821,9 @@ country_event = {
 				if = {
 					limit = {
 						NOT = {
-							owns_state = 791
+							owns_state = 995
 							owns_state = 174
-							owns_state = 171
+							owns_state = 982
 						}
 					}
 					every_owned_state = {
@@ -5839,9 +5839,9 @@ country_event = {
 				}
 				if = {
 					limit = {
-						owns_state = 172
+						owns_state = 984
 					}
-					set_capital = { state = 172 }
+					set_capital = { state = 984 }
 				}
 				else = {
 					random_owned_state = {
@@ -6228,13 +6228,13 @@ country_event = {
 			else_if = {
 				limit = {
 					OR = {
-						controls_state = 172
+						controls_state = 984
 						controls_state = 176
 					}
 				}
 				every_state = {
 					limit = {
-						NOT = { state = 172 }
+						NOT = { state = 984 }
 						NOT = { state = 176 }
 						NOT = { has_state_flag = SPA_carlist_cell_flag }
 						is_controlled_by = ROOT
@@ -6278,16 +6278,16 @@ country_event = {
 				}
 				set_popularities = {
 					fascism = 80
-					democratic = 15
+					Democracy = 15
 					neutrality = 5
 				}
 				set_stability = 0.6
 				set_war_support = 0.5
 				if = {
 					limit = {
-						owns_state = 172
+						owns_state = 984
 					}
-					set_capital = { state = 172 }
+					set_capital = { state = 984 }
 				}
 				else = {
 					random_owned_state = {
@@ -6680,7 +6680,7 @@ country_event = {
 					}
 					set_popularities = {
 						communism = 58
-						democratic = 2
+						Democracy = 2
 						neutrality = 40
 					}
 					create_country_leader = {
@@ -6770,7 +6770,7 @@ country_event = {
 					}
 					set_popularities = {
 						communism = 40
-						democratic = 2
+						Democracy = 2
 						neutrality = 58
 					}
 					create_country_leader = {
@@ -6794,7 +6794,7 @@ country_event = {
 				random_owned_controlled_state = {
 					limit = {
 						NOT = {
-							state = 165
+							state = 986
 						}
 					}
 					ROOT = {
@@ -6809,16 +6809,16 @@ country_event = {
 			if = {
 				limit = {
 					OR = {
-						controls_state = 165
-						controls_state = 794
+						controls_state = 986
+						controls_state = 166
 						controls_state = 166
 					}
 				}
 				every_state = {
 					limit = {
 						OR = {
-							state = 165
-							state = 794
+							state = 986
+							state = 166
 							state = 166
 						}
 						is_capital = no
@@ -6833,8 +6833,8 @@ country_event = {
 						SPC = {
 							NOT = {
 								AND = {
-									controls_state = 165
-									controls_state = 794
+									controls_state = 986
+									controls_state = 166
 									controls_state = 166
 								}
 							}
@@ -6847,8 +6847,8 @@ country_event = {
 							NOT = { state = 177 }
 							any_neighbor_state = {
 								OR = {
-									state = 165
-									state = 794
+									state = 986
+									state = 166
 									state = 166
 								}
 								is_owned_by = SPC
@@ -6874,8 +6874,8 @@ country_event = {
 						limit = {
 							any_neighbor_state = {
 								OR = {
-									state = 165
-									state = 794
+									state = 986
+									state = 166
 									state = 166
 									state = 167
 								}
@@ -6892,8 +6892,8 @@ country_event = {
 						limit = {
 							any_neighbor_state = {
 								OR = {
-									state = 165
-									state = 794
+									state = 986
+									state = 166
 									state = 166
 									state = 167
 								}
@@ -6942,10 +6942,10 @@ country_event = {
 			if = {
 				limit = {
 					SPC = {
-						owns_state = 165
+						owns_state = 986
 					}
 				}
-				SPC = { set_capital = { state = 165 } }
+				SPC = { set_capital = { state = 986 } }
 			}
 			else = {
 				SPC = {
@@ -6978,7 +6978,7 @@ country_event = {
 					set_popularities = {
 						neutrality = 15
 						communism = 80
-						democratic = 5
+						Democracy = 5
 					}
 
 				}
@@ -6992,7 +6992,7 @@ country_event = {
 					set_popularities = {
 						neutrality = 80
 						communism = 15
-						democratic = 5
+						Democracy = 5
 					}
 				}
 				
@@ -7461,10 +7461,10 @@ country_event = {
 				}
 				if = {
 					limit = {
-						democratic > 0.01
+						Democracy > 0.01
 					}
 					set_political_party = {
-					    ideology = democratic
+					    ideology = Democracy
 					    popularity = 1
 					}
 				}
@@ -7505,10 +7505,10 @@ country_event = {
 				}
 				if = {
 					limit = {
-						democratic > 0.01
+						Democracy > 0.01
 					}
 					set_political_party = {
-					    ideology = democratic
+					    ideology = Democracy
 					    popularity = 1
 					}
 				}
@@ -7625,15 +7625,15 @@ country_event = {
 			}
 			if = {
 				limit = {
-					controls_state = 165
-					controls_state = 794
+					controls_state = 986
+					controls_state = 166
 				}
-				set_capital = { state = 165 }
+				set_capital = { state = 986 }
 				every_state = {
 					limit = {
 						OR = {
-							state = 165
-							state = 794
+							state = 986
+							state = 166
 							state = 166
 						}
 						is_controlled_by = ROOT
@@ -7646,16 +7646,16 @@ country_event = {
 					}
 					random_state = {
 						limit = {
-							NOT = { state = 165 }
-							NOT = { state = 794 }
+							NOT = { state = 986 }
+							NOT = { state = 166 }
 							NOT = { state = 166 }
 							NOT = { state = 41 }
 							is_controlled_by = ROOT
 							NOT = { has_state_flag = SPR_anarchist_state_flag }
 							any_neighbor_state = {
 								OR = {
-									state = 165
-									state = 794
+									state = 986
+									state = 166
 									has_state_flag = SPR_anarchist_state_flag
 								}
 							}
@@ -7669,16 +7669,16 @@ country_event = {
 					}
 					random_state = {
 						limit = {
-							NOT = { state = 165 }
-							NOT = { state = 794 }
+							NOT = { state = 986 }
+							NOT = { state = 166 }
 							NOT = { state = 166 }
 							NOT = { state = 41 }
 							is_controlled_by = ROOT
 							NOT = { has_state_flag = SPR_anarchist_state_flag }
 							any_neighbor_state = {
 								OR = {
-									state = 165
-									state = 794
+									state = 986
+									state = 166
 									has_state_flag = SPR_anarchist_state_flag
 								}
 							}
@@ -7692,16 +7692,16 @@ country_event = {
 					}
 					random_state = {
 						limit = {
-							NOT = { state = 165 }
-							NOT = { state = 794 }
+							NOT = { state = 986 }
+							NOT = { state = 166 }
 							NOT = { state = 166 }
 							NOT = { state = 41 }
 							is_controlled_by = ROOT
 							NOT = { has_state_flag = SPR_anarchist_state_flag }
 							any_neighbor_state = {
 								OR = {
-									state = 165
-									state = 794
+									state = 986
+									state = 166
 									has_state_flag = SPR_anarchist_state_flag
 								}
 							}
@@ -7715,16 +7715,16 @@ country_event = {
 					}
 					random_state = {
 						limit = {
-							NOT = { state = 165 }
-							NOT = { state = 794 }
+							NOT = { state = 986 }
+							NOT = { state = 166 }
 							NOT = { state = 166 }
 							NOT = { state = 41 }
 							is_controlled_by = ROOT
 							NOT = { has_state_flag = SPR_anarchist_state_flag }
 							any_neighbor_state = {
 								OR = {
-									state = 165
-									state = 794
+									state = 986
+									state = 166
 									has_state_flag = SPR_anarchist_state_flag
 								}
 							}
@@ -7738,15 +7738,15 @@ country_event = {
 					}
 					random_state = {
 						limit = {
-							NOT = { state = 165 }
-							NOT = { state = 794 }
+							NOT = { state = 986 }
+							NOT = { state = 166 }
 							NOT = { state = 166 }
 							is_controlled_by = ROOT
 							NOT = { has_state_flag = SPR_anarchist_state_flag }
 							any_neighbor_state = {
 								OR = {
-									state = 165
-									state = 794
+									state = 986
+									state = 166
 									has_state_flag = SPR_anarchist_state_flag
 								}
 							}
@@ -7760,15 +7760,15 @@ country_event = {
 					}
 					random_state = {
 						limit = {
-							NOT = { state = 165 }
-							NOT = { state = 794 }
+							NOT = { state = 986 }
+							NOT = { state = 166 }
 							NOT = { state = 166 }
 							is_controlled_by = ROOT
 							NOT = { has_state_flag = SPR_anarchist_state_flag }
 							any_neighbor_state = {
 								OR = {
-									state = 165
-									state = 794
+									state = 986
+									state = 166
 									has_state_flag = SPR_anarchist_state_flag
 								}
 							}
@@ -7782,15 +7782,15 @@ country_event = {
 					}
 					random_state = {
 						limit = {
-							NOT = { state = 165 }
-							NOT = { state = 794 }
+							NOT = { state = 986 }
+							NOT = { state = 166 }
 							NOT = { state = 166 }
 							is_controlled_by = ROOT
 							NOT = { has_state_flag = SPR_anarchist_state_flag }
 							any_neighbor_state = {
 								OR = {
-									state = 165
-									state = 794
+									state = 986
+									state = 166
 									has_state_flag = SPR_anarchist_state_flag
 								}
 							}
@@ -7799,15 +7799,15 @@ country_event = {
 					}
 					random_state = {
 						limit = {
-							NOT = { state = 165 }
-							NOT = { state = 794 }
+							NOT = { state = 986 }
+							NOT = { state = 166 }
 							NOT = { state = 166 }
 							is_controlled_by = ROOT
 							NOT = { has_state_flag = SPR_anarchist_state_flag }
 							any_neighbor_state = {
 								OR = {
-									state = 165
-									state = 794
+									state = 986
+									state = 166
 									has_state_flag = SPR_anarchist_state_flag
 								}
 							}
@@ -7828,15 +7828,15 @@ country_event = {
 			else_if = {
 				limit = {
 					OR = {
-						controls_state = 165
+						controls_state = 986
 						controls_state = 166
-						controls_state = 794
+						controls_state = 166
 					}
 				}
 				random_owned_state = {
 					limit = {
-						NOT = { state = 165 }
-						NOT = { state = 794 }
+						NOT = { state = 986 }
+						NOT = { state = 166 }
 						NOT = { state = 166 }
 						is_controlled_by = ROOT
 					}
@@ -7845,8 +7845,8 @@ country_event = {
 				every_state = {
 					limit = {
 						has_state_flag = SPR_core_of_spain_flag
-						NOT = { state = 165 }
-						NOT = { state = 794 }
+						NOT = { state = 986 }
+						NOT = { state = 166 }
 						NOT = { state = 166 }
 						is_controlled_by = ROOT
 						NOT = { has_state_flag = SPR_anarchist_state_flag }
@@ -7857,13 +7857,13 @@ country_event = {
 				}
 				if = {
 					limit = {
-						owns_state = 165
+						owns_state = 986
 					}
-					set_capital = { state = 165 }
+					set_capital = { state = 986 }
 				}
 				if = {
 					limit = {
-						NOT = { owns_state = 165 }
+						NOT = { owns_state = 986 }
 					}
 					random_owned_state = {
 						limit = {
@@ -7918,13 +7918,13 @@ country_event = {
 			SPD = {
 				inherit_technology = SPC
 				set_politics = {
-					ruling_party = democratic
+					ruling_party = Democracy
 					last_election = "1933.4.26"
 					election_frequency = 48
 					elections_allowed = yes
 				}
 				set_popularities = {
-					democratic = 61
+					Democracy = 61
 					communism = 35
 					neutrality = 3
 					fascism = 1
@@ -8319,10 +8319,10 @@ country_event = {
 				}
 				if = {
 					limit = {
-						democratic > 0.01
+						Democracy > 0.01
 					}
 					set_political_party = {
-					    ideology = democratic
+					    ideology = Democracy
 					    popularity = 1
 					}
 				}
@@ -8355,10 +8355,10 @@ country_event = {
 				}
 				if = {
 					limit = {
-						democratic > 0.01
+						Democracy > 0.01
 					}
 					set_political_party = {
-					    ideology = democratic
+					    ideology = Democracy
 					    popularity = 1
 					}
 				}
@@ -9026,7 +9026,7 @@ country_event = {
 			base = 50
 			modifier = {
 				factor = 0
-				has_government = democratic
+				has_government = Democracy
 				FROM = { has_government = fascism }
 			}
 			modifier = {
@@ -9333,7 +9333,7 @@ country_event = {
 			}
 			modifier = {
 				factor = 2
-				has_government = democratic
+				has_government = Democracy
 			}
 			modifier = {
 				factor = 5
@@ -9436,7 +9436,7 @@ country_event = {
 			    target = ROOT
 			}
 		}
-		290 = {
+		289 = {
 			add_extra_state_shared_building_slots = 3
 			add_building_construction = {
 				type = industrial_complex
@@ -9472,7 +9472,7 @@ country_event = {
 	
 	option = { # OK
 		name = lar_spain.38.a
-		290 = {
+		289 = {
 			add_extra_state_shared_building_slots = 3
 			add_building_construction = {
 				type = industrial_complex
@@ -9508,14 +9508,14 @@ country_event = {
 		}
 		effect_tooltip = {
 			FROM = {
-				transfer_state = 461
-				transfer_state = 462
-				transfer_state = 459
-				transfer_state = 460
-				transfer_state = 513
-				transfer_state = 514
-				transfer_state = 458
-				transfer_state = 665
+				transfer_state = 1152
+				transfer_state = 1152
+				transfer_state = 1007
+				transfer_state = 1760
+				transfer_state = 1146
+				transfer_state = 1145
+				transfer_state = 2120
+				transfer_state = 2123
 			}
 		}
 		hidden_effect = {
@@ -9560,14 +9560,14 @@ country_event = {
 		}
 		effect_tooltip = {
 			FROM = {
-				add_state_claim = 461
-				add_state_claim = 462
-				add_state_claim = 459
-				add_state_claim = 460
-				add_state_claim = 513
-				add_state_claim = 514
-				add_state_claim = 458
-				add_state_claim = 665
+				add_state_claim = 1152
+				add_state_claim = 1152
+				add_state_claim = 1007
+				add_state_claim = 1760
+				add_state_claim = 1146
+				add_state_claim = 1145
+				add_state_claim = 2120
+				add_state_claim = 2123
 				create_wargoal = {
 					type = take_state_focus
 					target = ROOT
@@ -9595,14 +9595,14 @@ country_event = {
 	
 	option = { # Ok
 		name = lar_spain.40.a
-		transfer_state = 461
-		transfer_state = 462
-		transfer_state = 459
-		transfer_state = 460
-		transfer_state = 513
-		transfer_state = 514
-		transfer_state = 458
-		transfer_state = 665
+		transfer_state = 1152
+		transfer_state = 1152
+		transfer_state = 1007
+		transfer_state = 1760
+		transfer_state = 1146
+		transfer_state = 1145
+		transfer_state = 2120
+		transfer_state = 2123
 	}
 }
 
@@ -9617,14 +9617,14 @@ country_event = {
 	
 	option = { # Damn
 		name = lar_spain.41.a
-		add_state_claim = 461
-		add_state_claim = 462
-		add_state_claim = 459
-		add_state_claim = 460
-		add_state_claim = 513
-		add_state_claim = 514
-		add_state_claim = 458
-		add_state_claim = 665
+		add_state_claim = 1152
+		add_state_claim = 1152
+		add_state_claim = 1007
+		add_state_claim = 1760
+		add_state_claim = 1146
+		add_state_claim = 1145
+		add_state_claim = 2120
+		add_state_claim = 2123
 		create_wargoal = {
 			type = take_state_focus
 			target = FROM
@@ -10177,7 +10177,7 @@ country_event = {
 		any_country = {
 			original_tag = SPR
 			OR = {
-				has_government = democratic
+				has_government = Democracy
 				has_government = communism
 			}
 			has_volunteers_amount_from = {
@@ -10717,9 +10717,9 @@ country_event = {
 				has_country_flag = SOV_annexed_spanish_land
 			}
 			FROM = {
-				transfer_state = 165
+				transfer_state = 986
 				transfer_state = 167
-				transfer_state = 794
+				transfer_state = 166
 			}
 		}
 		FROM = { country_event = lar_spain.89 }
@@ -11198,13 +11198,13 @@ country_event = {
 		hidden_effect = {
 			if = {
 				limit = {
-					has_government = democratic
+					has_government = Democracy
 				}
 				set_country_flag = SPR_democratic_government_flag
 			}
 			set_temp_variable = {
 				var = soviet_puppet_democratic_var
-				value = party_popularity@democratic
+				value = party_popularity@Democracy
 			}
 			SOV = { puppet = SPD }
 			if = {
@@ -11212,7 +11212,7 @@ country_event = {
 					has_country_flag = SPR_democratic_government_flag
 				}
 				set_politics = {
-					ruling_party = democratic
+					ruling_party = Democracy
 				}
 				clr_country_flag = SPR_democratic_government_flag
 			}
@@ -11221,7 +11221,7 @@ country_event = {
 			    popularity = 100
 			}
 			add_popularity = {
-			    ideology = democratic
+			    ideology = Democracy
 			    popularity = soviet_puppet_democratic_var
 			}
 		}
@@ -11276,9 +11276,9 @@ country_event = {
 			}
 		}
 		set_country_flag = SOV_annexed_spanish_land
-		transfer_state = 165
+		transfer_state = 986
 		transfer_state = 167
-		transfer_state = 794
+		transfer_state = 166
 		hidden_effect = { SPD = { country_event = { id = lar_spain.84 } } }
 		division_template = {
 			name = "Spanish Loyalist Division"
@@ -11400,9 +11400,9 @@ country_event = {
 		set_country_flag = SOV_took_spanish_states
 		effect_tooltip = {
 			SOV = {
-				transfer_state = 165
+				transfer_state = 986
 				transfer_state = 167
-				transfer_state = 794
+				transfer_state = 166
 			}
 		}
 	}
@@ -11420,7 +11420,7 @@ country_event = {
 		has_completed_focus = SPR_war_of_independence
 		has_country_flag = SOV_took_spanish_states
 		has_war_with = SOV
-		SOV = { owns_state = 165 }
+		SOV = { owns_state = 986 }
 		has_full_control_of_state = 165
 	}
 
@@ -11438,7 +11438,7 @@ country_event = {
 
 	option = { # Excellent!
 		name = lar_spain.85.a
-		transfer_state = 165
+		transfer_state = 986
 		hidden_effect = { SOV = { country_event = { id = lar_spain.88 } } }
 	}
 }
@@ -11490,8 +11490,8 @@ country_event = {
 		has_completed_focus = SPR_war_of_independence
 		has_country_flag = SOV_took_spanish_states
 		has_war_with = SOV
-		SOV = { owns_state = 794 }
-		has_full_control_of_state = 794
+		SOV = { owns_state = 166 }
+		has_full_control_of_state = 774
 	}
 
 	mean_time_to_happen = {
@@ -11508,7 +11508,7 @@ country_event = {
 
 	option = { # Excellent!
 		name = lar_spain.85.a
-		transfer_state = 794
+		transfer_state = 166
 		hidden_effect = { SOV = { country_event = { id = lar_spain.88 } } }
 	}
 }
@@ -11546,9 +11546,9 @@ country_event = {
 			SOV = { clr_country_flag = SOV_annexed_spanish_land }
 			effect_tooltip = {
 				FROM = {
-					transfer_state = 165
+					transfer_state = 986
 					transfer_state = 167
-					transfer_state = 794
+					transfer_state = 166
 				}
 			}
 		}

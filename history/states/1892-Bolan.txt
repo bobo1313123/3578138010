@@ -1,0 +1,22 @@
+state = {
+	id = 1892
+	name = "STATE_1892"
+	provinces = {
+		13483
+	}
+	history = {
+		owner = KLT
+		add_core_of = KLT
+		add_core_of = PAK
+		add_core_of = KHL
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			13483 1
+		}
+	}
+	manpower = 88745
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+}

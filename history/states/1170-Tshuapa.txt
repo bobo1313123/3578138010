@@ -1,0 +1,24 @@
+state = {
+	id = 1170
+	name = "STATE_1170"
+
+	history = {
+		owner = COG
+		add_core_of = COG
+
+		victory_points = {
+			10951 4
+		}
+
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		10951 13920 13929 13941
+	}
+	manpower = 315242
+	buildings_max_level_factor = 1.000
+	state_category = rural
+}

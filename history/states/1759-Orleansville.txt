@@ -1,0 +1,34 @@
+state = {
+	id = 1759
+	name = "STATE_1759"
+
+	resources = {
+		steel = 4
+	}
+
+	history = {
+		owner = FRA
+		add_core_of = SLG
+		add_core_of = FRA
+		add_core_of = ALG
+		buildings = {
+			infrastructure = 4
+		}
+		victory_points = {
+			1013 8
+		}
+		victory_points = {
+			9964 1
+		}
+		victory_points = {
+			18064 5
+		}
+	}
+
+	provinces = {
+		1013 9964 18073 18064
+	}
+	manpower = 676084
+	buildings_max_level_factor = 1.000
+	state_category = rural
+}

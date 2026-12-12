@@ -1,0 +1,27 @@
+state = {
+	id = 1304
+	name = "STATE_1304"
+
+	resources = {
+		aluminium = 2
+	}
+
+	history = {
+		owner = ISR
+		add_core_of = IME
+		add_core_of = ISR
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			14471 1
+		}
+	}
+
+	provinces = {
+		14451 14471 7176 11970
+	}
+manpower = 166876
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+}

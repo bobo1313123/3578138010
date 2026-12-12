@@ -1,0 +1,32 @@
+state = {
+	id = 1316
+	name = "STATE_1316"
+	provinces = {
+		3456 16016 16015
+	}
+	history = {
+		owner = SIN
+		add_core_of = IND
+		add_core_of = SIN
+		add_core_of = RAJ
+		add_core_of = PAK
+		victory_points = {
+			3456 35
+		}
+		victory_points = {
+			16016 1
+		}
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 4
+			radar_station = 1
+			air_base = 1
+			3456 = {
+				naval_base = 4
+			}
+		}
+	}
+	manpower = 1787876
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+}

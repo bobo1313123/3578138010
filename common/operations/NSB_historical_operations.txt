@@ -13,7 +13,7 @@ raid_trotskys_villa = { ### 1/50
 	available = { 
 		network_strength = {
 			target = MEX
-			state = 277
+			state = 1413
 			value > 50
 		}
 	}
@@ -26,7 +26,7 @@ raid_trotskys_villa = { ### 1/50
 		NOT = { has_global_flag = flag_trotsky_dead }
 		NOT = { has_global_flag = flag_trotsky_has_returned_to_ussr_from_mexico }
 		FROM = {
-			controls_state = 277
+			controls_state = 1413
 		}
 	}
 
@@ -129,7 +129,7 @@ murder_trotsky = { ### 1/50
 		OR = {
 			AND = {
 				FROM = {
-					controls_state = 277 #MEXICO CITY
+					controls_state = 1413 #MEXICO CITY
 				}
 				OR = {
 					has_global_flag = trotsky_exile_mexico
@@ -138,7 +138,7 @@ murder_trotsky = { ### 1/50
 			}
 			AND = {
 				FROM = {
-					controls_state = 110 #OSTLANDET (Oslo) -> Trotsky not accepted in Mexico (or Soviets being super fast to kill him, which should be impossible btw)
+					controls_state = 2133 #OSTLANDET (Oslo) -> Trotsky not accepted in Mexico (or Soviets being super fast to kill him, which should be impossible btw)
 				}
 				NOT = {
 					has_global_flag = trotsky_exile_mexico

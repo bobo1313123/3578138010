@@ -1,0 +1,140 @@
+division_template = {
+	name = "步兵团"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "非正规兵团"
+	regiments = {
+		irregular_infantry = { x = 0 y = 0 }
+		irregular_infantry = { x = 0 y = 1 }
+		irregular_infantry = { x = 1 y = 0 }
+		irregular_infantry = { x = 1 y = 1 }
+	}
+}
+division_template = {
+	name = "安南骑军"
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "教导师"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+units = {
+	division = {
+		name = "老挝兵团"
+		location = 7356
+		division_template = "步兵团"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+    division = {
+		name = "顺化兵团"
+		location = 7280
+		division_template = "步兵团"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+    division = {
+		name = "西原兵团"
+		location = 12109
+		division_template = "步兵团"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+    division = {
+    	name = "柬埔寨驻军"
+    	location = 4401
+    	division_template = "非正规兵团"
+    	start_experience_factor = 0.1
+    	start_equipment_factor = 0.7
+    }
+    division = {
+    	name = "马德望驻军"
+    	location = 1396
+    	division_template = "非正规兵团"
+    	start_experience_factor = 0.1
+    	start_equipment_factor = 0.7
+    }
+    division = {
+    	name = "三角洲驻军"
+    	location = 19133
+    	division_template = "非正规兵团"
+    	start_experience_factor = 0.1
+    	start_equipment_factor = 0.7
+    }
+    division = {
+    	name = "平顺驻军"
+    	location = 1285
+    	division_template = "非正规兵团"
+    	start_experience_factor = 0.1
+    	start_equipment_factor = 0.7
+    }
+    division = {
+    	name = "南中驻军"
+    	location = 1300
+    	division_template = "非正规兵团"
+    	start_experience_factor = 0.1
+    	start_equipment_factor = 0.7
+    }
+    division = {
+    	name = "北骑军"
+    	location = 12075
+    	division_template = "安南骑军"
+    	start_experience_factor = 0.5
+    	start_equipment_factor = 1
+    }
+    division = {
+    	name = "中骑军"
+    	location = 10195
+    	division_template = "安南骑军"
+    	start_experience_factor = 0.5
+    	start_equipment_factor = 1
+    }
+    division = {
+    	name = "南骑军"
+    	location = 19091
+    	division_template = "安南骑军"
+    	start_experience_factor = 0.5
+    	start_equipment_factor = 1
+    }
+    division = {
+    	name = "法械教导部队"
+    	location = 19086
+    	division_template = "教导师"
+    	start_experience_factor = 0.75
+    	start_equipment_factor = 1
+		force_equipment_variants = {
+			infantry_equipment_1 = {
+				owner = FRA
+			}
+			artillery_equipment_1 = {
+				owner = FRA
+			}
+			support_equipment_1 = {
+				owner = FRA
+			}
+		}
+    }
+}

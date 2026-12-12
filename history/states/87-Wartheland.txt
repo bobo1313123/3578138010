@@ -1,0 +1,29 @@
+state = { #Population Done
+	id = 87
+	name = "STATE_87"
+	manpower = 3055921
+
+	state_category = city
+	history = {
+		owner = GER
+		add_core_of = GER
+		victory_points = {
+			17 3
+		}
+						victory_points = {
+			6558 10
+		}
+		
+		buildings = {
+			radar_station = 1
+			infrastructure = 5
+			nuclear_reactor = 1
+	industrial_complex = 1
+		}
+
+	}
+
+	provinces = {
+		17 388 3381 3460 3532 6558 9532 11232 11558
+	}
+}

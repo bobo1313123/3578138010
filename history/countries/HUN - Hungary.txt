@@ -1,4 +1,4 @@
-﻿capital = 43 # Budapest (Northern Hungary)
+capital = 1290 # Budapest (Northern Hungary)
 load_focus_tree = generic_focus
 set_cosmetic_tag = HUN_EMPIRE_neutrality_TVE
 IF = {
@@ -54,7 +54,7 @@ IF = {
 		has_dlc = "Gotterdammerung"
 	}
 	set_party_name = {
-	    ideology = fascism
+	    ideology = fascism_small
 	    long_name = HUN_national_socialist_party_long
 	    name = HUN_national_socialist_party
 	}
@@ -691,12 +691,7 @@ add_breakthrough_progress = {
 		tech_field_hospital = 1
 
 		#doctrines
-		air_superiority = 1
-		grand_battle_plan = 1
-		trench_warfare = 1
 		
-		battlefleet_concentration = 1
-		convoy_sailing = 1
 
 		#electronics
 		electronic_mechanical_engineering = 1

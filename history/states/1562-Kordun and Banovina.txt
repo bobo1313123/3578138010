@@ -1,0 +1,26 @@
+state = { #Population Done
+	id = 1562
+	name = "STATE_1562"
+	resources = {
+		chromium = 3.000
+	}
+
+	history = {
+		owner = CRO
+		add_core_of = CRO
+		add_claim_by = YUG
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			3596 4
+		}
+	}
+
+	provinces = {
+		3596 15678
+	}
+	manpower = 219480
+	buildings_max_level_factor = 1.000
+	state_category = rural
+}

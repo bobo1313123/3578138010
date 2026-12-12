@@ -1,0 +1,24 @@
+state = {
+	id = 2126
+	name = "STATE_2126"
+	provinces = {
+		829 13610 15147
+	}
+	resources = {
+		oil = 4
+	}
+	history = {
+		victory_points = {
+			829 1
+		}
+		owner = PER
+		add_core_of = PER
+		add_core_of = KUR
+		buildings = {
+			infrastructure = 3
+		}
+	}
+manpower = 144066
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+}

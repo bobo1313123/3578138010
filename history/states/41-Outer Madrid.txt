@@ -1,0 +1,29 @@
+state = {
+	id = 41
+	name = "STATE_41"
+	resources = {
+		aluminium = 3.000
+	}
+
+	history = {
+		owner = SPR
+		add_core_of = IBR
+		add_core_of = SPR
+		victory_points = {
+			3794 1
+		}
+
+		buildings = {
+			radar_station = 1
+			infrastructure = 5
+			air_base = 6
+		}
+	}
+
+	provinces = {
+		977 3794 9767
+	}
+	manpower = 300000
+	buildings_max_level_factor = 1.000
+	state_category = town
+}

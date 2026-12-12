@@ -1,0 +1,30 @@
+state = {
+	id = 1982
+	name = "STATE_1982"
+
+	history = {
+		owner = BUL
+		add_core_of = BUL
+		add_core_of = ROM
+		victory_points = {
+			9612 10
+		}
+		victory_points = {
+			9614 3
+		}
+		victory_points = {
+			18203 2
+		}
+		buildings = {
+			infrastructure = 4
+		}
+	}
+
+	provinces = {
+		649 9612 9614 18203
+	}
+	manpower = 505325
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
+}

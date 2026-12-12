@@ -1,0 +1,34 @@
+state = { #Population Done
+	id = 327
+	name = "STATE_327" # Manila
+	manpower = 1354792
+	resources = {
+		steel = 22
+		oil = 10
+	}
+
+	state_category = city
+	history = {
+		owner = PHI
+		add_core_of = PHI
+		add_core_of = SPH
+		add_core_of = UPH
+		buildings = {
+			industrial_complex = 3
+			arms_factory = 1
+			infrastructure = 5
+			air_base = 3
+			14711 = {
+				naval_base = 7
+			}
+		}
+
+		victory_points = {
+			14711 35
+		}
+	}
+
+	provinces = {
+		14711
+	}
+}

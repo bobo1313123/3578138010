@@ -1,0 +1,31 @@
+state = {
+	id = 1921
+	name = "STATE_1921"
+
+	history = {
+		owner = RJP
+		add_core_of = IND
+		add_core_of = RJP
+		add_extra_state_shared_building_slots = 1
+		victory_points = {
+			16062 7
+		}
+		victory_points = {
+			18948 4
+		}
+		victory_points = {
+			19000 3
+		}
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces = {
+		7905 16062 18948 19000
+	}
+	manpower = 1415380
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

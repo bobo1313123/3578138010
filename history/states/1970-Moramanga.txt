@@ -1,0 +1,23 @@
+state = {
+	id = 1970
+	name = "STATE_1970"
+
+	history = {
+		owner = FRA
+		add_core_of = FRA
+		add_core_of = MAD
+		victory_points = {
+			15957 1
+		}
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		15957
+	}
+	manpower = 17444
+	buildings_max_level_factor = 1.000
+	state_category = rural
+}

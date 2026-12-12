@@ -1,0 +1,24 @@
+state = {
+	id = 2473
+	name = "STATE_2473"
+
+	history = {
+		owner = CHI
+		add_core_of = CHI
+		add_core_of = GXC
+		victory_points = {
+			994 2
+		}
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		7257 994
+	}
+	manpower = 358263
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

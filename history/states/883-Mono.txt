@@ -1,0 +1,24 @@
+state = {
+	id = 883
+	name = "STATE_883"
+
+	history = {
+		owner = FWA
+		add_core_of = DAH
+		add_core_of = FWA
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			13415 1
+		}
+	}
+
+	provinces = {
+		13413 13415 15903
+	}
+	manpower = 1599200
+	buildings_max_level_factor = 1.000
+	state_category = large_town
+	local_supplies = 0.000
+}

@@ -1,0 +1,29 @@
+state = {
+	id = 782
+	name = "STATE_782"
+
+	history = {
+		owner = SYR
+		add_core_of = SYR
+		add_core_of = SNS
+		buildings = {
+			infrastructure = 3
+			16266 = {
+				bunker = 4
+			}
+			1074 = {
+				bunker = 4
+			}
+		}
+		victory_points = {
+			16266 1
+		}
+	}
+
+	provinces = {
+			1074 16266
+	}
+manpower = 187300
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+}

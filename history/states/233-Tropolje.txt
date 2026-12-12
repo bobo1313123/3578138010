@@ -1,0 +1,25 @@
+state = { #Population Done
+	id = 233
+	name = "STATE_233"
+	resources = {
+		chromium = 5.000
+	}
+
+	history = {
+		owner = YUG
+		add_core_of = CRO
+		add_core_of = YUG
+		add_core_of = BOS
+		buildings = {
+			infrastructure = 2
+		}
+
+	}
+
+	provinces = {
+		9586 3985
+	}
+	manpower = 108379
+	buildings_max_level_factor = 1.000
+	state_category = wasteland
+}

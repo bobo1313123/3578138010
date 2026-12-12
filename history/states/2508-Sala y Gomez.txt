@@ -1,0 +1,15 @@
+state = {
+	id = 2508
+	name = "STATE_2508"
+	manpower = 1
+	state_category = wasteland
+
+	history = {
+		owner = BOG
+		add_core_of = CHL
+		add_core_of = BOG
+	}
+	provinces = {
+		19955
+	}
+}

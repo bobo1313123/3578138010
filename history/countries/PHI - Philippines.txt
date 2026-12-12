@@ -1,4 +1,4 @@
-﻿capital = 327
+capital = 1457
 
 oob = "PHI_1936"
 if = {

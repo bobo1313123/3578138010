@@ -1,4 +1,4 @@
-﻿capital = 113
+capital = 113
 
 oob = "IRE_1936"
 
@@ -74,44 +74,44 @@ set_popularities = {
 	}
 }
 set_party_name = {
-	ideology = communism
+	ideology = communism_small
 	name = IRE_1_communism
 	long_name = IRE_1_communism
 }
 set_party_name = {
-	ideology = Socialism
+	ideology = socialism_small
 	name = IRE_1_Socialism
 	long_name = IRE_1_Socialism
 }set_party_name = {
-	ideology = Progressivism
+	ideology = progressivism_small
 	name = IRE_1_Progressivism
 	long_name = IRE_1_Progressivism
 }set_party_name = {
-	ideology = Liberalism
+	ideology = liberalism_small
 	name = IRE_1_Liberalism
 	long_name = IRE_1_Liberalism
 }set_party_name = {
-	ideology = Democracy
+	ideology = communism_small
 	name = IRE_1_Democracy
 	long_name = IRE_1_Democracy
 }set_party_name = {
-	ideology = Conservatism
+	ideology = Conservatism_small
 	name = IRE_1_Conservatism
 	long_name = IRE_1_Conservatism
 }set_party_name = {
-	ideology = Authoritarianism
+	ideology = authoritarianism_small
 	name = IRE_1_Authoritarianism
 	long_name = IRE_1_Authoritarianism
 }set_party_name = {
-	ideology = tttt
+	ideology = tttt_small
 	name = IRE_1_tttt
 	long_name = IRE_1_tttt
 }set_party_name = {
-	ideology = fascism
+	ideology = fascism_small
 	name = IRE_1_fascism
 	long_name = IRE_1_fascism
 }set_party_name = {
-	ideology = nazism
+	ideology = nazism_small
 	name = IRE_1_nazism
 	long_name = IRE_1_nazism
 }

@@ -1,0 +1,22 @@
+state = {
+	id = 1366
+	name = "STATE_1366"
+
+	history = {
+owner = SYR
+	add_core_of = SYR
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			15803 5
+		}
+	}
+
+	provinces = {
+		14472 15803
+	}
+manpower = 64318
+	buildings_max_level_factor = 1.000
+	state_category = rural
+}

@@ -1,0 +1,36 @@
+state = { #Population Done
+	id = 850
+	name = "STATE_850"
+	resources = {
+		steel = 18
+	}
+	provinces = {
+		6275 9243 9299 11225
+	}
+	history = {
+		owner = SOV
+		add_core_of = SAM
+		add_core_of = SOV
+		buildings = {
+			infrastructure = 2
+			air_base = 3
+	industrial_complex = 2
+	arms_factory = 1
+		}
+		victory_points = {
+			6275 3
+		}
+		victory_points = {
+			9243 7
+		}
+		victory_points = {
+			9299 10
+		}
+		victory_points = {
+			11225 30
+		}
+	}
+	manpower = 2067303
+	state_category = city
+	buildings_max_level_factor = 1.000
+}

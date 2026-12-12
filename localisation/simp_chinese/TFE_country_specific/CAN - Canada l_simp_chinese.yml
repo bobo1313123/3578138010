@@ -1,0 +1,40 @@
+﻿l_simp_chinese:
+ CAN: "加拿大共和国"
+ CAN_ADJ: "加拿大"
+ CAN_DEF: "加拿大"
+
+
+ CAN_Communism_party: "加拿大共产党"
+ CAN_Communism_party_long: "加拿大共产党"
+ CAN_Socialism_party: "CCF平民合作联盟党"
+ CAN_Socialism_party_long: "CCF平民合作联盟党"
+ CAN_Progressivism_party: "CCF平民合作联盟党"
+ CAN_Progressivism_party_long: "CCF平民合作联盟党"
+ CAN_Liberalism_party: "自由党"
+ CAN_Liberalism_party_long: "加拿大自由党"
+ CAN_Democracy_party: "自由党"
+ CAN_Democracy_party_long: "加拿大自由党"
+ CAN_tttt_party: "保守党"
+ CAN_tttt_party_long: "加拿大保守党"
+ CAN_Conservatism_party: "保守党"
+ CAN_Conservatism_party_long: "加拿大保守党"
+ CAN_Authoritarianism_party: "保守党"
+ CAN_Authoritarianism_party_long: "加拿大保守党"
+ CAN_fascism_party: "无选举权组织"
+ CAN_fascism_party_long: "无选举权组织"
+ CAN_nazism_party: "魁北克人民解放阵线"
+ CAN_nazism_party_long: "魁北克人民解放阵线"
+
+
+ CAN_Mackenzie_King: "麦肯齐·金"
+
+ 
+ TFE_CAN_NEWS.1.t:"加拿大第三次排英大屠杀"
+ TFE_CAN_NEWS.1.d:"据加拿大相关媒体和跨国华盛顿邮报报道，在12小时前，多伦多、温哥华和不列颠哥伦比亚省大部爆发了群体抗议暴力性事件，由魁北克右翼分裂武装和无组织暴徒组成了号称“全加拿大团结阵线”的武装力量，并大量英籍移民与旅游者被当街屠杀。\n\n愤怒的人群手举旗帜和标语，少数激进分子暴徒在大使馆、医院及学校等地开展了大规模针对外来移民的屠杀。多处难民营和港口人满为患......"
+ TFE_CAN_NEWS.1.a:"简直是一场彻头彻尾的灾难......"
+ TFE_CAN_NEWS.2.t:"阿德里安•阿坎德遇刺"
+ TFE_CAN_NEWS.2.d:"今日一声枪响在渥太华东部郊区响起，著名加拿大右翼政治家、作家、激进反英主义者阿德里安•阿坎德在一场煽动支持分裂主义的集会上身中三枪，紧急送医后不治身亡。\n\n这场政治暗杀成为了加拿大正式政治分裂的开始，也象征着国民政府向右翼分子的宣战。起初，社会舆论纷纷指责以库克为首的激进左翼为凶手，这令极右翼势力和反动分子不惜一切代价操控国会通过决议取代工党、劳联会、革命宣传社以及各大相关极左媒体；但随着真相的浮出水面，最终所有线索都指向了温哥华方面......\n\n无论怎样，这场事件将会成为压倒国民政府的最后一根稻草......"
+ TFE_CAN_NEWS.2.a:"又是一场见不得人的闹剧"
+ TFE_CAN_NEWS.3.t:"加拿大内战将临了吗?"
+ TFE_CAN_NEWS.3.d:"紧随阿德里安的逝世后，加拿大国内随之爆发的全面内战已如涟漪般波及了整个国际社会，作为一个颇有几分名气的新民主政权，历经多次错误的抉择与失败后，加拿大国内政权的分裂与决裂已成定局，以及左翼右翼反对派与渥太华中央的矛盾。\n\n就在近日，加拿大东部的魁北克解放阵线发动了针对渥太华的武装叛乱，彻底将其内部的裂痕一览无余地展示在世界面前。盘踞在工业城市的左翼工会与革命激进派也趁机组建起军队随之发动起义，导致整个加拿大完全陷入无政府状态......"
+ TFE_CAN_NEWS.3.a:"北美一大地缘变化......"

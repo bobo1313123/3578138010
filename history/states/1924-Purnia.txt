@@ -1,0 +1,28 @@
+state = {
+	id = 1924
+	name = "STATE_1924"
+
+	history = {
+		owner = RAJ
+		victory_points = {
+			7475 4
+		}
+		victory_points = {
+			13222 2
+		}
+		victory_points = {
+			18940 1
+		}
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces = {
+		1656 7475 13222 18940
+	}
+	manpower = 3498077
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

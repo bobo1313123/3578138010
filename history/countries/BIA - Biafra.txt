@@ -1,4 +1,4 @@
-﻿capital = 900 # Benue
+﻿capital = 1197 # Benue
 
 #oob = "COG_1936"
 

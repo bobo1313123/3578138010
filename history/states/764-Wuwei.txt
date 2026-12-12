@@ -1,0 +1,32 @@
+state = {
+	id = 764
+	name = "STATE_764"
+	resources = {
+		chromium = 2
+	}
+
+	history = {
+		owner = CHI
+		add_core_of = QIN
+		add_core_of = CHI
+		add_core_of = XSM
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			5100 3
+		}
+		victory_points = {
+			12776 15
+		}
+		add_extra_state_shared_building_slots = 2
+	}
+
+	provinces = {
+		5100 12327 12776
+	}
+	manpower = 1082528
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

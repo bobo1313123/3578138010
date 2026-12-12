@@ -1,0 +1,34 @@
+state = {
+	id = 2344
+	name = "STATE_2344"
+	resources = {
+		tungsten = 2
+		steel = 3
+	}
+
+	history = {
+		owner = JXI
+		add_core_of = JXI
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			1628 7
+		}
+		victory_points = {
+			10114 4
+		}
+		victory_points = {
+			19454 1
+		}
+			add_claim_by = CHI
+}
+
+	provinces = {
+		10114 19525 1628 13141 19454
+	}
+	manpower = 1658562
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

@@ -1,0 +1,30 @@
+state = {
+	id = 1246
+	name = "STATE_1246"
+
+	resources = {
+		oil = 2
+	}
+
+	history = {
+owner = JOR
+	add_core_of = JOR
+		victory_points = {
+			4115 1
+		}
+		buildings = {
+			infrastructure = 2
+			4115 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = {
+		4017 4115
+	}
+manpower = 47846
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

@@ -1,0 +1,25 @@
+state = {
+	id = 1470
+	name = "STATE_1470"
+
+	history = {
+		owner = AFG
+		add_core_of = AFG
+		add_core_of = UZB
+		add_core_of = BUK
+		victory_points = {
+			12248 4
+		}
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces = {
+		10852 12248 18660
+	}
+manpower = 322798
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

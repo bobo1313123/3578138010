@@ -1,0 +1,32 @@
+state = {
+	id = 462
+	name = "STATE_462"
+
+	history = {
+		owner = MOR
+		add_core_of = MOR
+		victory_points = {
+			4139 1
+		}
+		victory_points = {
+			11943 10
+		}
+		victory_points = {
+			18096 2
+		}
+		victory_points = {
+			18102 15
+		}
+		buildings = {
+			infrastructure = 4
+			radar_station = 1
+		}
+	}
+
+	provinces = {
+		1102 18094 18099 18102 18096 11943 4139
+	}
+	manpower = 1822195
+	buildings_max_level_factor = 1.000
+	state_category = rural
+}

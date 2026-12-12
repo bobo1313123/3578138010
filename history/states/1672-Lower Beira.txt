@@ -1,0 +1,31 @@
+state = {
+	id = 1672
+	name = "STATE_1672"
+	manpower = 263599
+
+	state_category = rural
+
+	resources = {
+		tungsten = 100
+	}
+
+	history = {
+		owner = POR
+		add_core_of = IBR
+		add_core_of = POR
+		buildings = {
+			infrastructure = 4
+		}
+		victory_points = {
+			3969 3
+		}
+		victory_points = {
+			6996 3
+		}
+	}
+
+	provinces = {
+		3969 6996 11885
+	}
+
+}

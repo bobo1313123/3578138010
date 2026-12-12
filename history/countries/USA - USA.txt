@@ -1,11 +1,18 @@
-﻿capital = 360 # Washington DC
-load_focus_tree = generic_focus
-set_research_slots = 3
-
+capital = 360 #费城
 oob = "USA_1935"
 set_naval_oob = "USA_navy_1935"
 set_air_oob = "USA_air_1935"
+set_stability = 0.60
+set_war_support = 0.40
+starting_train_buffer = 1.3
+set_fuel_ratio = 0.8
+set_research_slots = 3
+set_variable = { TFE_intro_tab = 1 }
+set_variable = { TFE_intro_chapter = 1 }
+set_variable = { TFE_intro_dirty = 0 }
 
+
+### 初始科技 ###
 set_technology = {
 	infantry_weapons = 1
 	infantry_weapons1 = 1
@@ -58,67 +65,7 @@ set_technology = {
 	basic_dp_light_battery = 1
 	coastal_defense_ships = 1
 } 
-
-set_autonomy = {
-	target = IDA
-	autonomous_state = Autonomous_state
-	freedom_level = 0.5
-}
-
-set_party_name = { #共产主义 / 美利坚革命共产党
-	ideology = communism
-	name = USA_communism_party
-	long_name = USA_communism_party
-}
-set_party_name = { #社会主义 / 社会主义人民平等党
-	ideology = Socialism
-	name = USA_Socialism_party
-	long_name = USA_Socialism_party
-}
-set_party_name = { #进步主义 / 自由意志党
-	ideology = Progressivism
-	name = USA_Progressivism_party
-	long_name = USA_Progressivism_party
-}
-set_party_name = { #自由主义 / 美国共和党
-	ideology = Liberalism
-	name = USA_Liberalism_party
-	long_name = USA_Liberalism_party
-}
-set_party_name = { #民主主义 / 美国民主党
-	ideology = Democracy
-	name = USA_Democracy_party
-	long_name = USA_Democracy_party
-}
-set_party_name = { #保守主义 / “美国人”党
-	ideology = Conservatism
-	name = USA_Conservatism_party
-	long_name = USA_Conservatism_party
-}
-set_party_name = { #威权主义 / 公司寡头
-	ideology = Authoritarianism
-	name = USA_Authoritarianism_party
-	long_name = USA_Authoritarianism_party
-}
-set_party_name = { #专制主义 / 非法
-	ideology = tttt
-	name = illegal
-	long_name = illegal_long
-}
-set_party_name = { #法西斯主义 / 美国至上党
-	ideology = fascism
-	name = USA_fascism_party
-	long_name = USA_fascism_party
-}
-set_party_name = { #纳粹主义 / 银杉军
-	ideology = nazism
-	name = USA_nazism_party
-	long_name = USA_nazism_party
-}
-
-set_stability = 0.60
-set_war_support = 0.40
-
+### 领导人 ###
 recruit_character = USA_John_Calvin_Coolidge #约翰·卡尔文·柯立芝
 recruit_character = USA_John_Reed #约翰·里德
 recruit_character = USA_Earl_Browder #厄尔·白劳德
@@ -127,15 +74,17 @@ recruit_character = USA_Orson_Welles #奥逊•威尔斯
 recruit_character = USA_Al_Smith #阿尔·史密斯
 recruit_character = USA_Corporate_Board #企业理事会
 recruit_character = USA_George_Mosley #乔治·莫斯利
-recruit_character = USA_Orson_Welles1 #顾问形态奥逊•威尔斯
+#政治顾问
+recruit_character = USA_Orson_Welles #奥逊•威尔斯
 recruit_character = USA_William_J_Donovan #威廉•J•多诺万
 recruit_character = USA_Brown_Murray_Cutting #布朗•默里•卡廷
 recruit_character = USA_Dan_Moody #丹•默迪
 recruit_character = USA_Franklin_Delano_Roosevelt #富兰克林•德莱诺•罗斯福
 recruit_character = USA_Dwight_D_Eisenhower #德怀特·D·艾森豪威尔
-recruit_character = USA_Alf_Landon #阿洛夫·兰登
+recruit_character = USA_Alf_Landon #阿尔夫·兰登
 recruit_character = USA_George_S_Patton_Jr #小乔治·史密斯·巴顿
 recruit_character = USA_William_Tubman #威廉·杜伯曼
+### 将领 ###
 recruit_character = USA_Frank_Besson #弗兰克·贝森
 recruit_character = USA_Robert_Berry #罗伯特·贝瑞
 recruit_character = USA_Thomas_Bates #托马斯·贝茨
@@ -145,21 +94,21 @@ recruit_character = USA_Hugh_Milton #休·米尔顿
 recruit_character = USA_Joseph_Stilwell #约瑟夫·史迪威
 recruit_character = USA_Jacob_Devers #雅各布·德弗斯
 
-add_ideas = {
-	USA_Large_business_owners#国家由大企业主导
-	USA_Incompetent_Army#无能的军队
-	USA_Ethnic_conflict#民族冲突
-	USA_The_Tragedy_of_a_Divided_Homeland#祖国分裂之殇
-	USA_Northern_Free_State#北方自由州
+set_autonomy = {
+	target = IDA
+	autonomous_state = Autonomous_state
+	freedom_level = 0.5
+}
 
-	#内阁
-	USA_Brown_Murray_Cutting_advisor
-	USA_Dan_Moody_advisor
-	USA_Franklin_Delano_Roosevelt_advisor
-	USA_Orson_Welles_advisor
-	USA_William_J_Donovan_advisor
-	USA_Alf_Landon_advisor #政府首脑 阿洛夫·兰登
-	#USA_Dwight_D_Eisenhower_advisor 
+
+
+add_ideas = {
+	### 初始民族精神 ###
+	USA_Large_business_owners #国家由大企业主导
+	USA_Incompetent_Army #无能的军队
+	USA_Ethnic_conflict #民族冲突
+	USA_The_Tragedy_of_a_Divided_Homeland #祖国分裂之殇
+	USA_Northern_Free_State #北方自由州
 }
 
 set_politics = {
@@ -351,4 +300,10 @@ add_equipment_to_stockpile = {#MT-35 库存
 	amount = 100
 	producer = USA
 	variant_name = "MT-35"
+}
+
+set_autonomy = {
+	target = BAH
+	autonomous_state = autonomy_colony
+	freedom_level = 0.5
 }

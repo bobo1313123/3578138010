@@ -1,0 +1,24 @@
+state = {
+	id = 2221
+	name = "STATE_2221"
+
+	history = {
+		owner = SIA
+		add_core_of = THA
+		add_core_of = SIA
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = {
+			12345 1
+		}
+	}
+
+	provinces = {
+		10411 10398 7572 12345 19020
+	}
+	manpower = 583842
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

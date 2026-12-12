@@ -1,37 +1,60 @@
+state = {
+	id = 370
+	name = "STATE_370"
 
-state={
-	id=370
-	name="STATE_370"
-	manpower = 2009820
-	
-	state_category = city
-
-	resources={
-		steel=34.000 # was: 112
-	}
-
-	history={
+	history = {
 		owner = CSA
-		victory_points = {
-			4464 10 
-		}
+		add_core_of = USA
+		add_core_of = CSA
+		add_core_of = YUC
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 4
-			arms_factory = 1
-			air_base = 3
-			4464 = {
+			air_base = 1
+			7668 = {
 				naval_base = 4
 			}
+	industrial_complex = 2
 		}
-		add_core_of = CSA
-		add_claim_by = USA
+		victory_points = {
+			1615 1
+		}
+		victory_points = {
+			4464 1
+		}
+		victory_points = {
+			4510 1
+		}
+		victory_points = {
+			4565 10
+		}
+		victory_points = {
+			7464 1
+		}
+		victory_points = {
+			7668 3
+		}
+		victory_points = {
+			10410 1
+		}
+		victory_points = {
+			10449 1
+		}
+		victory_points = {
+			10753 3
+		}
+		victory_points = {
+			11717 1
+		}
+		victory_points = {
+			12429 3
+		}
 	}
 
-	provinces={
-		1615 4464 4510 4565 4650 7464 7668 8110 10410 10449 10753 11717 12328 12429 
+	provinces = {
+		1615 4464 4510 4565 4650 7464 7668 8110 10410 10449 10753 11717 12328 12429 17304
 	}
-	
-
-	local_supplies=0.0 
+	manpower = 2096808
+	buildings_max_level_factor = 1.000
+	state_category = town
+	local_supplies = 0.000
 }

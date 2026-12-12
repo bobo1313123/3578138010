@@ -1,0 +1,21 @@
+state = {
+	id = 1533
+	name = "STATE_1533"
+	history = {
+		owner = KLT
+		add_core_of = KLT
+		add_core_of = AFG
+		add_core_of = RAJ
+		add_core_of = PAK
+		add_core_of = BLC
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	provinces = {
+		5075 8013 12761
+	}
+	manpower = 31270
+	state_category = wasteland
+	buildings_max_level_factor = 1.000
+}

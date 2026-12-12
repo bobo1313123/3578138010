@@ -1,0 +1,24 @@
+state = {
+	id = 2257
+	name = "STATE_2257"
+
+	history = {
+		owner = VIN
+		add_core_of = VIN
+		add_core_of = VIC
+		buildings = {
+			infrastructure = 4
+			air_base = 1
+		}
+		victory_points = {
+			12133 5
+		}
+	}
+
+	provinces = {
+		12133 19133
+	}
+	manpower = 554426
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+}

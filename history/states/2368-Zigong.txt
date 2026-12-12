@@ -1,0 +1,40 @@
+state = {
+	id = 2368
+	name = "STATE_2368"
+	resources = {
+		oil = 3
+	}
+
+	history = {
+		owner = CHI
+		add_core_of = CHI
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+		}
+		victory_points = {
+			1395 5
+		}
+		victory_points = {
+			8853 5
+		}
+		victory_points = {
+			8937 5
+		}
+		victory_points = {
+			19834 17
+		}
+		victory_points = {
+			19877 14
+		}
+		add_extra_state_shared_building_slots = 3
+	}
+
+	provinces = {
+		1395 8853 8937 19834 19877
+	}
+	manpower = 4244667
+	buildings_max_level_factor = 2.000
+	state_category = pastoral
+	local_supplies = 0.000
+}

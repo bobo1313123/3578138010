@@ -6,7 +6,7 @@ state = {
 		owner = POL
 		add_core_of = GGN
 		add_core_of = POL
-		add_core_of = UKR
+		add_claim_by = UKR
 		buildings = {
 			infrastructure = 4
 		}
@@ -18,7 +18,7 @@ state = {
 	provinces = {
 		6484 9452 19170
 	}
-	manpower = 60000
+manpower = 91841
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

@@ -5,10 +5,10 @@ state = {
 	state_category = tiny_island
 
 	history = {
-		owner = BOG
-		add_core_of = USA
-		add_core_of = BOG
+		owner = AST
+		add_core_of = AST
 		add_core_of = HAW
+		add_claim_by = USA
 		buildings = {
 			infrastructure = 2
 			radar_station = 4

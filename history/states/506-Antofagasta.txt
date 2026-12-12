@@ -9,8 +9,8 @@ state = {
 
 	history = {
 		owner = AMD
-		add_core_of = CHL
 		add_core_of = AMD
+		add_claim_by = CHL
 		buildings = {
 			infrastructure = 3
 			radar_station = 2

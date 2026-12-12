@@ -1,5 +1,5 @@
 capital = 765
-oob = "TIB_1935"
+#oob = "TIB_1935" # 该 OOB 文件不存在，已注释（开局无部队）
 set_stability = 0.62
 set_war_support = 0.44
 set_research_slots = 2

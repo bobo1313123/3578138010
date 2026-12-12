@@ -8,10 +8,10 @@ state = {
 
 	history = {
 		owner = VEN
-		add_core_of = COL
 		add_core_of = CLC
 		add_core_of = CLL
 		add_core_of = VEN
+		add_claim_by = COL
 		buildings = {
 			infrastructure = 1
 		}

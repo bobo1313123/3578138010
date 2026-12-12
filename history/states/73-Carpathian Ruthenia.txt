@@ -8,7 +8,7 @@ state = { #Population Done
 	history = {
 		owner = HUN
 		add_core_of = HUN
-		add_core_of = UKR
+		add_claim_by = UKR
 		buildings = {
 			infrastructure = 4
 		}

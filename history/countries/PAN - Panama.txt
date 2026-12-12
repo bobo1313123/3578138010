@@ -1,6 +1,14 @@
 capital = 685
 
-oob = "PAN_1936"
+CSA = {
+	set_autonomy = {
+		target = PAN
+		autonomy_state = autonomy_colony
+		freedom_level = 0.5
+	}
+}
+
+#oob = "PAN_1936" # 该 OOB 文件不存在，已注释（开局无部队）
 
 # Starting tech
 set_technology = {
@@ -11,10 +19,6 @@ set_technology = {
  
 set_war_support = 0.1
 set_convoys = 10
-add_ideas = {
-	PAN_between_two_united_states
-	PAN_Countdown_to_Gran_Columbia
-}
 recruit_character = PAN_George_Van_Horn_Mosley
 set_politics = {
 	ruling_party = tttt

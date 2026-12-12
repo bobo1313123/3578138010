@@ -1,5 +1,5 @@
 ﻿capital = 1549 #巴塔
-oob = "EQG_1935"
+#oob = "EQG_1935" # 该 OOB 文件不存在，已注释（开局无部队）
 set_stability = 0.32
 set_war_support = 0.29
 starting_train_buffer = 0.65

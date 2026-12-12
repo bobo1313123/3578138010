@@ -5,7 +5,6 @@ state = {
 	history = {
 		owner = FRA
 		add_core_of = ILG
-		add_core_of = FRA
 		add_core_of = ALG
 		buildings = {
 			infrastructure = 2
@@ -19,7 +18,7 @@ state = {
 	provinces = {
 		14382 14383 14395 14379
 	}
-	manpower = 74351
+manpower = 46622
 	buildings_max_level_factor = 1.000
 	state_category = wasteland
 	impassable = yes

@@ -1,7 +1,7 @@
 state = { #Population Done
 	id = 284
 	name = "STATE_284" # North Island
-	manpower = 1923219
+manpower = 1130000
 
 	resources = {
 		oil = 4
@@ -14,6 +14,8 @@ state = { #Population Done
 		owner = NZL
 		add_core_of = NZL
 		buildings = {
+			industrial_complex = 1
+
 			infrastructure = 5
 			radar_station = 5
 			air_base = 3

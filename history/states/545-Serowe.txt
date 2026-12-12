@@ -21,7 +21,7 @@ state = { #Population Done
 		}
 	}
 	state_category = pastoral
-	manpower = 48981
+	manpower = 21768
 	provinces = {
 		13206 13666 13674
 	}

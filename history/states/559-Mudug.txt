@@ -5,7 +5,6 @@ state = {
 	history = {
 		owner = BOG
 		add_core_of = IEA
-		add_core_of = BOG
 		add_core_of = SOM
 		buildings = {
 			infrastructure = 2
@@ -19,7 +18,7 @@ state = {
 	provinces = {
 		1964 2020 5065 12840 15541 15542 17912
 	}
-	manpower = 1056158
+manpower = 363256
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

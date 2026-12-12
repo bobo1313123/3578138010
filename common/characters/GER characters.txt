@@ -8,11 +8,6 @@ characters={
 				large = GFX_leader_GER_wilhelm_ii_Progressivism_large
 			}
 		}
-		country_leader={
-			desc = GER_wilhelm_ii_desc
-			ideology = social_liberalism
-			traits={ GER_Kaiser }
-		}
 	}
 	#亚尔马·沙赫特
 	GER_Hjalmar_Schacht = {
@@ -24,6 +19,11 @@ characters={
 			army = {
 				small = GFX_GER_Hjalmar_Schacht_small
 			}
+		}
+		country_leader = {
+			desc = GER_Hjalmar_Schacht_desc
+			ideology = social_liberalism
+			traits = { }
 		}
 		advisor = {
 			slot = political_advisor

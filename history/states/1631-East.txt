@@ -8,7 +8,7 @@ state = {
 	history = {
 		owner = URG
 		add_core_of = URG
-		add_core_of = BRB
+		add_claim_by = BRB
 		buildings = {
 			infrastructure = 3
 		}

@@ -3,7 +3,8 @@ state = {
 	name = "STATE_297"
 
 	history = {
-		owner = FWA
+		owner = EQG
+		add_core_of = EQG
 		add_core_of = CMR
 		victory_points = {
 			13976 4
@@ -16,7 +17,7 @@ state = {
 	provinces = {
 		5036 13391 13958 13976 13985 15442
 	}
-	manpower = 229165
+manpower = 174179
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

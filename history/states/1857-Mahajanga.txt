@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = FRA
-		add_core_of = FRA
 		add_core_of = MAD
 		buildings = {
 			infrastructure = 2
@@ -20,7 +19,7 @@ state = {
 	provinces = {
 		15920
 	}
-	manpower = 51119
+manpower = 155632
 	buildings_max_level_factor = 1.000
 	state_category = town
 }

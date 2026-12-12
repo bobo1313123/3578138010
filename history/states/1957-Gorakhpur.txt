@@ -4,6 +4,7 @@ state = {
 
 	history = {
 		owner = CIP
+		add_core_of = CIP
 		add_claim_by = KHL
 		victory_points = {
 			7064 5

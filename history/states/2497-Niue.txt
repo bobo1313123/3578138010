@@ -1,7 +1,7 @@
 state = {
 	id = 2497
 	name = "STATE_2497"
-	manpower = 4849
+manpower = 4000
 	state_category = tiny_island
 
 	history = {

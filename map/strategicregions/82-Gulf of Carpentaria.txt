@@ -1,7 +1,7 @@
 
 strategic_region={
 	id=82
-	name="STRATEGICREGION_82"
+	name="TFE_SR_82"
 	provinces={
 		5316 5340 5563 8993 9017 
 	}

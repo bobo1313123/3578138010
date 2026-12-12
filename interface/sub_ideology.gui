@@ -7,8 +7,8 @@ guiTypes = {
 			position = { x = 9 y = 10 }
 			font = "hoi_16mbs" 
 			text = "[GetIdeologySubtype]"
-			pdx_tooltip = "[GetIdeologySubtype]"
-			maxWidth = 155
+			pdx_tooltip = "[GetIdeologySubtypeDesc]"
+			maxWidth = 220
 			maxHeight = 20
 			fixedsize = yes
 			format = left
@@ -17,14 +17,14 @@ guiTypes = {
 	}
 	containerWindowType = { #子意思形态显示-外交界面
 		name = "subideology_container_diplomacy"
-		position = { x = 203 y = 271 }
+		position = { x = 263 y = 145 }
 		instantTextboxType = {
 			name = "subideology_name"
-			position = { x = 60 y = -126 }
+			position = { x = 0 y = 0 }
 			font = "hoi_16mbs"
 			text = "[GetIdeologySubtype]"
-			pdx_tooltip = "[GetIdeologySubtype]"
-			maxWidth = 155
+			pdx_tooltip = "[GetIdeologySubtypeDesc]"
+			maxWidth = 220
 			maxHeight = 20
 			fixedsize = yes
 			format = left

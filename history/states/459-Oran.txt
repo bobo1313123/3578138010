@@ -9,7 +9,6 @@ state = {
 	history = {
 		owner = FRA
 		add_core_of = SLG
-		add_core_of = FRA
 		add_core_of = ALG
 		victory_points = {
 			4150 7
@@ -33,7 +32,8 @@ state = {
 	provinces = {
 		4150 7132 18075 18071 18025
 	}
-	manpower = 788033
+manpower = 601560
 	buildings_max_level_factor = 1.000
 	state_category = large_town
+	industrial_complex = 1
 }

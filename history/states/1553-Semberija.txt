@@ -4,8 +4,8 @@ state = { #Population Done
 
 	history = {
 		owner = YUG
-		add_core_of = CRO
 		add_core_of = YUG
+		add_claim_by = CRO
 		victory_points = {
 			15677 1
 		}

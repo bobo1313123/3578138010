@@ -1,7 +1,7 @@
 
 strategic_region={
 	id=48
-	name="STRATEGICREGION_48"
+	name="TFE_SR_48"
 	provinces={
 		210 448 633 826 2135 2246 2272 2400 4483 5140 13071 
 	}

@@ -5,10 +5,10 @@ state = {
 	state_category = tiny_island
 
 	history = {
-		owner = BOG
-		add_core_of = NZL
-		add_core_of = BOG
+		owner = AST
+		add_core_of = AST
 		add_core_of = TAH
+		add_claim_by = NZL
 		buildings = {
 			infrastructure = 2
 			air_base = 2

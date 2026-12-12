@@ -6,7 +6,6 @@ state = {
 	}
 	history = {
 		owner = FRA
-		add_core_of = FRA
 		add_core_of = MAD
 		victory_points = {
 			13705 20
@@ -17,8 +16,7 @@ state = {
 			air_base = 2
 		}
 	}
-
-	manpower = 723149
+manpower = 2201631
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 }

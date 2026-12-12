@@ -1,0 +1,30 @@
+spriteTypes = {
+	#领导人
+	spriteType = {
+		name = "GFX_SPR_Alfonso_XIII_large"
+		texturefile = "gfx/leaders/SPR/SPR_Alfonso_XIII.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_leader_SPR_Francesc_Cambo"
+		texturefile = "gfx/leaders/SPR/SPR_Francesc_Cambo.png"
+		legacy_lazy_load = no
+	}
+	#民族精神
+	spriteType = {
+		name = "GFX_idea_century_decay"
+		texturefile = "gfx/interface/ideas/SPR/century_decay.png"
+	}
+	spriteType = {
+		name = "GFX_idea_modernizing_army"
+		texturefile = "gfx/interface/ideas/SPR/modernizing_army.png"
+	}
+	spriteType = {
+		name = "GFX_idea_Catalonia_Republic"
+		texturefile = "gfx/interface/ideas/SPR/Catalonia_Republic.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_Spanish_Revivalism_democratic"
+		texturefile = "gfx/interface/ideologies/Spanish_Revivalism.png"
+	}
+}

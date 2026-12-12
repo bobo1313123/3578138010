@@ -302,8 +302,3 @@ add_equipment_to_stockpile = {#MT-35 库存
 	variant_name = "MT-35"
 }
 
-set_autonomy = {
-	target = BAH
-	autonomous_state = autonomy_colony
-	freedom_level = 0.5
-}

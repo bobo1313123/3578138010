@@ -20,7 +20,7 @@ state = { #Population Done
 	provinces = {
 		1874 4851 10929
 	}
-	manpower = 512000
+manpower = 226851
 	buildings_max_level_factor = 1.000
 	state_category = rural
 }

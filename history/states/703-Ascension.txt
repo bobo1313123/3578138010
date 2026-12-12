@@ -7,7 +7,6 @@ state = { #Population Done
 	history = {
 		owner = BOG
 		add_core_of = CAN
-		add_core_of = BOG
 		add_claim_by = ENG
 		buildings = {
 			infrastructure = 2

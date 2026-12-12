@@ -7,7 +7,6 @@ state = {
 		add_core_of = ILG
 		add_core_of = ALG
 		add_core_of = ALG
-		add_core_of = FRA
 		victory_points = {
 			1141 4
 		}
@@ -45,7 +44,7 @@ state = {
 	provinces = {
 		1058 1160 7081 18079 1141 18014
 	}
-	manpower = 684911
+manpower = 429478
 	buildings_max_level_factor = 1.000
 	state_category = town
 }

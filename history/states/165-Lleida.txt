@@ -6,8 +6,8 @@ state = {
 		owner = SPR
 		add_core_of = IBR
 		add_core_of = SPR
-		add_core_of = FRA
 		add_core_of = CAT
+		add_claim_by = FRA
 		victory_points = {
 			17984 6
 		}

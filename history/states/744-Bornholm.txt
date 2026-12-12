@@ -6,9 +6,9 @@ state = { #Population Done
 		6361
 	}
 	history = {
-		owner = SWE
+		owner = DEN
 		add_core_of = DEN
-		add_core_of = SWE
+		add_claim_by = DEN
 		victory_points = {
 			6361 1
 		}

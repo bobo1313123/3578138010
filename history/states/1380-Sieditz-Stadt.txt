@@ -6,7 +6,7 @@ state = {
 		owner = POL
 		add_core_of = GGN
 		add_core_of = POL
-		add_core_of = BLR
+		add_claim_by = BLR
 		buildings = {
 			infrastructure = 5
 		}
@@ -18,7 +18,7 @@ state = {
 	provinces = {
 		19182
 	}
-	manpower = 50000
+manpower = 76534
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 	local_supplies = 0.000

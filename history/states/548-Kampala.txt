@@ -7,7 +7,6 @@ state = {
 
 	history = {
 		owner = BOG
-		add_core_of = BOG
 		add_core_of = UGA
 		victory_points = {
 			12989 10
@@ -34,7 +33,7 @@ state = {
 	provinces = {
 		12989 13385 13390 13394 13935 13952
 	}
-	manpower = 2299751
+manpower = 2030889
 	buildings_max_level_factor = 1.000
 	state_category = rural
 	local_supplies = 0.000

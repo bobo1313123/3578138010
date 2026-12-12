@@ -6,7 +6,7 @@ state = {
 		owner = LIT
 		add_core_of = OST
 		add_core_of = LIT
-		add_core_of = BAT
+		add_claim_by = BAT
 		victory_points = {
 			9374 1
 		}

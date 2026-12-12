@@ -8,8 +8,8 @@ state = {
 	history = {
 		owner = AKL
 		add_core_of = AKL
-		add_core_of = BRA
-		add_core_of = CHL
+		add_claim_by = BRA
+		add_claim_by = CHL
 		buildings = {
 	industrial_complex = 1
 		}

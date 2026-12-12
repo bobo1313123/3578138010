@@ -1,7 +1,7 @@
 
 strategic_region={
 	id=218
-	name="STRATEGICREGION_218"
+	name="TFE_SR_218"
 	provinces={
 		2777 5776 8760 8866 15108 15109 15110 16598 16650 16698 17939 17950 
 	}

@@ -5,8 +5,8 @@ state = {
 	history = {
 		owner = UKR
 		add_core_of = UKR
-		add_core_of = SOV
-		add_core_of = NRO
+		add_claim_by = SOV
+		add_claim_by = NRO
 		victory_points = {
 			3480 1
 		}

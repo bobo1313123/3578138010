@@ -1,4 +1,4 @@
-capital = 2225
+capital = 289
 load_focus_tree = generic_focus
 
 #oob = "SIA_1936"

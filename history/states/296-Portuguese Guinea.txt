@@ -6,10 +6,10 @@ state = {
 	}
 
 	history = {
-		owner = FWA
+		owner = MZB
 		add_core_of = IBR
-		add_core_of = FWA
 		add_core_of = GNA
+		add_core_of = MZB
 		victory_points = {
 			12891 1
 		}
@@ -25,7 +25,7 @@ state = {
 	provinces = {
 		9853 12747 12891 13132
 	}
-	manpower = 593141
+manpower = 400000
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

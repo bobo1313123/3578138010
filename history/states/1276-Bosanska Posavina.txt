@@ -4,9 +4,9 @@ state = {
 
 	history = {
 		owner = YUG
-		add_core_of = CRO
 		add_core_of = YUG
-		add_core_of = HUN
+		add_claim_by = CRO
+		add_claim_by = HUN
 		buildings = {
 			infrastructure = 5
 		}

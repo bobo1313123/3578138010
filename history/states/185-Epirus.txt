@@ -8,7 +8,7 @@ state = {
 	history = {
 		owner = GRE
 		add_core_of = GRE
-		add_core_of = ALB
+		add_claim_by = ALB
 		victory_points = {
 			3914 3
 		}

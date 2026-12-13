@@ -1,0 +1,14 @@
+#成立新国家
+Establishing_NewState = {
+	icon = generic_formable_nations
+	allowed = {
+		has_country_flag = Can_Establish_NewState
+	}
+}
+#整合故土
+Integrating_Ancestral_Lands = {
+	icon = generic_formable_nations
+	allowed = {
+		has_country_flag = Can_Integrat_Ancestral_Lands
+	}
+}

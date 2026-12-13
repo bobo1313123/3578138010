@@ -6,6 +6,10 @@ PUK = {
 	color = rgb { 162 109 126 }
 	color_ui = rgb { 138 180 128 }
 }
+HYD = {
+	color = rgb { 132 157 149 }
+	color_ui = rgb { 117 145 136 }
+}
 BAT = {
 	color = rgb { 149 149 136 }
 	color_ui = rgb { 137 137 122 }

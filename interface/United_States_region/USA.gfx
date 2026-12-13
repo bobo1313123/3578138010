@@ -70,4 +70,36 @@ SpriteTypes = {
 		name = "GFX_goal_USA_Military_Police_Corps"
 		texturefile = "gfx/interface/goals/USA/USA_Military_Police_Corps.png"
 	}
+	spriteType = { #整肃政坛乱象
+		name = "GFX_goal_USA_Rectify_the_Chaos"
+		texturefile = "gfx/interface/goals/USA/USA_Rectify_the_Chaos.png"
+	}
+	spriteType = { #州权归位
+		name = "GFX_goal_USA_State_powers_restored"
+		texturefile = "gfx/interface/goals/USA/USA_State_powers_restored.png"
+	}
+	spriteType = { #铭记分裂之耻
+		name = "GFX_goal_USA_Remember_the_Scars_of_Division"
+		texturefile = "gfx/interface/goals/USA/USA_Remember_the_Scars_of_Division.png"
+	}
+	spriteType = { #稳定联邦国防军
+		name = "GFX_goal_USA_Stabilize_the_Federal_Defense_Forces"
+		texturefile = "gfx/interface/goals/USA/USA_Stabilize_the_Federal_Defense_Forces.png"
+	}
+	spriteType = { #重订合众宪法
+		name = "GFX_goal_USA_Revise_the_Constitution"
+		texturefile = "gfx/interface/goals/USA/USA_Revise_the_Constitution.png"
+	}
+	spriteType = { #提拔骨干将领
+		name = "GFX_goal_USA_Promote_Backbone_Officers"
+		texturefile = "gfx/interface/goals/USA/USA_Promote_Backbone_Officers.png"
+	}
+	spriteType = { #民族团结
+		name = "GFX_goal_USA_National_Unity"
+		texturefile = "gfx/interface/goals/USA/USA_National_Unity.png"
+	}
+	spriteType = { #永久战备计划
+		name = "GFX_goal_USA_Permanent_Readiness_Plan"
+		texturefile = "gfx/interface/goals/USA/USA_Permanent_Readiness_Plan.png"
+	}
 }

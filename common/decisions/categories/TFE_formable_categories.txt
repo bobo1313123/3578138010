@@ -1,8 +1,10 @@
-#成立新国家
-Establishing_NewState = {
+Indias_Unified_Game = { #印度统一博弈
 	icon = generic_formable_nations
-	allowed = {
-		has_country_flag = Can_Establish_NewState
+	allowed = { original_tag = HYD }
+	visible = {
+		NOT = {
+			has_country_flag = Unification_of_India
+		}
 	}
 }
 #整合故土

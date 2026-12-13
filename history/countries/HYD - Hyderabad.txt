@@ -6,8 +6,6 @@ starting_train_buffer = 1
 set_fuel_ratio = 0.9
 load_focus_tree = generic_focus
 set_research_slots = 3
-set_country_flag = Can_Establish_NewState
-set_cosmetic_tag = HYD_Osman #奥斯曼海德拉巴
 
 ### 初始科技 ###
 set_technology = {

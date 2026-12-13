@@ -1,18 +1,15 @@
 ﻿#成立新国家
-Establishing_NewState = {
+Indias_Unified_Game = {
 	#海德拉巴成立王公联邦
 	Establish_Princely_States = {
 		icon = generic_form_nation
-		allowed = {
-			original_tag = HYD
-		}
+		allowed = { original_tag = HYD }
 		available = {
 			is_subject = no
 			has_subject = RAS
 			has_subject = KOL
 			has_subject = MYS
 		}
-		fire_only_once = yes
 		complete_effect = {
 			set_cosmetic_tag = HYD_Princely_States
 			custom_effect_tooltip = HYD_Princely_States_tt
@@ -45,5 +42,7 @@ Establishing_NewState = {
 		ai_will_do = {
 			factor = 200
 		}
+		fire_only_once = yes
+		fixed_random_seed = no
 	}
 }

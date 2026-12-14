@@ -19,9 +19,9 @@ state = {
 			16193 1
 		}
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 			7193 = {
-				naval_base = 2
+				naval_base = 1
 			}
 		}
 		add_claim_by = TUR

@@ -12,8 +12,8 @@ state = {
 		add_core_of = SOV
 		add_core_of = YAM
 		buildings = {
-			infrastructure = 2
-			air_base = 3
+			infrastructure = 1
+			air_base = 2
 		}
 		victory_points = {
 			7689 1

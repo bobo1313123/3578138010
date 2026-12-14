@@ -9,9 +9,8 @@ state = {
 		add_core_of = SAF
 		add_core_of = ANG
 		buildings = {
-			infrastructure = 3
-			air_base = 4
-			radar_station = 1
+			infrastructure = 2
+			air_base = 2
 			anti_air_building = 2
 		}
 		victory_points = {

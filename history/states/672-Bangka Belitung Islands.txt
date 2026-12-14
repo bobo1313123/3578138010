@@ -19,8 +19,7 @@ state = { #Population Done
 			15703 1
 		}
 		buildings = {
-			infrastructure = 2
-			radar_station = 2
+			infrastructure = 1
 			15703 = {
 				naval_base = 1
 			}

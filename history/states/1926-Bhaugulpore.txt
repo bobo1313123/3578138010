@@ -16,7 +16,7 @@ state = {
 			18945 10
 		}
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 		}
 		add_extra_state_shared_building_slots = 1
 	}

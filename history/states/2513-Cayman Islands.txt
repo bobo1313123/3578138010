@@ -10,8 +10,7 @@ state = { #Population Done
 		add_claim_by = ENG
 		buildings = {
 			infrastructure = 1
-			air_base = 4
-			radar_station = 3
+			air_base = 2
 			15745 = {
 				naval_base = 1
 			}

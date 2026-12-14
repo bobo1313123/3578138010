@@ -9,29 +9,28 @@ state = {
 		owner = NOR
 		add_core_of = NOR
 		buildings = {
-			infrastructure = 5
-			radar_station = 3
+			infrastructure = 3
 			122 = {
-				naval_base = 8
-				coastal_bunker = 2
+				naval_base = 4
+				coastal_bunker = 1
 			}
 			18393 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			6145 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			9170 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			65 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			18413 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			18385 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 	industrial_complex = 2
 	arms_factory = 1

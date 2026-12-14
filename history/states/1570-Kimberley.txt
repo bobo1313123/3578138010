@@ -6,19 +6,18 @@ state = {
 		owner = AST
 		add_core_of = AST
 		buildings = {
-			infrastructure = 2
-			radar_station = 3
+			infrastructure = 1
 			5207 = {
-				coastal_bunker = 5
+				coastal_bunker = 3
 			}
 			8209 = {
-				coastal_bunker = 5
+				coastal_bunker = 3
 			}
 			3437 = {
-				coastal_bunker = 5
+				coastal_bunker = 3
 			}
 			11016 = {
-				coastal_bunker = 5
+				coastal_bunker = 3
 			}
 		}
 		victory_points = {

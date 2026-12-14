@@ -7,7 +7,7 @@ state = {
 		add_core_of = GUZ
 		add_core_of = HNA
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 		}
 		victory_points = {
 			10006 3

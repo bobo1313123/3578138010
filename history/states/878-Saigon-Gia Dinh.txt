@@ -11,9 +11,8 @@ state = {
 		add_core_of = VIC
 		buildings = {
 			industrial_complex = 1
-			infrastructure = 5
-			air_base = 4
-			radar_station = 2
+			infrastructure = 3
+			air_base = 2
 		}
 		victory_points = {
 			4401 30

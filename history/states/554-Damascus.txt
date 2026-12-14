@@ -11,8 +11,8 @@ state = {
 			4111 20
 		}
 		buildings = {
-			infrastructure = 4
-			air_base = 4
+			infrastructure = 2
+			air_base = 2
 	industrial_complex = 1
 		}
 		add_extra_state_shared_building_slots = 1

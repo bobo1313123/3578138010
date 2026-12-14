@@ -8,10 +8,10 @@ state = {
 		add_core_of = PHI
 		add_core_of = SPH
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			air_base = 1
 			4241 = {
-				naval_base = 4
+				naval_base = 2
 			}
 		}
 		victory_points = {

@@ -6,9 +6,9 @@ state = {
 owner = SYR
 	add_core_of = SYR
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			1065 = {
-				naval_base = 4
+				naval_base = 2
 			}
 			synthetic_refinery = 1
 		}

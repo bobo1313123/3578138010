@@ -9,7 +9,7 @@ manpower = 1903928
 		owner = UKR
 		add_core_of = UKR
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 		}
 		victory_points = {
 			3520 5

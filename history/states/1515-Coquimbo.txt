@@ -9,7 +9,7 @@ state = {
 		owner = CHL
 		add_core_of = CHL
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 			14845 = { naval_base = 2 }
 			air_base = 1
 		}

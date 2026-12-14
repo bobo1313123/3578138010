@@ -30,7 +30,7 @@ manpower = 754628
 			11831 4
 		}
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			air_base = 1
 		}
 	}

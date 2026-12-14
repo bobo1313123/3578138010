@@ -20,7 +20,7 @@ state = {
 			9195 3
 		}
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			anti_air_building = 2
 			11212 = { bunker = 3 }
 			11175 = { bunker = 3 }

@@ -10,8 +10,8 @@ state = {
 		owner = JXI
 		add_core_of = JXI
 		buildings = {
-			air_base = 2
-			infrastructure = 3
+			air_base = 1
+			infrastructure = 2
 			industrial_complex = 1
 		}
 		victory_points = {

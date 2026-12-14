@@ -8,7 +8,7 @@ state = {
 		add_claim_by = CRO
 		add_claim_by = AUS
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 			591 = {
 				naval_base = 1
 			}

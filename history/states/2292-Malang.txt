@@ -9,8 +9,8 @@ state = {
 		owner = INS
 		add_core_of = INS
 		buildings = {
-			infrastructure = 3
-			air_base = 2
+			infrastructure = 2
+			air_base = 1
 		}
 		victory_points = {
 			1209 1

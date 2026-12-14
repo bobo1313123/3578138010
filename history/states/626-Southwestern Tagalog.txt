@@ -12,8 +12,7 @@ state = {
 		add_core_of = SPH
 		add_core_of = UPH
 		buildings = {
-			infrastructure = 2
-			radar_station = 1
+			infrastructure = 1
 		}
 		victory_points = {
 			10272 3

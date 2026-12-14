@@ -16,9 +16,9 @@ state = {
 		add_core_of = POR
 		buildings = {
 			dockyard = 1
-			infrastructure = 5
+			infrastructure = 3
 			9817 = {
-				naval_base = 7
+				naval_base = 4
 			}
 	industrial_complex = 3
 		}

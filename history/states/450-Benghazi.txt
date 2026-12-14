@@ -14,11 +14,10 @@ manpower = 95250
 			11954 10
 		}
 		buildings = {
-			infrastructure = 4
-			radar_station = 1
-			air_base = 4
+			infrastructure = 2
+			air_base = 2
 			11954 = {
-				naval_base = 3
+				naval_base = 2
 			}
 		}
 	}

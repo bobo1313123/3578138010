@@ -6,10 +6,30 @@ state = {
 		owner = USA
 		add_core_of = USA
 		buildings = {
-			infrastructure = 5
-			radar_station = 2
-			air_base = 4
+			infrastructure = 3
+			air_base = 2
 	arms_factory = 1
+			1582 = {
+				bunker = 2
+			}
+			4402 = {
+				bunker = 2
+			}
+			4988 = {
+				bunker = 2
+			}
+			6974 = {
+				bunker = 2
+			}
+			10586 = {
+				bunker = 2
+			}
+			12637 = {
+				bunker = 2
+			}
+			17306 = {
+				bunker = 2
+			}
 		}
 		victory_points = {
 			1445 5

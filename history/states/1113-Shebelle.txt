@@ -10,8 +10,7 @@ state = {
 		add_core_of = ETH
 		add_core_of = SOM
 		buildings = {
-			infrastructure = 2
-			radar_station = 1
+			infrastructure = 1
 		}
 		victory_points = {
 			13944 5

@@ -9,8 +9,8 @@ state = {
 		owner = JSU
 		add_core_of = JSU
 		buildings = {
-			infrastructure = 5
-			air_base = 4
+			infrastructure = 3
+			air_base = 2
 			industrial_complex = 1
 			arms_factory = 2
 		}

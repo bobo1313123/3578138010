@@ -14,8 +14,7 @@ state = { #Population Done
 		add_core_of = MPQ
 		add_claim_by = ARG
 		buildings = {
-			infrastructure = 2
-			radar_station = 2
+			infrastructure = 1
 		}
 		victory_points = {
 			14896 3

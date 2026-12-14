@@ -10,9 +10,9 @@ state = {
 		add_core_of = SAF
 		add_core_of = ZIM
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			13522 = {
-				naval_base = 2
+				naval_base = 1
 			}
 		}
 		victory_points = {

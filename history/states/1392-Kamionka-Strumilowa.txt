@@ -8,7 +8,7 @@ state = {
 		add_claim_by = UKR
 		add_claim_by = NRO
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 		}
 	}
 

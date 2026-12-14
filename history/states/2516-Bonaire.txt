@@ -13,7 +13,7 @@ state = { #Population Done
 	owner = HOL
 	add_core_of = HOL
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 			19990 = {
 				naval_base = 1
 			}

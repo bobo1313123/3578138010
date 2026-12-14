@@ -13,8 +13,7 @@ state = {
 		add_claim_by = ARG
 		buildings = {
 			infrastructure = 1
-			air_base = 3
-			radar_station = 4
+			air_base = 2
 			12960 = {
 				naval_base = 1
 			}

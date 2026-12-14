@@ -8,10 +8,10 @@ state = {
 		add_core_of = FEM
 		add_core_of = SOV
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 			dockyard = 1
 			7878 = {
-				naval_base = 5
+				naval_base = 3
 			}
 			12207 = {
 				naval_base = 1

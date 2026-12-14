@@ -9,8 +9,7 @@ state = {
 		add_claim_by = POL
 		add_claim_by = ROM
 		buildings = {
-			infrastructure = 4
-			radar_station = 1
+			infrastructure = 2
 		}
 		victory_points = {
 			746 6

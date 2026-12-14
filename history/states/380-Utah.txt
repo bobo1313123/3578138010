@@ -12,7 +12,7 @@ state = {
 		add_claim_by = ARI
 		buildings = {
 			industrial_complex = 1
-			infrastructure = 4
+			infrastructure = 2
 		}
 		victory_points = {
 			4865 15

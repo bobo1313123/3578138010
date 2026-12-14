@@ -13,9 +13,8 @@ state = {
 		owner = PAR
 		add_core_of = PAR
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			air_base = 1
-			radar_station = 1
 			industrial_complex = 1
 			arms_factory = 1
 		}

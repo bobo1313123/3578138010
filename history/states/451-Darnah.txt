@@ -19,10 +19,9 @@ manpower = 96099
 			7082 3
 		}
 		buildings = {
-			infrastructure = 2
-			radar_station = 1
+			infrastructure = 1
 			1130 = {
-				naval_base = 2
+				naval_base = 1
 			}
 		}
 	}

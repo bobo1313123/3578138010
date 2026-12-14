@@ -9,7 +9,7 @@ state = { #Population Done
 		add_core_of = PRM
 		add_core_of = SOV
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 		}
 		victory_points = {
 			7375 25

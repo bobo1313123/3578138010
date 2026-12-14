@@ -11,9 +11,9 @@ state = {
 		add_core_of = NRB
 		add_core_of = MAL
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 			19234 = {
-				naval_base = 4
+				naval_base = 2
 			}
 		}
 	}

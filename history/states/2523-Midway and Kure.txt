@@ -10,9 +10,8 @@ state = {
 		add_core_of = HAW
 		add_claim_by = USA
 		buildings = {
-			infrastructure = 2
-			radar_station = 2
-			air_base = 2
+			infrastructure = 1
+			air_base = 1
 			20001 = {
 				naval_base = 1
 			}

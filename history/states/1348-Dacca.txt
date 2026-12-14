@@ -29,7 +29,7 @@ state = {
 		add_core_of = RAJ
 		buildings = {
 			industrial_complex = 1
-			infrastructure = 4
+			infrastructure = 2
 		}
 	}
 

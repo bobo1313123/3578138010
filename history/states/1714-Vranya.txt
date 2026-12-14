@@ -8,7 +8,7 @@ state = {
 		add_core_of = YUG
 		add_claim_by = BUL
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 		}
 		victory_points = {
 			9906 1

@@ -10,7 +10,7 @@ state = {
 		owner = FUJ
 		add_core_of = FUJ
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 			19553 = {
 				naval_base = 1
 			}

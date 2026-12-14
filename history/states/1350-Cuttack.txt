@@ -11,19 +11,19 @@ state = {
 		add_core_of = IND
 		add_core_of = RAJ
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 			dockyard = 1
 			10116 = {
-				naval_base = 2
+				naval_base = 1
 			}
 			10088 = {
-				bunker = 3
+				bunker = 2
 			}
 			18842 = {
-				bunker = 3
+				bunker = 2
 			}
 			16103 = {
-				bunker = 3
+				bunker = 2
 			}
 		}
 		add_extra_state_shared_building_slots = 2

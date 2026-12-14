@@ -10,7 +10,7 @@ state = { #Population Done
 		add_core_of = CRO
 		add_claim_by = YUG
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 		}
 		victory_points = {
 			3596 4

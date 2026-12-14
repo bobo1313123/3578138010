@@ -9,9 +9,9 @@ state = {
 		add_core_of = UPH
 		buildings = {
 			industrial_complex = 1
-			infrastructure = 2
+			infrastructure = 1
 			4101 = {
-				naval_base = 2
+				naval_base = 1
 			}
 		}
 		victory_points = {

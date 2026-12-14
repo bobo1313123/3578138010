@@ -8,8 +8,7 @@ state = {
 		add_core_of = INS
 		buildings = {
 			infrastructure = 1
-			air_base = 2
-			radar_station = 3
+			air_base = 1
 			19250 = {
 				naval_base = 1
 			}

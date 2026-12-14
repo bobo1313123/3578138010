@@ -75,4 +75,11 @@ ideas = {
 			}
 		}
 	}
+	hidden_ideas = {
+		#斯坦利·鲍德温
+		ENG_stanley_baldwin = {
+			modifier = {
+			}
+		}
+	}
 }

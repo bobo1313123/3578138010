@@ -17,11 +17,11 @@ state = {
 		add_claim_by = PRU
 		add_claim_by = BOL
 		buildings = {
-			infrastructure = 4
-			air_base = 2
+			infrastructure = 2
+			air_base = 1
 			dockyard = 1
 			1937 = {
-				naval_base = 2
+				naval_base = 1
 			}
 	industrial_complex = 1
 		}

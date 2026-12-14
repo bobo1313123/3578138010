@@ -6,6 +6,7 @@ set_research_slots = 4
 set_stability = 0.6
 set_war_support = 0.1
 add_command_power = 20
+set_country_flag = tfe_second_leader #副领导人
 
 
 # Starting tech
@@ -48,6 +49,7 @@ add_ideas = {
 	fallen_shizi
 	ENG_broken_insdutry
 	ENG_britain_seabase
+	ENG_stanley_baldwin #斯坦利·鲍德温
 }
 	
 

@@ -15,9 +15,9 @@ manpower = 271216
 		add_core_of = SYR
 		add_core_of = KUR
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 			1088 = {
-				naval_base = 2
+				naval_base = 1
 			}
 		}
 		add_claim_by = SYR

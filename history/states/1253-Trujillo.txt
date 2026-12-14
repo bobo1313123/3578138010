@@ -12,7 +12,7 @@ state = {
 		add_claim_by = BOL
 		add_claim_by = COL
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 		}
 		victory_points = {
 			5088 10

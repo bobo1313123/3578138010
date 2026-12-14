@@ -14,9 +14,9 @@ state = {
 			7394 10
 		}
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			7394 = {
-				naval_base = 2
+				naval_base = 1
 			}
 	industrial_complex = 1
 		}

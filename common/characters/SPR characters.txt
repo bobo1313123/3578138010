@@ -3,6 +3,7 @@ characters = {
 	#弗兰塞斯克·坎博
 	SPR_Francesc_Cambo = {
 		name = SPR_Francesc_Cambo
+		desc = SPR_Francesc_Cambo_desc
 		portraits = {
 			civilian = {
 				large = GFX_leader_SPR_Francesc_Cambo

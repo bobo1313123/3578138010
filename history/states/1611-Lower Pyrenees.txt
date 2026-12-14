@@ -10,9 +10,9 @@ state = {
 			743 1
 		}
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			743 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 		}
 	}

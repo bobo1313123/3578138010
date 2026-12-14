@@ -13,7 +13,7 @@ owner = POL
 			6460 3
 		}
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 		}
 	}
 

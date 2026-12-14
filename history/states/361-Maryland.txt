@@ -7,16 +7,23 @@ state = {
 		add_core_of = USA
 		buildings = {
 			dockyard = 1
-			infrastructure = 5
-			air_base = 6
+			infrastructure = 3
+			air_base = 3
 			6984 = {
-				naval_base = 2
+				naval_base = 1
 			}
 			11892 = {
+				bunker = 2
 				naval_base = 1
 			}
 	industrial_complex = 2
 	arms_factory = 1
+			6929 = {
+				bunker = 2
+			}
+			9786 = {
+				bunker = 2
+			}
 		}
 		victory_points = {
 			6929 3

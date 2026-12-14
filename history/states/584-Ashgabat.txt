@@ -11,7 +11,7 @@ state = {
 		add_core_of = TRS
 		add_core_of = TMS
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 		}
 		victory_points = {
 			4599 4

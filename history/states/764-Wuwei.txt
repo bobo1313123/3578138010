@@ -11,7 +11,7 @@ state = {
 		add_core_of = CHI
 		add_core_of = XSM
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 		}
 		victory_points = {
 			5100 3

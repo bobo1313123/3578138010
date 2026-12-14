@@ -12,8 +12,8 @@ state = {
 		add_core_of = MZB
 		add_core_of = ZAM
 		buildings = {
-			air_base = 2
-			infrastructure = 4
+			air_base = 1
+			infrastructure = 2
 		}
 		victory_points = {
 			13751 20

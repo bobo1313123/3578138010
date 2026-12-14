@@ -7,21 +7,20 @@ state = {
 		add_core_of = AST
 		add_core_of = PNG
 		buildings = {
-			infrastructure = 4
-			air_base = 4
-			radar_station = 4
+			infrastructure = 2
+			air_base = 2
 			7566 = {
 				naval_base = 1
-				coastal_bunker = 5
+				coastal_bunker = 3
 			}
 			12367 = {
-				coastal_bunker = 5
+				coastal_bunker = 3
 			}
 			4560 = {
-				coastal_bunker = 5
+				coastal_bunker = 3
 			}
 			10460 = {
-				coastal_bunker = 5
+				coastal_bunker = 3
 			}
 		}
 		victory_points = {

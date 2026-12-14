@@ -7,7 +7,7 @@ state = {
 		add_core_of = STC
 		add_core_of = BOL
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 		}
 	}
 

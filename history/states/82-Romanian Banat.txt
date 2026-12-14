@@ -12,7 +12,7 @@ state = { #Population Done
 		add_core_of = TRA
 		add_claim_by = ROM
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 	industrial_complex = 1
 		}
 		victory_points = {

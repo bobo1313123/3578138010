@@ -11,9 +11,21 @@ state = {
 		add_core_of = CSA
 		add_core_of = YUC
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 	industrial_complex = 1
 	arms_factory = 1
+			4567 = {
+				bunker = 2
+			}
+			4597 = {
+				bunker = 2
+			}
+			4625 = {
+				bunker = 2
+			}
+			7586 = {
+				bunker = 2
+			}
 		}
 		victory_points = {
 			4567 3

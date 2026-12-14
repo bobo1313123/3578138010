@@ -8,9 +8,9 @@ state = {
 
 	history = {
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 			4424 = {
-				naval_base = 2
+				naval_base = 1
 			}
 		}
 		owner = MAL

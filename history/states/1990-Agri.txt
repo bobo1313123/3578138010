@@ -13,7 +13,7 @@ state = {
 			18464 2
 		}
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 		}
 		add_claim_by = KUR
 	}

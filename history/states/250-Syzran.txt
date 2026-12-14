@@ -7,8 +7,8 @@ state = {
 		add_core_of = SAM
 		add_core_of = SOV
 		buildings = {
-			infrastructure = 4
-			air_base = 2
+			infrastructure = 2
+			air_base = 1
 		}
 		victory_points = {
 			392 10

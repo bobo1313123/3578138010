@@ -13,7 +13,6 @@ state = {
 		add_core_of = SUD
 		buildings = {
 			infrastructure = 1
-			radar_station = 2
 		}
 		victory_points = {
 			14125 5

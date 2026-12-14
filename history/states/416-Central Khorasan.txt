@@ -11,8 +11,7 @@ state = {
 		owner = PER
 		add_core_of = PER
 		buildings = {
-			infrastructure = 4
-			radar_station = 1
+			infrastructure = 2
 		}
 		victory_points = {
 			1957 3

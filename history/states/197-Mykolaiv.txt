@@ -6,9 +6,8 @@ state = {
 		owner = UKR
 		add_core_of = UKR
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			dockyard = 1
-			radar_station = 1
 	industrial_complex = 1
 		}
 		victory_points = {

@@ -10,7 +10,7 @@ state = {
 		add_core_of = PAR
 		add_claim_by = CMD
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 		}
 
 	}

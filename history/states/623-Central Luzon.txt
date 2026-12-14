@@ -16,11 +16,10 @@ state = { #Population Done
 		add_core_of = UPH
 		buildings = {
 			industrial_complex = 2
-			infrastructure = 3
-			air_base = 5
-			radar_station = 2
+			infrastructure = 2
+			air_base = 3
 			14708 = {
-				naval_base = 5
+				naval_base = 3
 			}
 			1415 = {
 				naval_base = 1

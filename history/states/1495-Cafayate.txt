@@ -13,8 +13,7 @@ state = { #Population Done
 		owner = ARG
 		add_core_of = ARG
 		buildings = {
-			infrastructure = 2
-			radar_station = 1
+			infrastructure = 1
 		}
 		victory_points = {
 			14899 1

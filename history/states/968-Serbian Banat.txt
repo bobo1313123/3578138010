@@ -8,9 +8,8 @@ state = {
 		add_core_of = TRA
 		add_claim_by = ROM
 		buildings = {
-			infrastructure = 4
-			air_base = 3
-			radar_station = 2
+			infrastructure = 2
+			air_base = 2
 		}
 		victory_points = {
 			614 5

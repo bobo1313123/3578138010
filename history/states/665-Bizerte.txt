@@ -6,9 +6,9 @@ state = {
 		owner = TUN
 		add_core_of = TUN
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			9994 = {
-				naval_base = 8
+				naval_base = 4
 			}
 		}
 		victory_points = {

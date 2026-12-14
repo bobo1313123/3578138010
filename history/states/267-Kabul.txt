@@ -12,8 +12,8 @@ manpower = 314246
 		owner = AFG
 		add_core_of = AFG
 		buildings = {
-			infrastructure = 5
-			air_base = 3
+			infrastructure = 3
+			air_base = 2
 	industrial_complex = 1
 	arms_factory = 1
 		}

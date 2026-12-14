@@ -12,7 +12,7 @@ state = {
 		owner = IRQ
 		add_core_of = IRQ
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 		}
 		victory_points = {
 			15751 5

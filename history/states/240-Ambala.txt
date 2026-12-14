@@ -5,7 +5,7 @@ state = {
 		owner = CIP
 		add_core_of = CIP
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 		}
 		victory_points = {
 			2032 5

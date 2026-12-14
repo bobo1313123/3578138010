@@ -8,9 +8,9 @@ manpower = 68390
 		add_core_of = SYR
 		add_core_of = SNS
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 			16268 = {
-				bunker = 4
+				bunker = 2
 			}
 		}
 		victory_points = {

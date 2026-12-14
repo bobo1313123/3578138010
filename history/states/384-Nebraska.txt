@@ -7,7 +7,19 @@ state = {
 		add_core_of = USA
 		add_core_of = CSA
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
+			3708 = {
+				bunker = 2
+			}
+			4830 = {
+				bunker = 2
+			}
+			10606 = {
+				bunker = 2
+			}
+			10676 = {
+				bunker = 2
+			}
 		}
 		victory_points = {
 			4749 1

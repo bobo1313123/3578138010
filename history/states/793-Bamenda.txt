@@ -11,11 +11,11 @@ state = {
 		add_core_of = FWA
 		add_core_of = CMR
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 			air_base = 1
 			anti_air_building = 1
 			15441 = {
-				naval_base = 2
+				naval_base = 1
 			}
 		}
 		victory_points = {

@@ -9,7 +9,7 @@ state = {
 		add_core_of = SOV
 		add_claim_by = MAN
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 		}
 		victory_points = {
 			7763 10

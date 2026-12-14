@@ -12,9 +12,8 @@ state = {
 		add_claim_by = NMX
 		buildings = {
 			industrial_complex = 1
-			infrastructure = 5
-			radar_station = 1
-			air_base = 4
+			infrastructure = 3
+			air_base = 2
 		}
 		victory_points = {
 			1658 1

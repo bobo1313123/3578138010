@@ -8,9 +8,9 @@ state = {
 		add_core_of = GAD
 		add_core_of = GXI
 		buildings = {
-			infrastructure = 5
+			infrastructure = 3
 			11981 = {
-				naval_base = 2
+				naval_base = 1
 			}
 		}
 		victory_points = {

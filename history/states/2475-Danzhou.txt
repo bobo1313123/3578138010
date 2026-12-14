@@ -15,7 +15,7 @@ state = {
 			1038 4
 		}
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 		}
 			add_claim_by = CHI
 }

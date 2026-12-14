@@ -12,6 +12,7 @@ characters={
 	#亚尔马·沙赫特
 	GER_Hjalmar_Schacht = {
 		name = GER_Hjalmar_Schacht
+		desc = GER_Hjalmar_Schacht_desc
 		portraits = {
 			civilian = {
 				large = GFX_leader_GER_Hjalmar_Schacht

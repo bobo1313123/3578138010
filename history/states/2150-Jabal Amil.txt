@@ -7,7 +7,7 @@ state = {
 		add_core_of = LEB
 		add_core_of = SYR
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			11919 = {
 				naval_base = 1
 			}

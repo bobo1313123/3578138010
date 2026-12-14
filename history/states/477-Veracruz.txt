@@ -11,14 +11,14 @@ state = {
 		owner = MEX
 		add_core_of = MEX
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			dockyard = 1
 			air_base = 1
 			14496 = {
-				naval_base = 3
+				naval_base = 2
 			}
 			10889 = {
-				naval_base = 2
+				naval_base = 1
 			}
 		}
 		victory_points = {

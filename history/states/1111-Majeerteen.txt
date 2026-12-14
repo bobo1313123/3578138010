@@ -8,7 +8,6 @@ state = {
 		add_core_of = SOM
 		buildings = {
 			infrastructure = 1
-			radar_station = 1
 		}
 		victory_points = {
 			1966 5

@@ -16,7 +16,7 @@ state = {
 			10509 1
 		}
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			synthetic_refinery = 1
 		}
 	}

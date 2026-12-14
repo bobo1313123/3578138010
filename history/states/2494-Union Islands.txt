@@ -10,8 +10,7 @@ manpower = 1200
 		add_core_of = SAM
 		add_claim_by = USA
 		buildings = {
-			infrastructure = 2
-			radar_station = 1
+			infrastructure = 1
 			13050 = {
 				naval_base = 1
 			}

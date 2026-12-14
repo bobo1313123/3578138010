@@ -12,9 +12,9 @@ state = {
 		add_claim_by = BOL
 		add_claim_by = COL
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			1944 = {
-				naval_base = 5
+				naval_base = 3
 			}
 	industrial_complex = 1
 		}

@@ -10,11 +10,10 @@ manpower = 32000
 		add_core_of = SAM
 		add_claim_by = ENG
 		buildings = {
-			infrastructure = 2
-			radar_station = 2
+			infrastructure = 1
 			air_base = 1
 			19981 = {
-				naval_base = 2
+				naval_base = 1
 			}
 		}
 		victory_points = {

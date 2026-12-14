@@ -9,12 +9,11 @@ state = {
 		owner = PER
 		add_core_of = PER
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			dockyard = 2
-			air_base = 4
-			radar_station = 1
+			air_base = 2
 			18702 = {
-				naval_base = 4
+				naval_base = 2
 			}
 	industrial_complex = 1
 	arms_factory = 1

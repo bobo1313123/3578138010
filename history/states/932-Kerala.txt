@@ -28,11 +28,11 @@ state = {
 			10190 7
 		}
 		buildings = {
-			infrastructure = 5
+			infrastructure = 3
 			1238 = {
-				naval_base = 4
+				naval_base = 2
 			}
-			air_base = 2
+			air_base = 1
 		}
 	}
 	manpower = 11880823

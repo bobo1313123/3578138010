@@ -11,7 +11,7 @@ state = {
 		add_core_of = SOV
 		add_core_of = NEN
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 			12530 = {
 				naval_base = 1
 			}

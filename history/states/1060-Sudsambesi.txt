@@ -12,7 +12,7 @@ state = {
 		add_core_of = MZB
 		add_core_of = TZN
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 			13710 = {
 				naval_base = 1
 			}

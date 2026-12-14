@@ -11,7 +11,7 @@ manpower = 1117755
 		add_core_of = TNS
 		add_core_of = UKR
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 		}
 		victory_points = {
 			741 6

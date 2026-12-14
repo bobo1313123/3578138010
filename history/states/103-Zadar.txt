@@ -8,10 +8,10 @@ state = {
 		add_claim_by = ITA
 		add_claim_by = CRO
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			air_base = 1
 			14660 = {
-				naval_base = 5
+				naval_base = 3
 			}
 			14661 = {
 				naval_base = 1

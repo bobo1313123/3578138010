@@ -14,10 +14,10 @@ state = {
 			7960 3
 		}
 		buildings = {
-			infrastructure = 2
-			air_base = 2
+			infrastructure = 1
+			air_base = 1
 			7960 = {
-				naval_base = 4
+				naval_base = 2
 			}
 		}
 		add_extra_state_shared_building_slots = 2

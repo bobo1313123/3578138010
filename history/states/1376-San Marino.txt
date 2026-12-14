@@ -14,8 +14,7 @@ state = {
 			14475 1
 		}
 		buildings = {
-			infrastructure = 4
-			radar_station = 1
+			infrastructure = 2
 		}
 	}
 	manpower = 12594

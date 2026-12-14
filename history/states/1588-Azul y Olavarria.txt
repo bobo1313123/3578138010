@@ -8,7 +8,7 @@ history = {
 		owner = ARG
 		add_core_of = ARG
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 		}
 		victory_points = {
 			1555 1

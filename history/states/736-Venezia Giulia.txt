@@ -14,12 +14,11 @@ state = {
 			6626 6
 		}
 		buildings = {
-			infrastructure = 4
-			radar_station = 2
-			air_base = 2
+			infrastructure = 2
+			air_base = 1
 			599 = { bunker = 5 }
 			3772 = {
-				naval_base = 5
+				naval_base = 3
 			}
 	arms_factory = 1
 		}

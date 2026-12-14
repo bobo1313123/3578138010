@@ -11,8 +11,8 @@ state = {
 		add_core_of = IRK
 		add_core_of = SOV
 		buildings = {
-			infrastructure = 4
-			air_base = 3
+			infrastructure = 2
+			air_base = 2
 	industrial_complex = 1
 		}
 		victory_points = {

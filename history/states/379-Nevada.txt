@@ -13,10 +13,8 @@ state = {
 		add_core_of = NEV
 		add_claim_by = SCF
 		buildings = {
-			infrastructure = 3
-			nuclear_reactor = 1
-			radar_station = 3
-			air_base = 7
+			infrastructure = 2
+			air_base = 4
 	industrial_complex = 1
 		}
 		victory_points = {

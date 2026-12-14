@@ -20,7 +20,7 @@ manpower = 210914
 			16234 3
 		}
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 		}
 	}
 

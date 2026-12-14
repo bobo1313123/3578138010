@@ -14,7 +14,7 @@ manpower = 160000
 			13014 5
 		}
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 			air_base = 1
 			13014 = {
 				naval_base = 1

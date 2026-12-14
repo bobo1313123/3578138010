@@ -31,21 +31,20 @@ state = {
 			14682 8
 		}
 		buildings = {
-			infrastructure = 5
-			radar_station = 1
-			air_base = 10
+			infrastructure = 3
+			air_base = 5
 			dockyard = 1
 			10074 = {
-				naval_base = 2
+				naval_base = 1
 			}
 			7059 = {
-				naval_base = 5
+				naval_base = 3
 			}
 			4159 = {
-				naval_base = 8
+				naval_base = 4
 			}
 			4014 = {
-				naval_base = 3
+				naval_base = 2
 			}
 	industrial_complex = 2
 	arms_factory = 1

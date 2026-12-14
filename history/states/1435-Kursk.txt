@@ -19,7 +19,7 @@ state = {
 			3580 10
 		}
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			air_base = 1
 	industrial_complex = 3
 	arms_factory = 2

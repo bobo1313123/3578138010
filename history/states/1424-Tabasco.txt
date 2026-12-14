@@ -13,8 +13,8 @@ state = {
 			2021 5
 		}
 		buildings = {
-			infrastructure = 3
-			air_base = 2
+			infrastructure = 2
+			air_base = 1
 		}
 	}
 

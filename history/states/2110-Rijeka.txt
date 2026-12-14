@@ -8,7 +8,7 @@ state = {
 		add_core_of = SLV
 		add_claim_by = ITA
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			14649 = {
 				naval_base = 1
 			}

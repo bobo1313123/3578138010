@@ -10,7 +10,7 @@ state = {
 		owner = JSU
 		add_core_of = JSU
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 		}
 		victory_points = {
 			7142 4

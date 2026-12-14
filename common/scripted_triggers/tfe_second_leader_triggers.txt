@@ -5,5 +5,6 @@ has_second_leader = { #副领导人显示检测
 		has_idea = GER_wilhelm_ii
 		has_idea = POR_antonio_de_oliveira_salazar
 		has_idea = SPR_Alfonso_XIII
+		has_idea = ENG_stanley_baldwin
 	}
 }

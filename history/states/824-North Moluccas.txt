@@ -5,10 +5,10 @@ state = { #Population + VPs Done
 		owner = INS
 		add_core_of = INS
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 			air_base = 1
 			7413 = {
-				naval_base = 4
+				naval_base = 2
 			}
 		}
 		victory_points = {

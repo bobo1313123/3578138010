@@ -10,7 +10,7 @@ state = { #Population Done
 		add_core_of = ARG
 		buildings = {
 			dockyard = 1
-			infrastructure = 5
+			infrastructure = 3
 	industrial_complex = 6
 	arms_factory = 3
 		}

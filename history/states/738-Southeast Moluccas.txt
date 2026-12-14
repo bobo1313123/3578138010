@@ -10,10 +10,9 @@ state = {
 		owner = INS
 		add_core_of = INS
 		buildings = {
-			infrastructure = 2
-			radar_station = 1
+			infrastructure = 1
 			19231 = {
-				naval_base = 3
+				naval_base = 2
 			}
 			air_base = 1
 		}

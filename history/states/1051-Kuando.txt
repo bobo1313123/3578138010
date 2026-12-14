@@ -7,8 +7,7 @@ state = {
 		add_core_of = MZB
 		add_core_of = ANG
 		buildings = {
-			infrastructure = 2
-			radar_station = 1
+			infrastructure = 1
 		}
 		victory_points = {
 			13782 1

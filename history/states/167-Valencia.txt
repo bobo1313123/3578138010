@@ -22,15 +22,15 @@ state = {
 			9889 5
 		}
 		buildings = {
-			infrastructure = 5
+			infrastructure = 3
 			dockyard = 1
 			infrastructure = 5
-			air_base = 3
+			air_base = 2
 			6906 = {
-				naval_base = 5
+				naval_base = 3
 			}
 			4098 = {
-				naval_base = 2
+				naval_base = 1
 			}
 	industrial_complex = 3
 		}

@@ -6,14 +6,13 @@ state = {
 		add_core_of = EGY
 
 		buildings = {
-			infrastructure = 4
-			air_base = 2
-			radar_station = 1
+			infrastructure = 2
+			air_base = 1
 			12049 = {
-				naval_base = 10
+				naval_base = 5
 			}
 			4073 = {
-				naval_base = 5
+				naval_base = 3
 			}
 	industrial_complex = 1
 		}

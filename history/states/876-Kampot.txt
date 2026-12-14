@@ -11,10 +11,9 @@ state = {
 		add_core_of = VIN
 		add_core_of = CAM
 		buildings = {
-			infrastructure = 2
-			radar_station = 1
+			infrastructure = 1
 			7432 = {
-				naval_base = 2
+				naval_base = 1
 			}
 		}
 		victory_points = {

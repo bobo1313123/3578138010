@@ -13,10 +13,10 @@ manpower = 786158
 			11670 20
 		}
 		buildings = {
-			infrastructure = 4
-			air_base = 6
+			infrastructure = 2
+			air_base = 3
 			11670 = {
-				naval_base = 3
+				naval_base = 2
 				coastal_bunker = 1
 			}
 	industrial_complex = 1

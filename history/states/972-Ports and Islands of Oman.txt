@@ -13,12 +13,11 @@ owner = PER
 			7982 3
 		}
 		buildings = {
-			infrastructure = 3
-			air_base = 2
-			radar_station = 3
+			infrastructure = 2
+			air_base = 1
 			dockyard = 1
 			7982 = {
-				naval_base = 4
+				naval_base = 2
 			}
 		}
 	}

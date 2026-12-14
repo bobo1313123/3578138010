@@ -675,4 +675,15 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/HYD/fortress_without_coast_desc.png"
 		legacy_lazy_load = no
 	}
+	#西意大利（意大利红军）民族精神
+	#委员会民主的危难
+	spriteType = {
+		name = "GFX_idea_Peril_of_Committee_Democracy"
+		texturefile = "gfx/interface/ideas/ITA/Peril_of_Committee_Democracy.png"
+	}
+	#混乱的民兵
+	spriteType = {
+		name = "GFX_idea_Disorganized_militia"
+		texturefile = "gfx/interface/ideas/ITA/Disorganized_militia.png"
+	}
 }

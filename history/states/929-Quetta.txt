@@ -13,7 +13,7 @@ state = {
 		add_core_of = BLC
 		add_claim_by = AFG
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 		}
 		victory_points = {
 			5105 1

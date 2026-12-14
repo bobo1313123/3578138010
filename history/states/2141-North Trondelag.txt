@@ -4,24 +4,24 @@ state = {
 
 	history = {
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			6041 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			18392 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			107 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			18416 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			9132 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			6038 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 		}
 		victory_points = {

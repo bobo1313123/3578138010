@@ -18,7 +18,7 @@ state = { #Population Done
 		}
 
 		buildings = {
-			infrastructure = 5
+			infrastructure = 3
 		}
 	}
 

@@ -57,6 +57,10 @@ leader_traits = {
 		random = no
 		stability_factor = 0.15
 	}
+	sailor_king = { #水手国王
+		random = no
+		stability_factor = 0.05
+	}
 
 	warrior_code = {
 		random = no

@@ -6,11 +6,11 @@ state = {
 		owner = ARG
 		add_core_of = ARG
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			air_base = 1
 			dockyard = 2
 			15257 = {
-				naval_base = 3
+				naval_base = 2
 				bunker = 1
 				coastal_bunker = 1
 			}

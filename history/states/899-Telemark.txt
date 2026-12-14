@@ -9,9 +9,9 @@ state = {
 		owner = NOR
 		add_core_of = NOR
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			6151 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 		}
 	}

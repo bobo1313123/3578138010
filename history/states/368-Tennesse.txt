@@ -37,8 +37,29 @@ state = {
 			12670 3
 		}
 		buildings = {
-			infrastructure = 5
+			infrastructure = 3
 	industrial_complex = 2
+			913 = {
+				bunker = 2
+			}
+			1987 = {
+				bunker = 2
+			}
+			7615 = {
+				bunker = 2
+			}
+			8083 = {
+				bunker = 2
+			}
+			10657 = {
+				bunker = 2
+			}
+			12501 = {
+				bunker = 2
+			}
+			12670 = {
+				bunker = 2
+			}
 		}
 	}
 

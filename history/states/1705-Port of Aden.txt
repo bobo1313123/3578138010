@@ -8,8 +8,8 @@ state = {
 		add_core_of = YEM
 		buildings = {
 			15582 = {
-				naval_base = 3
-				coastal_bunker = 4
+				naval_base = 2
+				coastal_bunker = 2
 			}
 		}
 	}

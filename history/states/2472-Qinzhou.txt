@@ -7,7 +7,7 @@ state = {
 		add_core_of = GUX
 		add_core_of = GAD
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 			1018 = {
 				naval_base = 1
 			}

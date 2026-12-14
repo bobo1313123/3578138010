@@ -14,7 +14,7 @@ state = { #Population Done
 		add_core_of = ARG
 		add_claim_by = AMD
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 		}
 		victory_points = {
 			12978 5

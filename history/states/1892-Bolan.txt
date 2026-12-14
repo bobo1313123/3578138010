@@ -10,7 +10,7 @@ state = {
 		add_core_of = PAK
 		add_core_of = KHL
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 		}
 		victory_points = {
 			13483 1

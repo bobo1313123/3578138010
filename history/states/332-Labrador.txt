@@ -6,11 +6,10 @@ state = {
 		owner = NFL
 		add_core_of = NFL
 		buildings = {
-			infrastructure = 2
-			radar_station = 3
-			air_base = 3
+			infrastructure = 1
+			air_base = 2
 			12503 = {
-				naval_base = 2
+				naval_base = 1
 			}
 		}
 		victory_points = {

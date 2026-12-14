@@ -13,12 +13,11 @@ state = {
 		add_core_of = GAD
 
 		buildings = {
-			infrastructure = 5
-			radar_station = 4
-			air_base = 4
+			infrastructure = 3
+			air_base = 2
 			dockyard = 1
 			1047 = {
-				naval_base = 8
+				naval_base = 4
 				coastal_bunker = 1
 				bunker = 1
 			}

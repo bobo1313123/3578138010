@@ -12,8 +12,7 @@ state = {
 		add_claim_by = ITA
 		add_claim_by = LBV
 		buildings = {
-			radar_station = 1
-			infrastructure = 4
+			infrastructure = 2
 			6675 = { bunker = 4 }
 			9630 = { bunker = 4 }
 			11615 = { bunker = 4 }

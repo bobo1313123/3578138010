@@ -20,19 +20,18 @@ state = {
 			18079 4
 		}
 		buildings = {
-			infrastructure = 4
-			radar_station = 1
+			infrastructure = 2
 			7081 = {
 				naval_base = 1
 			}
 			1141 = {
-				bunker = 3
+				bunker = 2
 			}
 			1058 = {
-				bunker = 3
+				bunker = 2
 			}
 			1160 = {
-				bunker = 3
+				bunker = 2
 			}
 		}
 	}

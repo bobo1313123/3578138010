@@ -11,7 +11,7 @@ state = {
 		add_core_of = GNG
 		add_core_of = GAD
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			industrial_complex = 1
 		}
 		victory_points = {

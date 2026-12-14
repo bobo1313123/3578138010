@@ -4,39 +4,39 @@ state = {
 
 	history = {
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 			18414 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			3090 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			199 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			18404 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			3188 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			6216 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			9047 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			3114 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			18403 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			18399 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			3180 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 		}
 		owner = NOR

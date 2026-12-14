@@ -10,8 +10,7 @@ state = { #Population + VPs Done
 		add_core_of = BOG
 		buildings = {
 			infrastructure = 1
-			air_base = 2
-			radar_station = 3
+			air_base = 1
 			13005 = {
 				naval_base = 1
 			}

@@ -11,7 +11,7 @@ state = {
 		owner = GRE
 		add_core_of = GRE
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 		}
 		victory_points = {
 			16264 1

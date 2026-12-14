@@ -12,12 +12,11 @@ state = {
 		buildings = {
 			industrial_complex = 1
 
-			infrastructure = 5
-			radar_station = 1
+			infrastructure = 3
 			dockyard = 2
-			air_base = 3
+			air_base = 2
 			7798 = {
-				naval_base = 4
+				naval_base = 2
 				coastal_bunker = 1
 			}
 		}

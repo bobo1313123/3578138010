@@ -10,8 +10,7 @@ manpower = 181991
 		owner = SWI
 		add_core_of = SWI
 		buildings = {
-			infrastructure = 4
-			radar_station = 1
+			infrastructure = 2
 	industrial_complex = 1
 		}
 		victory_points = {

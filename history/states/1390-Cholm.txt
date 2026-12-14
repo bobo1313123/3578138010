@@ -8,7 +8,7 @@ state = {
 		add_core_of = POL
 		add_claim_by = UKR
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 		}
 		victory_points = {
 			19170 2

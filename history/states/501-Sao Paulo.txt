@@ -12,9 +12,9 @@ state = {
 		add_core_of = BRA
 		buildings = {
 			dockyard = 1
-			infrastructure = 5
+			infrastructure = 3
 			5112 = {
-				naval_base = 4
+				naval_base = 2
 			}
 	industrial_complex = 10
 	arms_factory = 4

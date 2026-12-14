@@ -7,7 +7,7 @@ state = {
 		add_core_of = THA
 		add_core_of = SIA
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 		}
 		victory_points = {
 			10425 1

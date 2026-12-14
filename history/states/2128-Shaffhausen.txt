@@ -13,10 +13,10 @@ state = {
 		add_core_of = WUR
 		add_claim_by = SWI
 		buildings = {
-			infrastructure = 5
+			infrastructure = 3
 			anti_air_building = 1
 			15831 = {
-				bunker = 5
+				bunker = 3
 			}
 		}
 		victory_points = {

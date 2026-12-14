@@ -9,9 +9,9 @@ state = {
 	add_core_of = SPR
 		add_claim_by = ENG
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			2134 = {
-				naval_base = 2
+				naval_base = 1
 			}
 		}
 		victory_points = {

@@ -16,10 +16,10 @@ state = { #Population Done
 		buildings = {
 			industrial_complex = 3
 			arms_factory = 1
-			infrastructure = 5
-			air_base = 3
+			infrastructure = 3
+			air_base = 2
 			14711 = {
-				naval_base = 7
+				naval_base = 4
 			}
 		}
 

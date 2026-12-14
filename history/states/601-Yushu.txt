@@ -6,7 +6,7 @@ state = {
 		add_core_of = TIB
 		add_core_of = XSM
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 		}
 		victory_points = {
 			19650 1

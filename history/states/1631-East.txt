@@ -10,7 +10,7 @@ state = {
 		add_core_of = URG
 		add_claim_by = BRB
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 		}
 		victory_points = {
 			1654 3

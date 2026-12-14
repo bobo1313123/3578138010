@@ -10,7 +10,7 @@ state = {
 		add_core_of = MAL
 		add_claim_by = MLY
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 		}
 		victory_points = {
 			1291 5

@@ -8,7 +8,7 @@ state = {
 		add_claim_by = UKR
 		add_claim_by = NRO
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 		}
 		victory_points = {
 			9454 1

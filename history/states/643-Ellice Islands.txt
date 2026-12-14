@@ -10,8 +10,7 @@ state = {
 		add_core_of = FIJ
 		buildings = {
 			infrastructure = 1
-			air_base = 2
-			radar_station = 3
+			air_base = 1
 			13056 = {
 				naval_base = 1
 			}

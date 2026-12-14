@@ -12,7 +12,7 @@ state = {
 			14683 1
 		}
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			dockyard = 2
 		}
 	}

@@ -6,8 +6,7 @@ state = {
 		owner = CHL
 		add_core_of = CHL
 		buildings = {
-			infrastructure = 2
-			radar_station = 1
+			infrastructure = 1
 			industrial_complex = 1
 		}
 		victory_points = {

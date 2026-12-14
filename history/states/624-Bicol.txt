@@ -11,7 +11,7 @@ state = { #Population Done
 		add_core_of = PHI
 		add_core_of = SPH
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 			14717 = {
 				naval_base = 1
 			}

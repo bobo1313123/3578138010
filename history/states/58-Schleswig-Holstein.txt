@@ -19,20 +19,20 @@ state = {
 			18132 7
 		}
 		buildings = {
-			infrastructure = 5
+			infrastructure = 3
 			dockyard = 3
-			air_base = 5
+			air_base = 3
 			6389 = {
-				naval_base = 8
+				naval_base = 4
 			}
 			3368 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			3231 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			11366 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 		}
 	}

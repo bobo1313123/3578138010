@@ -12,7 +12,7 @@ state = {
 		add_core_of = PER
 		add_core_of = TRS
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 		}
 	}
 manpower = 4437

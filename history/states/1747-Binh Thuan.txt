@@ -10,7 +10,7 @@ state = {
 		add_core_of = VIN
 		add_core_of = VIC
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 		}
 		victory_points = {
 			19101 1

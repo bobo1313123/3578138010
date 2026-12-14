@@ -14,9 +14,8 @@ state = { #Population Done
 	add_core_of = SPR
 		add_claim_by = ENG
 		buildings = {
-			infrastructure = 3
-			air_base = 4
-			radar_station = 4
+			infrastructure = 2
+			air_base = 2
 			11350 = {
 				naval_base = 1
 			}

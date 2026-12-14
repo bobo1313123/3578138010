@@ -14,8 +14,7 @@ state = {
 			19513 7
 		}
 		buildings = {
-			infrastructure = 2
-			radar_station = 2
+			infrastructure = 1
 		}
 	}
 

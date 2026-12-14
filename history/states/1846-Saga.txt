@@ -9,8 +9,7 @@ state = {
 		owner = JAP
 		add_core_of = JAP
 		buildings = {
-			infrastructure = 5
-			radar_station = 1
+			infrastructure = 3
 		}
 		victory_points = {
 			15861 10

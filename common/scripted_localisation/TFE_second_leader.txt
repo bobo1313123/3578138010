@@ -60,5 +60,11 @@ defined_text = {
         }
         localization_key = "SPR_Alfonso_XIII_sl_desc"
     }
+    text = {
+        trigger = { #斯坦利·鲍德温
+            has_idea = ENG_stanley_baldwin
+        }
+        localization_key = "ENG_stanley_baldwin_sl_desc"
+    }
 
 }

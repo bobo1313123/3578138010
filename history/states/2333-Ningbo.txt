@@ -7,9 +7,9 @@ state = {
 		add_core_of = ZJG
 		add_core_of = SHH
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			9974 = {
-				naval_base = 2
+				naval_base = 1
 			}
 			industrial_complex = 1
 		}

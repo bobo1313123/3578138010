@@ -12,19 +12,18 @@ state = {
 		add_core_of = IND
 		add_core_of = RAJ
 		buildings = {
-			infrastructure = 2
-			radar_station = 1
+			infrastructure = 1
 			4513 = {
-				bunker = 3
+				bunker = 2
 			}
 			16111 = {
-				bunker = 3
+				bunker = 2
 			}
 			16102 = {
-				bunker = 3
+				bunker = 2
 			}
 			18955 = {
-				bunker = 3
+				bunker = 2
 			}
 		}
 		victory_points = {

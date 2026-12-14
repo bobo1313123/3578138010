@@ -8,23 +8,23 @@ state = {
 
 	history = {
 		buildings = {
-			infrastructure = 5
-			air_base = 6
+			infrastructure = 3
+			air_base = 3
 			53 = {
-				coastal_bunker = 2
-				naval_base = 6
+				coastal_bunker = 1
+				naval_base = 3
 			}
 			3192 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			18402 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			137 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			6176 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 	industrial_complex = 1
 		}

@@ -32,7 +32,7 @@ state = {
 		add_core_of = IND
 		add_core_of = HYD
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 		}
 	}
 

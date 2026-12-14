@@ -16,17 +16,17 @@ state = {
 			6235 9
 		}
 		buildings = {
-			infrastructure = 5
+			infrastructure = 3
 			6235 = {
-				naval_base = 6
+				naval_base = 3
 			}
 			316 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
 			394 = {
-				coastal_bunker = 2
+				coastal_bunker = 1
 			}
-			air_base = 3
+			air_base = 2
 			dockyard = 1
 	industrial_complex = 1
 		}

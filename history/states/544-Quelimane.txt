@@ -7,12 +7,11 @@ state = {
 		add_core_of = GRO
 		add_core_of = MZB
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			anti_air_building = 1
-			radar_station = 2
-			air_base = 3
+			air_base = 2
 			13729 = {
-				naval_base = 4
+				naval_base = 2
 			}
 		}
 		victory_points = {

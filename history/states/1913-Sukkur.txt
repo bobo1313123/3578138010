@@ -16,7 +16,7 @@ state = {
 			16019 15
 		}
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 		}
 	}
 

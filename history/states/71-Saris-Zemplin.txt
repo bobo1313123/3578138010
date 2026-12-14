@@ -11,7 +11,7 @@ state = { #Population Done
 		add_core_of = SLO
 		add_claim_by = POL
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 			air_base = 1
 		}
 		victory_points = {

@@ -10,12 +10,12 @@ manpower = 96511
 		add_core_of = SWI
 		add_claim_by = GER
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 			18126 = {
-				bunker = 4
+				bunker = 2
 			}
 			3660 = {
-				bunker = 4
+				bunker = 2
 			}
 		}
 		victory_points = {

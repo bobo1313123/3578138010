@@ -9,12 +9,11 @@ state = { #Population Done
 	owner = USA
 	add_core_of = USA
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			dockyard = 1
-			air_base = 4
-			radar_station = 5
+			air_base = 2
 			1440 = {
-				naval_base = 3
+				naval_base = 2
 			}
 		}
 		add_extra_state_shared_building_slots = 2

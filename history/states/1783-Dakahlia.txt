@@ -9,7 +9,7 @@ manpower = 1224067
 		owner = EGY
 		add_core_of = EGY
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 		}
 		victory_points = {
 			15768 10

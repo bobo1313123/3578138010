@@ -21,7 +21,7 @@ state = { #Population Done
 			15382 2
 		}
 		buildings = {
-			infrastructure = 2
+			infrastructure = 1
 		}
 	}
 	state_category = rural

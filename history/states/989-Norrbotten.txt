@@ -24,15 +24,14 @@ state = {
 		add_core_of = SWE
 		add_core_of = SMI
 		buildings = {
-			infrastructure = 4
-			radar_station = 1
+			infrastructure = 2
 			anti_air_building = 3
-			air_base = 2
+			air_base = 1
 			6165 = {
-				naval_base = 2
+				naval_base = 1
 			}
 			9186 = {
-				bunker = 2
+				bunker = 1
 			}
 		}
 	}

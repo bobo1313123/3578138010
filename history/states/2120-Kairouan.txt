@@ -11,7 +11,7 @@ state = {
 		add_core_of = TUN
 		add_core_of = FRA
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 		}
 		victory_points = {
 			1037 1

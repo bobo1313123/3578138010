@@ -21,7 +21,7 @@ state = {
 			18172 4
 		}
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 		}
 	}
 

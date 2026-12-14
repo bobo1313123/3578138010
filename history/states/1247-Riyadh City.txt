@@ -9,9 +9,8 @@ manpower = 124855
 		owner = SAU
 		add_core_of = SAU
 		buildings = {
-			infrastructure = 4
-			air_base = 2
-			radar_station = 1
+			infrastructure = 2
+			air_base = 1
 			synthetic_refinery = 1
 		}
 		victory_points = {

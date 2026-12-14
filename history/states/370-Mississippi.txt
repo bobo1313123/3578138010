@@ -8,10 +8,10 @@ state = {
 		add_core_of = CSA
 		add_core_of = YUC
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 			air_base = 1
 			7668 = {
-				naval_base = 4
+				naval_base = 2
 			}
 	industrial_complex = 2
 		}

@@ -10,12 +10,11 @@ state = {
 		add_core_of = FAR
 		add_core_of = DEN
 		buildings = {
-			infrastructure = 3
-			radar_station = 4
-			air_base = 3
+			infrastructure = 2
+			air_base = 2
 			13003 = {
-				naval_base = 2
-				coastal_bunker = 2
+				naval_base = 1
+				coastal_bunker = 1
 				bunker = 1
 			}
 		}

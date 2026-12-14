@@ -13,7 +13,6 @@ state = {
 		buildings = {
 			infrastructure = 1
 			air_base = 1
-			radar_station = 1
 		}
 		victory_points = {
 			14332 1

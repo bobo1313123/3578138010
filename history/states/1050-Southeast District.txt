@@ -12,10 +12,10 @@ state = {
 		add_core_of = ZAM
 		add_core_of = BAR
 		buildings = {
-			infrastructure = 3
-			air_base = 2
+			infrastructure = 2
+			air_base = 1
 			10525 = {
-				bunker = 3
+				bunker = 2
 			}
 		}
 		victory_points = {

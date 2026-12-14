@@ -10,7 +10,7 @@ state = {
 		add_core_of = AZH
 		add_core_of = RAJ
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 		}
 		victory_points = {
 			1444 3

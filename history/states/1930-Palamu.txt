@@ -13,12 +13,12 @@ state = {
 			10471 2
 		}
 		buildings = {
-			infrastructure = 3
+			infrastructure = 2
 			18834 = {
-				bunker = 3
+				bunker = 2
 			}
 			10471 = {
-				bunker = 3
+				bunker = 2
 			}
 		}
 	}

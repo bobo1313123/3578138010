@@ -12,10 +12,9 @@ state = {
 		add_core_of = SLG
 		add_core_of = ALG
 		buildings = {
-			infrastructure = 4
-			radar_station = 1
+			infrastructure = 2
 			18074 = {
-				bunker = 3
+				bunker = 2
 			}
 		}
 		victory_points = {

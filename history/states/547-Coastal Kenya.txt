@@ -7,10 +7,9 @@ state = {
 		add_core_of = IEA
 		add_core_of = KEN
 		buildings = {
-			infrastructure = 4
-			radar_station = 1
+			infrastructure = 2
 			5210 = {
-				naval_base = 2
+				naval_base = 1
 			}
 		}
 		victory_points = {

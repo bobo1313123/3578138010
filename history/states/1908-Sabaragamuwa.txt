@@ -20,7 +20,7 @@ state = {
 			16149 2
 		}
 		buildings = {
-			infrastructure = 4
+			infrastructure = 2
 		}
 	}
 	manpower = 1124543

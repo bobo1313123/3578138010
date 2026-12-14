@@ -6,11 +6,31 @@ state = {
 		add_core_of = USA
 		add_core_of = CSA
 		buildings = {
-			radar_station = 2
 			air_base = 1
-			infrastructure = 4
+			infrastructure = 2
 	industrial_complex = 2
 	arms_factory = 1
+			1753 = {
+				bunker = 2
+			}
+			4757 = {
+				bunker = 2
+			}
+			4871 = {
+				bunker = 2
+			}
+			7834 = {
+				bunker = 2
+			}
+			9802 = {
+				bunker = 2
+			}
+			10532 = {
+				bunker = 2
+			}
+			12513 = {
+				bunker = 2
+			}
 		}
 		victory_points = {
 			1352 2

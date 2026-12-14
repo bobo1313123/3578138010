@@ -11,11 +11,10 @@ state = {
 		add_core_of = COG
 		add_core_of = ANG
 		buildings = {
-			infrastructure = 2
-			radar_station = 1
+			infrastructure = 1
 			air_base = 1
 			13829 = {
-				naval_base = 3
+				naval_base = 2
 			}
 		}
 		victory_points = {

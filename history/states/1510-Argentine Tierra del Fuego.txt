@@ -10,7 +10,6 @@ state = { #Population Done
 		add_core_of = HDD
 		add_core_of = ARG
 		buildings = {
-			radar_station = 2
 			air_base = 1
 			infrastructure = 1
 			11009 = { naval_base = 1 }

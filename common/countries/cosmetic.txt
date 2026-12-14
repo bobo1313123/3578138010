@@ -13,11 +13,6 @@ NFL_England_guardian = {
 	color = rgb { 170 91 99 }
 	color_ui = rgb { 156 81 89 }
 }
-#奥斯曼海德拉巴
-HYD_Osman = {
-	color = rgb { 132 157 149 }
-	color_ui = rgb { 117 145 136 }
-}
 #斯拉沃尼亚形态
 CRO_Slavonija = {
 	color = rgb { 171 165 153 }

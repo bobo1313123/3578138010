@@ -21,12 +21,6 @@ state = {
 			1793 3
 		}
 		victory_points = {
-			3834 10
-		}
-		victory_points = {
-			10783 3
-		}
-		victory_points = {
 			11814 1
 		}
 		victory_points = {
@@ -35,9 +29,9 @@ state = {
 	}
 
 	provinces = {
-		850 1793 8115 10783 11814 12765 853 3834 4796 6897 7747 7821 7920 10573
+		850 1793 8115 11814 12765 853 4796 6897 7747 7821 10573
 	}
-	manpower = 467417
+	manpower = 348840
 	buildings_max_level_factor = 1.000
 	state_category = city
 }

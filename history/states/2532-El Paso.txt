@@ -1,0 +1,22 @@
+state = {
+	id = 2532
+	name = "STATE_2532"
+
+	history = {
+		owner = MEX
+		add_core_of = MEX
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			10740 15
+		}
+	}
+
+	provinces = {
+		10740 10894 1954 5038
+	}
+	manpower = 744428
+	buildings_max_level_factor = 1.000
+	state_category = city
+}

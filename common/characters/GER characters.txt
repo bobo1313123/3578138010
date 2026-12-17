@@ -1,7 +1,7 @@
-characters={
+characters = {
 	#领导人
 	#威廉二世
-	GER_wilhelm_ii = { 
+	GER_wilhelm_ii = {
 		name = GER_wilhelm_ii
 		portraits={
 			civilian={
@@ -29,19 +29,20 @@ characters={
 		advisor = {
 			slot = political_advisor
 			idea_token = GER_Hjalmar_Schacht_pol
-            allowed = {
+			allowed = {
 				original_tag = GER
 			}
-            cost = 150
+			cost = 150
 			available = {
 				not_already_hired_except_as = political_advisor
-            }
+			}
 			traits = {
 				GER_Financial_Magician
 			}
-        }
+		}
 	}
-	GER_Heinrich_Bruning = { #海因里希·布吕宁
+	#海因里希·布吕宁
+	GER_Heinrich_Bruning = {
 		name = GER_Heinrich_Bruning
 		portraits={
 			civilian={
@@ -54,7 +55,8 @@ characters={
 			traits={ }
 		}
 	}
-	GER_Karl_Liebknecht = { #卡尔·李卜克内西
+	#卡尔·李卜克内西
+	GER_Karl_Liebknecht = {
 		name = GER_Karl_Liebknecht
 		portraits={
 			civilian={
@@ -67,4 +69,5 @@ characters={
 			traits={  }
 		}
 	}
+
 }

@@ -1,4 +1,4 @@
-characters={
+characters = {
 	#领导人
 	#赫伯特·麦考莱
 	NGA_Herbert_Macaulay = {
@@ -14,4 +14,5 @@ characters={
 			traits={ }
 		}
 	}
+
 }

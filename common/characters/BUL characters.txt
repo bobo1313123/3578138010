@@ -1,4 +1,4 @@
-characters={
+characters = {
 	#领导人
 	#鲍里斯三世
 	BUL_boris_iii = {
@@ -35,4 +35,5 @@ characters={
 			logistics_skill = 2
 		}
 	}
+
 }

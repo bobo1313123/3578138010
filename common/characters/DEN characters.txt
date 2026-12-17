@@ -1,4 +1,4 @@
-characters={
+characters = {
 	#领导人
 	#亚历山德琳
 	DEN_Alexandrine = {
@@ -19,4 +19,5 @@ characters={
 			traits= {  }
 		}
 	}
+
 }

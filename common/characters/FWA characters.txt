@@ -1,7 +1,7 @@
-characters={
+characters = {
 	#领导人
 	#皮埃尔·布瓦松
-	FWA_Pierre_Boisson = { 
+	FWA_Pierre_Boisson = {
 		name = FWA_Pierre_Boisson
 		portraits={
 			civilian={
@@ -14,4 +14,5 @@ characters={
 			traits={  }
 		}
 	}
+
 }

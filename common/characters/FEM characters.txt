@@ -22,8 +22,7 @@ characters = {
 			legacy_id=101
 		}
 	}
-
-
+	#元帅
 	#米哈伊尔·季捷里赫斯
 	FEM_Mikhail_Tzeterikhs = {
 		name = FEM_Mikhail_Tzeterikhs
@@ -42,4 +41,5 @@ characters = {
 			legacy_id=100
 		}
 	}
+
 }

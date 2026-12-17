@@ -98,8 +98,8 @@ characters = {
 	POL_Waclaw_Stachiewicz = {
 		name = POL_Waclaw_Stachiewicz
 		portraits = {
-            army = {
-                large = GFX_POL_Waclaw_Stachiewicz_large
+			army = {
+				large = GFX_POL_Waclaw_Stachiewicz_large
 			}
 		}
 		field_marshal = {
@@ -120,52 +120,52 @@ characters = {
 			civilian = {
 				large = GFX_POL_Narcyz_Witczak_Witaczynski_large
 			}
-            army = {
-                large = GFX_POL_Narcyz_Witczak_Witaczynski_large
+			army = {
+				large = GFX_POL_Narcyz_Witczak_Witaczynski_large
 			}
 		}
 		corps_commander = {
-            desc = POL_Narcyz_Witczak_Witaczynski_desc
-            skill = 4
+			desc = POL_Narcyz_Witczak_Witaczynski_desc
+			skill = 4
 			attack_skill = 4
 			defense_skill = 5
 			planning_skill = 4
 			logistics_skill = 3
-            traits = {
-                cavalry_officer
+			traits = {
+				cavalry_officer
 				politically_connected
-            }
-        }
+			}
+		}
 	}
 	#安东尼·西林
 	POL_Antoni_Szylling = {
 		name = POL_Antoni_Szylling
 		portraits = {
-            army = {
-                large = GFX_POL_Antoni_Szylling_large
+			army = {
+				large = GFX_POL_Antoni_Szylling_large
 			}
 		}
 		corps_commander = {
-            desc = POL_Antoni_Szylling_desc
-            skill = 4
+			desc = POL_Antoni_Szylling_desc
+			skill = 4
 			attack_skill = 3
 			defense_skill = 4
 			planning_skill = 6
 			logistics_skill = 2
-            traits = {
-                hill_fighter
+			traits = {
+				hill_fighter
 				infantry_leader
 				brilliant_strategist
 				career_officer
-            }
-        }
+			}
+		}
 	}
 	#亨里克·多布然斯基
 	POL_Henryk_Dobrzanski = {
 		name = POL_Henryk_Dobrzanski
 		portraits = {
-            army = {
-                large = GFX_POL_Henryk_Dobrzanski_large
+			army = {
+				large = GFX_POL_Henryk_Dobrzanski_large
 			}
 		}
 		corps_commander = {
@@ -182,8 +182,8 @@ characters = {
 	POL_Tadeusz_Piskor = {
 		name = POL_Tadeusz_Piskor
 		portraits = {
-            army = {
-                large = GFX_POL_Tadeusz_Piskor_large
+			army = {
+				large = GFX_POL_Tadeusz_Piskor_large
 			}
 		}
 		corps_commander = {
@@ -196,4 +196,5 @@ characters = {
 			logistics_skill = 4
 		}
 	}
+
 }

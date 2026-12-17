@@ -1,4 +1,4 @@
-characters={
+characters = {
 	#领导人
 	#裕仁天皇
 	JAP_Hirohito = {
@@ -76,4 +76,5 @@ characters={
 			}
 		}
 	}
+
 }

@@ -14,4 +14,5 @@ characters = {
 			traits = { AMD_mining_magnate }
 		}
 	}
+
 }

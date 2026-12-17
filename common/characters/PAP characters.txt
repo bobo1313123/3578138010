@@ -1,5 +1,5 @@
 characters = {
-    #领导人
+	#领导人
 	#庇护十一世
 	PAP_Pope_Pius_XI = {
 		name = PAP_Pope_Pius_XI
@@ -13,4 +13,5 @@ characters = {
 			traits = {  }
 		}
 	}
+
 }

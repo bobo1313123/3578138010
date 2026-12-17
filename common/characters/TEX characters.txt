@@ -1,5 +1,5 @@
 characters = {
-    #领导人
+	#领导人
 	#克雷斯·休斯顿
 	TEX_Kress_Houston = {
 		name = TEX_Kress_Houston
@@ -13,4 +13,5 @@ characters = {
 			traits = { }
 		}
 	}
+
 }

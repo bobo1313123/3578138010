@@ -1,4 +1,4 @@
-characters={
+characters = {
 	#领导人
 	#安东尼奥·索贝拉尼斯·戈梅兹
 	BLZ_Antonio_Soberanis_Gomez = {
@@ -13,4 +13,5 @@ characters={
 			traits = { BLZ_surviving_hero BLZ_labour_leader }
 		}
 	}
+
 }

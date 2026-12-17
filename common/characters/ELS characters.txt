@@ -1,4 +1,4 @@
-characters={
+characters = {
 	#领导人
 	#莱昂·科尔特斯·卡斯特罗
 	ELS_Leon_Cortes_Castro = {
@@ -66,4 +66,5 @@ characters={
 			can_be_fired = no
 		}
 	}
+
 }

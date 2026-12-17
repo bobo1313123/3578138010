@@ -1,4 +1,4 @@
-characters={
+characters = {
 	#领导人
 	#艾萨克·阿尔弗雷德·艾萨克斯
 	AST_Isaac_Alfred_Isaacs = {
@@ -14,5 +14,5 @@ characters={
 			traits = { }
 		}
 	}
-}
 
+}

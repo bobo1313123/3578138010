@@ -1,5 +1,5 @@
 characters = {
-    #领导人
+	#领导人
 	#米哈伊尔·德兹罗多夫斯基
 	NRO_Mikhail_Drozdovsky = {
 		name = NRO_Mikhail_Drozdovsky
@@ -26,4 +26,5 @@ characters = {
 			logistics_skill = 2
 		}
 	}
+
 }

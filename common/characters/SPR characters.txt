@@ -128,7 +128,26 @@ characters = {
 			ideology = communism_small
 		}
 	}
-	#内阁
+	#何塞·卡尔沃·索特沃
+	SPR_Jose_Calvo_Sotelo = {
+		name = SPR_Jose_Calvo_Sotelo
+		portraits = {
+			civilian = {
+				small = GFX_SPR_Jose_Calvo_Sotelo_small
+			}
+		}
+		country_leader = {
+			ideology = democracy_small
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = SPR_Jose_Calvo_Sotelo
+			traits = { SPR_Silver_Tongue }
+			cost = 0
+			can_be_fired = no
+		}
+	}
+	#政治顾问
 	#曼努埃尔·阿萨尼亚
 	SPR_Manuel_Azana = {
 		name = SPR_Manuel_Azana
@@ -152,25 +171,6 @@ characters = {
 			slot = political_advisor
 			idea_token = SPR_Joaquin_Chapaprieta
 			traits = { SPR_Frugal_Financier }
-			cost = 0
-			can_be_fired = no
-		}
-	}
-	#何塞·卡尔沃·索特沃
-	SPR_Jose_Calvo_Sotelo = {
-		name = SPR_Jose_Calvo_Sotelo
-		portraits = {
-			civilian = {
-				small = GFX_SPR_Jose_Calvo_Sotelo_small
-			}
-		}
-		country_leader = {
-			ideology = democracy_small
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = SPR_Jose_Calvo_Sotelo
-			traits = { SPR_Silver_Tongue }
 			cost = 0
 			can_be_fired = no
 		}
@@ -380,10 +380,10 @@ characters = {
 		corps_commander = {
 			traits = { SPR_Command_limit defensive_doctrine infantry_officer trait_cautious career_officer }
 			skill = 2
-            attack_skill = 3
-            defense_skill = 4
-            planning_skill = 1
-            logistics_skill = 3 
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 1
+			logistics_skill = 3
 		}
 	}
 	#胡安·维贡·苏埃罗迪亚斯
@@ -398,10 +398,10 @@ characters = {
 		corps_commander = {
 			traits = { SPR_Command_limit old_guard urban_assault_specialist career_officer engineer_officer }
 			skill = 2
-            attack_skill = 3
-            defense_skill = 3
-            planning_skill = 2
-            logistics_skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 4
 		}
 	}
 	#曼努埃尔·迪耶斯·阿莱格里亚
@@ -416,10 +416,10 @@ characters = {
 		corps_commander = {
 			traits = { SPR_Command_limit old_guard career_officer trait_cautious }
 			skill = 2
-            attack_skill = 3
-            defense_skill = 2
-            planning_skill = 3
-            logistics_skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
 		}
 	}
 	#卡洛斯·阿森西奥·卡巴尼利亚斯
@@ -434,10 +434,10 @@ characters = {
 		corps_commander = {
 			traits = { SPR_Command_limit career_officer brilliant_strategist armor_officer offensive_doctrine }
 			skill = 3
-            attack_skill = 4
-            defense_skill = 4
-            planning_skill = 2
-            logistics_skill = 3
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 3
 		}
 	}
 	#埃米利奥·莫拉
@@ -452,10 +452,11 @@ characters = {
 		corps_commander = {
 			traits = { SPR_Command_limit hill_fighter harsh_leader guerilla_fighter career_officer }
 			skill = 3
-            attack_skill = 4
-            defense_skill = 4
-            planning_skill = 2
-            logistics_skill = 1
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 1
 		}
 	}
+
 }

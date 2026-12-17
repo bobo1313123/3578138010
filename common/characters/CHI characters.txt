@@ -1,4 +1,4 @@
-characters={
+characters = {
 	#领导人
 	#汤化龙
 	CHI_Tang_Hualong = {
@@ -14,4 +14,5 @@ characters={
 			traits= { CHI_Assassination_Crisis }
 		}
 	}
+
 }

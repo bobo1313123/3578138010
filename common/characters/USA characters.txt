@@ -1,7 +1,7 @@
-characters={
+characters = {
 	#领导人
 	#约翰·卡尔文·柯立芝
-	USA_John_Calvin_Coolidge = { 
+	USA_John_Calvin_Coolidge = {
 		name = USA_John_Calvin_Coolidge
 		portraits={
 			civilian={
@@ -277,6 +277,54 @@ characters={
 			can_be_fired = no
 		}
 	}
+	#元帅
+	#约瑟夫·史迪威
+	USA_Joseph_Stilwell = {
+		name = USA_Joseph_Stilwell
+		portraits = {
+			army = {
+				#large = GFX_general_USA_Joseph_Stilwell
+			}
+		}
+		field_marshal = {
+			skill = 4
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 3
+			traits = {
+				infantry_leader
+				fast_planner
+				combined_arms_expert
+				panzer_leader
+				naval_invader
+				TFE_yankee_faction
+			}
+		}
+	}
+	#雅各布·德弗斯
+	USA_Jacob_Devers = {
+		name = USA_Jacob_Devers
+		portraits = {
+			army = {
+				#large = GFX_general_USA_Jacob_Devers
+			}
+		}
+		field_marshal = {
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			traits = {
+				naval_liason
+				naval_invader
+				infantry_expert
+				unyielding_defender
+				media_personality
+			}
+		}
+	}
 	#上将
 	#弗兰克·贝森
 	USA_Frank_Besson = {
@@ -405,52 +453,5 @@ characters={
 			}
 		}
 	}
-	#元帅
-	#约瑟夫·史迪威
-	USA_Joseph_Stilwell = {
-		name = USA_Joseph_Stilwell
-		portraits = {
-			army = {
-				#large = GFX_general_USA_Joseph_Stilwell
-			}
-		}
-		field_marshal = {
-			skill = 4
-			attack_skill = 5
-			defense_skill = 4
-			planning_skill = 2
-			logistics_skill = 3
-			traits = {
-				infantry_leader
-				fast_planner
-				combined_arms_expert
-				panzer_leader
-				naval_invader
-				TFE_yankee_faction
-			}
-		}
-	}
-	#雅各布·德弗斯
-	USA_Jacob_Devers = {
-		name = USA_Jacob_Devers
-		portraits = {
-			army = {
-				#large = GFX_general_USA_Jacob_Devers
-			}
-		}
-		field_marshal = {
-			skill = 3
-			attack_skill = 4
-			defense_skill = 2
-			planning_skill = 3
-			logistics_skill = 2
-			traits = {
-				naval_liason
-				naval_invader
-				infantry_expert
-				unyielding_defender
-				media_personality
-			}
-		}
-	}
+
 }

@@ -22,6 +22,7 @@ characters = {
 			logistics_skill = 4
 		}
 	}
+	#元帅
 	#安东·邓尼金
 	RCA_Anton_Denikin = {
 		name = RCA_Anton_Denikin
@@ -30,7 +31,6 @@ characters = {
 				large = GFX_RCA_Anton_Denikin_large
 			}
 		}
-		
 		field_marshal = {
 			traits = { RUS_national_officer organizer infantry_leader infantry_expert offensive_doctrine }
 			skill = 4
@@ -41,7 +41,6 @@ characters = {
 			legacy_id=100
 		}
 	}
-	#元帅
 	#阿列克谢·卡列金
 	RCA_Aleksey_Karelin = {
 		name = RCA_Aleksey_Karelin
@@ -60,4 +59,5 @@ characters = {
 			legacy_id=100
 		}
 	}
+
 }

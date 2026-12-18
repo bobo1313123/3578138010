@@ -85,11 +85,16 @@ if = {
 ### 领导人 ###
 recruit_character = CZE_Archduke_Franz_Ferdinand #斐迪南六世
 
+AUS = {
+	set_autonomy = {
+		target = CZE
+		autonomous_state = autonomy_colony
+	}
+}
+
 add_ideas = {
 	### 初始法案 ###
 	limited_conscription #有限征兵
-}
-AUS = {
 }
 
 set_politics = {

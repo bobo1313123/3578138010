@@ -1,14 +1,15 @@
 focus_tree = {
-	id = austria_TVE_FOCUS
+	id = TFE_austria_focus
 	country = {
 		factor = 0
 		modifier = {
-			add = 10
+			add = 500
 			tag = AUS
 		}
 	}
 	continuous_focus_position = { x = 2500 y = 2000 }
 	default = no
+
 	focus = {
 		id = aus_difficult_walk
 		icon = GFX_AUS_aus_difficult_walk

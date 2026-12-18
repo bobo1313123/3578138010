@@ -4,7 +4,6 @@ state = {
 
 	history = {
 		owner = NGA
-		add_core_of = YOR
 		add_core_of = NGA
 		buildings = {
 			infrastructure = 1

@@ -8,9 +8,7 @@ state = {
 
 	history = {
 		owner = NGA
-		add_core_of = YOR
 		add_core_of = NGA
-		add_core_of = FWA
 		victory_points = {
 			12731 1
 		}

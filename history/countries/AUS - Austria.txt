@@ -1,24 +1,18 @@
-﻿capital = 1025 # Vienna
-
+﻿capital = 1025 #维恩
 set_oob = "AUS_ww_1936"
-set_variable = { aus_economy = 20000 }
-set_cosmetic_tag = AUS_EMPIRE_neutrality_TVE
-load_focus_tree = austria_TVE_FOCUS
-add_manpower = 500000
-recruit_character = Archduke_Franz_Ferdinand_of_Austria
-#recruit_character = AUS_kurt_schuschnigg
+set_stability = 0.50
+set_war_support = 0.28
+starting_train_buffer = 0.90
+set_fuel_ratio = 0.80
+set_research_slots = 3
+set_convoys = 186
+set_cosmetic_tag = AUS_Austria_Empire #奥地利帝国
 
-create_faction = AUS_HUN_FAC
-add_to_faction = AUS
-add_to_faction = HUN
-add_ideas = {
-	reich_educate
-	Habsburg_glory
-	Irreparable_national_problems
-	Habsburg_ARMY
-	Nationalist_forces 
-	Failed_federalisation
-}
+set_variable = { aus_economy = 20000 }
+set_variable = { AUS_CIVIL_WAR_VAR = 0 }
+
+create_faction = AUS_HUN_FAC #奥地利-匈牙利
+
 set_autonomy = {
 	target = HUN
 	autonomous_state = autonomy_colony
@@ -28,9 +22,36 @@ set_autonomy = {
 	target = CRO
 	autonomous_state = autonomy_colony
 }
-set_variable = {
-	AUS_CIVIL_WAR_VAR = 0
+
+### 初始科技 ###
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_engineers = 1
+	tech_support = 1
+	tech_mountaineers = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	basic_train = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	gwtank_chassis = 1
 }
+
+add_ideas = {
+	### 初始民族精神 ###
+	reich_educate
+	Habsburg_glory
+	Irreparable_national_problems
+	Habsburg_ARMY
+	Nationalist_forces 
+	Failed_federalisation
+}
+
+### 领导人 ###
+recruit_character = AUS_Franz_Ferdinand #弗朗茨·斐迪南
+
 add_opinion_modifier = {
 	target = GER
 	modifier = aus_wellcountry 
@@ -43,49 +64,6 @@ add_opinion_modifier = {
 	target = HUN
 	modifier = aus_wellcountry 
 }
-add_opinion_modifier = {
-	target = UKR
-	modifier = aus_wellcountry 
-}
-
-
-
-
-set_research_slots = 3
-
-set_technology = {
-	infantry_weapons = 1
-	infantry_weapons1 = 1
-	tech_recon = 1
-	tech_engineers = 1
-	tech_support = 1
-	tech_mountaineers = 1
-	tech_trucks = 1
-	basic_train = 1
-	gw_artillery = 1
-}
-
-IF = {
-	limit = { has_dlc = "No Step Back" }
-	set_technology = {
-		gwtank_chassis = 1
-	}
-
-	ELSE = {
-		set_technology = {
-			gwtank = 1
-		}
-	}
-}
-
-IF = {
-	limit = { has_dlc = "La Resistance" }
-		set_technology = {
-			armored_car1 = 1
-		}
-}
-
-
 
 set_politics = {
 	ruling_party = Conservatism
@@ -93,6 +71,7 @@ set_politics = {
 	election_frequency = 48
 	elections_allowed = no
 }
+
 set_popularities = {
 	tttt = 12
 	fascism = 10
@@ -103,59 +82,4 @@ set_popularities = {
 	Conservatism = 26
 	nazism = 4
 	Authoritarianism = 7
-}
-
-set_stability = 0.50
-set_party_name = {
-	ideology = Conservatism
-	name = AUS_Conservatism_party
-	long_name = AUS_Conservatism_1
-}
-set_party_name = {
-	ideology = tttt
-	name = AUS_tttt_1
-	long_name = AUS_tttt_1
-}
-set_party_name = {
-	ideology = fascism
-	name = AUS_fascism_1
-	long_name = AUS_fascism_1
-}
-set_party_name = {
-	ideology = nazism
-	name = AUS_nazism_1
-	long_name = AUS_nazism_1
-}
-set_party_name = {
-	ideology = Socialism
-	name = AUS_Socialism_1
-	long_name = AUS_Socialism_1
-}
-set_party_name = {
-	ideology = Liberalism
-	name = AUS_Liberalism_1
-	long_name = AUS_Liberalism_1
-}
-set_party_name = {
-	ideology = Authoritarianism
-	name = AUS_GUNMU_1
-	long_name = AUS_GUNMU_1
-}
-set_party_name = {
-	ideology = Progressivism
-	name = AUS_GUNMU_1
-	long_name = AUS_GUNMU_1
-}
-set_party_name = {
-	ideology = communism
-	name = AUS_GUNMU_1
-	long_name = AUS_GUNMU_1
-}
-
-
-
-
-set_autonomy = {
-	target = CZE
-	autonomous_state = autonomy_colony
 }

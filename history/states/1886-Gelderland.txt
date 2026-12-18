@@ -14,9 +14,7 @@ state = { #Population Done
 		victory_points = {
 			6286 5
 		}
-		victory_points = {
-			11456 10
-		}
+		
 		victory_points = {
 			13295 4
 		}
@@ -31,6 +29,6 @@ state = { #Population Done
 	}
 
 	provinces = {
-		15673 15672 6286 9403 13295 9363 6241 11456
+		6241 6286 9363 9403 13295 15672 15673
 	}
 }

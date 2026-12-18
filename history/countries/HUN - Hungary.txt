@@ -49,16 +49,7 @@ IF = {
 
 ### SETUP THE CORRECT POLITICAL PARTIES ###
 
-IF = {
-	limit = {
-		has_dlc = "Gotterdammerung"
-	}
-	set_party_name = {
-	    ideology = fascism_small
-	    long_name = HUN_national_socialist_party_long
-	    name = HUN_national_socialist_party
-	}
-}
+
 
 set_research_slots = 3
 

@@ -13,11 +13,7 @@ state = { #Population Done
 	history = {
 		owner = AUS
 		add_core_of = AUS
-		add_claim_by = GER
-		add_claim_by = CZE
-		victory_points = {
-			557 3
-		}
+		
 		victory_points = {
 			704 5
 		}
@@ -35,6 +31,6 @@ state = { #Population Done
 	}
 
 	provinces = {
-		543 557 704 3700 3718 6552 6723 6739 9527 9661 11525 11651
+		543 704 3718 6552 6723 6739 9527 9661 11651
 	}
 }

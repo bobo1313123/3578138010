@@ -20,7 +20,7 @@ state = {
 	}
 
 	provinces = {
-		577 3407 6584 6761 9548 11689 18162
+		577 6761 9548 11689 18162
 	}
 	manpower = 1686128
 	buildings_max_level_factor = 1.000

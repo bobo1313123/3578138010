@@ -9,10 +9,11 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = Conservatism_small
+			ideology = christian_democracy
 			traits = {  }
 		}	
 	}
+	
 
 	AUS_parliament = {
 		name = AUS_parliament

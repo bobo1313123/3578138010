@@ -5,8 +5,8 @@ state = {
 		owner = KAS
 		add_core_of = KAS
 		add_core_of = KHL
-		add_core_of = CHI
 		add_claim_by = TIB
+		add_claim_by = CHI
 		buildings = {
 			infrastructure = 1
 		}

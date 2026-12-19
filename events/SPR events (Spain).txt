@@ -67,6 +67,16 @@ country_event = {
 				autonomy_state = autonomy_colony
 			}
 			SPM = {
+				add_popularity = {
+					ideology = tttt
+					popularity = 0.6
+				}
+				set_politics = {	
+					ruling_party = tttt
+					last_election = "1931.6.3"
+					election_frequency = 48
+					elections_allowed = no
+				}
 				transfer_state = 114
 				add_state_core = 114
 				load_oob = "SPM_SPR_Garrison"

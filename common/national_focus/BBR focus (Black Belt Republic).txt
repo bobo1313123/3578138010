@@ -1,11 +1,13 @@
 focus_tree={
-	country={
-		factor=0
-		modifier={
-			add=10
-			tag=BBR
+    id = TFE_niger_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 500
+			tag = BBR
 		}
 	}
+	
 	default=no
 	focus={ #为了我们的自由
 		id=BBR_for_our_freedom

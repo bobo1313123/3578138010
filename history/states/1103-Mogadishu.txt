@@ -3,11 +3,11 @@ state = {
 	name = "STATE_1103"
 
 	history = {
-		owner = BOG
-		add_core_of = IEA
+		owner = SOM
 		add_core_of = SOM
 		buildings = {
 			infrastructure = 2
+            industrial_complex = 1
 			15537 = {
 				naval_base = 2
 			}
@@ -21,8 +21,7 @@ state = {
 	provinces = {
 		15537
 	}
-manpower = 911230
+    manpower = 911230
 	buildings_max_level_factor = 1.000
 	state_category = large_town
-	industrial_complex = 1
 }

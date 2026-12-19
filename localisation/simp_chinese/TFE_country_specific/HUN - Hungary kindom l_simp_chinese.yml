@@ -1,22 +1,24 @@
 ﻿l_simp_chinese:
- HUN:"匈牙利"
- HUN_DEF:"匈牙利"
- HUN_ADJ:"匈牙利"
- HUN_nazism:"匈牙利"
- HUN_nazism_DEF:"匈牙利"
- HUN_Conservatism:"匈牙利共和国"
- HUN_Conservatism_DEF:"匈牙利共和国"
- HUN_tttt:"匈牙利王国"
- HUN_tttt_DEF:"匈牙利王国"
- HUN_Socialism:"匈牙利人民共和国"
- HUN_Socialism_DEF:"匈牙利人民共和国"
- HUN_nazism_ADJ:"匈牙利"
- HUN_Conservatism_ADJ:"匈牙利"
- HUN_tttt_ADJ:"匈牙利"
- HUN_Socialism_ADJ:"匈牙利"
+ HUN: "匈牙利"
+ HUN_ADJ: "匈牙利"
+ HUN_DEF: "匈牙利"
+ HUN_Socialism: "匈牙利人民共和国"
+ HUN_Socialism_ADJ: "匈牙利人民共和国"
+ HUN_Socialism_DEF: "匈牙利人民共和国"
+ HUN_Conservatism: "匈牙利共和国"
+ HUN_Conservatism_ADJ: "匈牙利共和国"
+ HUN_Conservatism_DEF: "匈牙利共和国"
+ HUN_tttt: "匈牙利王国"
+ HUN_tttt_ADJ: "匈牙利王国"
+ HUN_tttt_DEF: "匈牙利王国"
+ HUN_nazism: "匈牙利"
+ HUN_nazism_ADJ: "匈牙利"
+ HUN_nazism_DEF: "匈牙利"
+ HUN_Hungary_Kingdom: "匈牙利王国"
+ HUN_Hungary_Kingdom_ADJ: "匈牙利王国"
+ HUN_Hungary_Kingdom_DEF: "匈牙利王国"
 
-
- HUN_communism_party: "匈牙利社会民主党§R(左翼)§!"
+ HUN_communism_party: "社会民主党(左翼)"
  HUN_communism_party_long: "匈牙利社会民主党§R(左翼)§!"
  HUN_Socialism_party: "匈牙利社会民主党"
  HUN_Socialism_party_long: "匈牙利社会民主党"
@@ -35,7 +37,7 @@
  HUN_nazism_party: "§R(无)§!"
  HUN_nazism_party_long: "§R(无)§!"
 
-
+ HUN_Archduke_Franz_Ferdinand: "斐迪南六世"
 
 
  

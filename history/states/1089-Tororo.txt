@@ -7,7 +7,7 @@ state = {
 	}
 
 	history = {
-		owner = BOG
+		owner = UGA
 		add_core_of = UGA
 		victory_points = {
 			13947 2

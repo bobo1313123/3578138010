@@ -1,6 +1,6 @@
 characters = {
 	#领导人
-	#弗朗茨·斐迪南大公
+	#斐迪南六世
 	HUN_Archduke_Franz_Ferdinand = {
 		name= CZE_Archduke_Franz_Ferdinand
 		portraits={

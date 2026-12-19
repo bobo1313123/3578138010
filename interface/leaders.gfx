@@ -520,6 +520,11 @@ spriteTypes = {
 		name = "GFX_HYD_Sarfaraz_Ali_Khan_large"
 		texturefile = "gfx/leaders/HYD/HYD_Sarfaraz_Ali_Khan.png"
 	}
+	#查谟和克什米尔王国
+	spriteType = { #哈里·辛格
+		name = "GFX_KAS_Hari_Singh_large"
+		texturefile = "gfx/leaders/KAS/KAS_Hari_Singh.png"
+	}
 	#阿富汗
 	#领导人
 	spriteType = { #哈比布拉汗·巴拉克扎伊

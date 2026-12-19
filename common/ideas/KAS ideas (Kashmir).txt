@@ -1,0 +1,16 @@
+ideas = {
+    country = {
+		### 初始民族精神 ###
+		#失控的要冲
+		KAS_Uncontrollable_Key  = {
+			on_add = { log = "[GetLogRoot]: add idea KAS_Uncontrollable_Key" }
+			picture = Uncontrollable_Key
+			allowed = { always = no }
+			modifier = {
+				war_support_factor = 0.10
+				local_building_slots_factor = -0.10
+				local_resources_factor = -0.12
+			}
+		}
+	}
+}

@@ -11,13 +11,9 @@ set_cosmetic_tag = AUS_Austria_Empire #奥地利帝国
 set_variable = { aus_economy = 20000 }
 set_variable = { AUS_CIVIL_WAR_VAR = 0 }
 
-create_faction = AUS_HUN_FAC #奥地利-匈牙利
+create_faction = AUS_HUN_FAC #奥匈君主国
 
-set_autonomy = {
-	target = HUN
-	autonomous_state = autonomy_colony
-	freedom_level = 0.2
-}
+
 set_autonomy = {
 	target = CRO
 	autonomous_state = autonomy_colony

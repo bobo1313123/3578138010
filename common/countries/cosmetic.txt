@@ -43,14 +43,15 @@ NGA_South_niger = {
 	color = rgb { 180 145 110 }
 	color_ui = rgb { 171 132 93 }
 }
+#匈牙利王国
+HUN_Hungary_Kingdom = {
+	color = rgb { 171 165 150 }
+	color_ui = rgb { 158 151 137 }
+}
 
 bo_luo_di_sea = {
 	color = rgb { 159 173 141 }
 	color_ui = rgb { 145 161 124 }
-}
-HUN_EMPIRE_neutrality_TVE = {
-	color = rgb { 171 165 153 }
-	color_ui = rgb { 158 151 137 }
 }
 CZE_AUS_EMPIRE = {
 	color = rgb { 171 165 153 }

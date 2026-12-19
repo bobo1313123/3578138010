@@ -1,16 +1,13 @@
 state = {
 	id = 1113
 	name = "STATE_1113"
-	resources = {
-	}
 
 	history = {
-		owner = ETH
-		add_core_of = IEA
-		add_core_of = ETH
+		owner = SOM
 		add_core_of = SOM
 		buildings = {
 			infrastructure = 1
+			industrial_complex = 1
 		}
 		victory_points = {
 			13944 5
@@ -20,7 +17,7 @@ state = {
 	provinces = {
 		2063 10928 12991 13944 13991 15538 15539 17909 17911
 	}
-manpower = 432104
+    manpower = 432104
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

@@ -7,7 +7,10 @@ ideas = {
 			picture = Disorganized_militia
 			allowed = { always = no }
 			modifier = {
-				
+				modifier_army_sub_unit_militia_max_org_factor = -0.10
+				modifier_army_sub_unit_militia_org_recovery_cap_factor = -0.10
+				attrition = -0.05
+				army_speed_factor = -0.05
 			}
 		}
 		#委员会民主的危难
@@ -16,7 +19,8 @@ ideas = {
 			picture = Peril_of_Committee_Democracy
 			allowed = { always = no }
 			modifier = {
-				
+				political_power_factor = -0.05
+				war_support_factor = -0.05
 			}
 		}
 	}

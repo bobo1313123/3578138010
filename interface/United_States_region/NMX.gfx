@@ -1,0 +1,15 @@
+spriteTypes = {
+	#民族精神
+	#spriteType = {
+	#	name = "GFX_idea_NMX_indian_war_tradition"
+	#	texturefile = "gfx/interface/ideas/NMX/NMX_indian_war_tradition.dds"
+	#}
+	#spriteType = {
+	#	name = "GFX_idea_NMX_rooted_foreign_conflict"
+	#	texturefile = "gfx/interface/ideas/NMX/NMX_rooted_foreign_conflict.dds"
+	#}
+	#spriteType = {
+	#	name = "GFX_idea_NMX_drug_flood"
+	#	texturefile = "gfx/interface/ideas/NMX/NMX_drug_flood.dds"
+	#}
+}

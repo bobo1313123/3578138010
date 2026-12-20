@@ -1,0 +1,11 @@
+spriteTypes = {
+	#民族精神图标
+	#spriteType = {
+	#	name = "GFX_idea_ACC_canadian_colonization"
+	#	texturefile = "gfx/interface/ideas/ACC/ACC_canadian_colonization.dds"
+	#}
+	#spriteType = {
+	#	name = "GFX_idea_ACC_legacy_of_1812"
+	#	texturefile = "gfx/interface/ideas/ACC/ACC_legacy_of_1812.dds"
+	#}
+}

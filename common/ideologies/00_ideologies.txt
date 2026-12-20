@@ -300,6 +300,9 @@ ideologies = {
 		types = {
 			Conservatism_small = {
 			}
+			NMX_national_conservatism = { #民族保守主义
+				can_be_randomly_selected = no
+			}
 			Britain_Conservatism = {
 				can_be_randomly_selected = no
 			}
@@ -416,6 +419,12 @@ ideologies = {
 		types = {
 
 			tttt_small ={
+			}
+			NAJ_national_armed = { #民族武装
+				can_be_randomly_selected = no
+			}
+			ACC_colonial_military_junta = { #殖民军政府
+				can_be_randomly_selected = no
 			}
 			Wilhelm_II_ideologies = {
 				can_be_randomly_selected = no

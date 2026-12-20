@@ -45,10 +45,9 @@ on_actions = {
 				}
 				set_global_flag = war_won
 				if = {
-					#初始战争不显示
 					limit = {
 						FROM = {
-							original_tag = ARI
+							original_tag = UTA
 						}
 						ROOT = {
 							original_tag = BBR

@@ -1,0 +1,14 @@
+characters = {
+	#切斯特·卡尔·琼斯
+	NAJ_Chester_Carl_Jones = {
+		name = NAJ_Chester_Carl_Jones
+		#portraits = {
+		#	civilian = {
+		#		large = GFX_NAJ_Chester_Carl_Jones_large
+		#	}
+		#}
+		country_leader = {
+			ideology = NAJ_national_armed
+		}
+	}
+}

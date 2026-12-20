@@ -61,49 +61,40 @@ set_technology = {
 }
 
 ### 傀儡国 ###
-if = {
-	limit = {
-		OR = {
-			has_dlc = "Together for Victory"
-			has_dlc = "Man the Guns"
-		}
-	}
-	set_autonomy = {
-		target = TEX
-		autonomous_state = Autonomous_state
-		freedom_level = 0.5
-	}
-	set_autonomy = {
-		target = NMX
-		autonomous_state = Autonomous_state
-		freedom_level = 0.5
-	}
-	set_autonomy = {
-		target = COO
-		autonomous_state = Autonomous_state
-		freedom_level = 0.5
-	}
-	set_autonomy = {
-		target = UTA
-		autonomous_state = Autonomous_state
-		freedom_level = 0.5
-	}
-	set_autonomy = {
-		target = ARI
-		autonomous_state = Autonomous_state
-		freedom_level = 0.5
-	}
-	set_autonomy = {
-		target = NEV
-		autonomous_state = Autonomous_state
-		freedom_level = 0.5
-	}
-
-	else = {
-		puppet = TEX
-		puppet = SCF
-		puppet = NMX
-	}
+set_autonomy = {
+	target = TEX
+	autonomous_state = Autonomous_state
+	freedom_level = 0.5
+}
+set_autonomy = {
+	target = NMX
+	autonomous_state = Autonomous_state
+	freedom_level = 0.5
+}
+set_autonomy = {
+	target = NAJ
+	autonomous_state = Autonomous_state
+	freedom_level = 0.5
+}
+set_autonomy = {
+	target = COO
+	autonomous_state = Autonomous_state
+	freedom_level = 0.5
+}
+set_autonomy = {
+	target = UTA
+	autonomous_state = Autonomous_state
+	freedom_level = 0.5
+}
+set_autonomy = {
+	target = ARI
+	autonomous_state = Autonomous_state
+	freedom_level = 0.5
+}
+set_autonomy = {
+	target = NEV
+	autonomous_state = Autonomous_state
+	freedom_level = 0.5
 }
 
 ### 领导人 ###

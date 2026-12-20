@@ -807,4 +807,19 @@ spriteTypes = {
 		name = "GFX_URG_Carlos_Domingo_Marx_large"
 		texturefile = "gfx/leaders/URG/URG_Carlos_Domingo_Marx.dds"
 	}
+	#科曼奇族自治国
+	#spriteType = { #怀特·帕克
+	#	name = "GFX_NMX_White_Parker_large"
+	#	texturefile = "gfx/leaders/NMX/NMX_White_Parker.png"
+	#}
+	#加属美利坚租界
+	#spriteType = { #亨利·克里勒
+	#	name = "GFX_ACC_Henry_Criller_large"
+	#	texturefile = "gfx/leaders/ACC/ACC_Henry_Criller.png"
+	#}
+	#纳瓦霍自治邦
+	#spriteType = { #切斯特·卡尔·琼斯
+	#	name = "GFX_NAJ_Chester_Carl_Jones_large"
+	#	texturefile = "gfx/leaders/NAJ/NAJ_Chester_Carl_Jones.png"
+	#}
 }

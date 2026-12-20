@@ -1,18 +1,40 @@
 ﻿l_simp_chinese:
- NMX: "新墨西哥自治州"
- NMX_ADJ: "新墨西哥自治州"
- NMX_DEF: "新墨西哥自治州"
+ NMX: "科曼奇族自治国"
+ NMX_ADJ: "科曼奇族自治国"
+ NMX_DEF: "科曼奇族自治国"
 
+ #政党
+ NMX_red_guerrillas: "红色游击队"
+ NMX_comanche_revolutionary_marxist: "科曼奇民族革命党-马列"
+ NMX_comanche_revolutionary_parliamentary: "科曼奇民族革命党-议会派"
+ NMX_comanche_national_autonomy_committee: "科曼奇民族自治委员会"
+ NMX_comanche_autonomy_council: "科曼奇自治委员会"
+ NMX_quanah_comanche_party_left: "“夸纳”科曼奇党-左派"
+ NMX_quanah_comanche_party_right: "“夸纳”科曼奇党-右派"
+ NMX_confederate_foreign_delegation: "联盟国外交部代表团"
+ NMX_quanah_comanche_party_elders: "“夸纳”科曼奇党-部族长老会议"
+
+ #领导人
+ NMX_White_Parker: "怀特·帕克"
+ NMX_White_Parker_desc: "怀特·帕克（White Parker）是印第安科曼奇部族首领夸纳帕克的二儿子，也是科曼奇部落的卫理公会牧师，在19岁时以优异的成绩考入里士满大学，并在1920年出演默片《黎明之女》，后以少数民族代表身份在佛罗里达会见考夫林神父与休伊郎议员，为科曼奇部族及其他民族争取到了受教育权与部分选举权，成为了自治共和国人们中问心无愧的领导者"
+
+ #民族精神（仅「根深蒂固的对外民族矛盾」有描述）
+ NMX_indian_war_tradition: "印第安战魂传统"
+ NMX_rooted_foreign_conflict: "根深蒂固的对外民族矛盾"
+ NMX_rooted_foreign_conflict_desc: "我们部族的鲜血献给了第一次美墨战争中的华盛顿联邦，而这一切没有换来他们一丝一毫的尊重，天花疾病的肆虐夺走了我们数万人的宝贵生命，华盛顿方面却不闻不问，黄西班牙鬼子墨西哥也在趁火打劫，对我们的部族聚落烧杀抢掠，我们的文化遗产被无情践踏破坏。在与里士满的合作中，我们看到了希望，他们给予了我们自治权与尊重，给予了我们生存空间。虽然我们很清楚，这只是他们为争取利益所做出的让步，但不妨碍我们从中受益。"
+ NMX_drug_flood: "毒品严重泛滥"
+
+ #评价修饰器
+ NMX_anti_mexico: "对墨西哥的敌视"
+ NMX_anti_usa: "对美利坚联邦共和国的敌视"
+
+ #旧条目保留（兼容既有/历史引用）
  NMX_Conservatism_party: "“圣菲”运动"
  NMX_Conservatism_party_long: "“圣菲”运动"
  NMX_Authoritarianism_party: "联盟国军队"
  NMX_Authoritarianism_party_long: "联盟国军队"
  NMX_nazism_party: "统一邦联党（新墨西哥州分会）"
  NMX_nazism_party_long: "统一邦联党（新墨西哥州分会）"
-
  NMX_Gilberto_Augusto_Abreu: "吉尔伯托·奥古斯托·阿布瑞尔"
-    
  NMX_black_youxing: "黑人游行"
  NMX_mex_american: "墨西哥裔美国人"
-    
- 

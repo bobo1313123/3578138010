@@ -14,4 +14,18 @@ characters = {
 		}
 	}
 
+	#怀特·帕克
+	NMX_White_Parker = {
+		name = NMX_White_Parker
+		#portraits = {
+		#	civilian = {
+		#		large = GFX_NMX_White_Parker_large
+		#	}
+		#}
+		country_leader = {
+			desc = NMX_White_Parker_desc
+			ideology = NMX_national_conservatism
+		}
+	}
+
 }

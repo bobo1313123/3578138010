@@ -974,6 +974,16 @@ NMX = {
 	color_ui = rgb { 92 124 158 }
 }
 
+NAJ = {
+	color = rgb { 168 138 92 }
+	color_ui = rgb { 150 122 80 }
+}
+
+ACC = {
+	color = rgb { 120 138 96 }
+	color_ui = rgb { 105 122 84 }
+}
+
 SCF = {
 	color = rgb { 55 138 118 }
 	color_ui = rgb { 50 125 107 }
@@ -1066,8 +1076,8 @@ TWQ = {
 	color_ui = rgb { 164 100 116 }
 }
 BBR = {
-	color = rgb { 148 78 78 }
-	color_ui = rgb { 135 71 71 }
+	color = rgb { 0 0 0 }
+	color_ui = rgb { 0 0 0 }
 }
 FUJ = {
     color = rgb { 87 92 142 }

@@ -1,0 +1,25 @@
+state = {
+	id = 2535
+	name = "STATE_2535"
+
+	history = {
+		owner = BBR
+		controller = UTA
+		add_core_of = USA
+		add_core_of = UTA
+		add_core_of = BBR
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			10645 1
+		}
+	}
+
+	provinces = {
+		7818 10573 10645
+	}
+	manpower = 40000
+	buildings_max_level_factor = 1.000
+	state_category = rural
+}

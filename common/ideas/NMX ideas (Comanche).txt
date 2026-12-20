@@ -1,0 +1,57 @@
+ideas = {
+	country = {
+		#印第安战魂传统
+		NMX_indian_war_tradition = {
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.10		
+				army_defence_factor = 0.10		
+				dig_in_speed_factor = 0.05		
+				mobilization_speed = 0.05		
+				army_org_factor = 0.10			
+			}
+		}
+
+		#根深蒂固的对外民族矛盾
+		NMX_rooted_foreign_conflict = {
+			allowed = { always = no }
+			removal_cost = -1
+			on_add = {
+				add_opinion_modifier = { target = MEX modifier = NMX_anti_mexico }
+				add_opinion_modifier = { target = USA modifier = NMX_anti_usa }
+			}
+			on_remove = {
+				remove_opinion_modifier = { target = MEX modifier = NMX_anti_mexico }
+				remove_opinion_modifier = { target = USA modifier = NMX_anti_usa }
+			}
+			modifier = {
+				political_power_factor = -0.03
+			}
+			targeted_modifier = { #美利坚联邦共和国对我们的进攻加成 +10%
+				tag = USA
+				attack_bonus_against = 0.10
+			}
+			targeted_modifier = { #墨西哥合众国对我们的进攻加成 +15%
+				tag = MEX
+				attack_bonus_against = 0.15
+			}
+			targeted_modifier = { #我们对墨西哥合众国的防御加成 +15%
+				tag = MEX
+				defense_bonus_against = 0.15
+			}
+		}
+
+		#毒品严重泛滥
+		NMX_drug_flood = {
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.05	
+				consumer_goods_factor = 0.10	
+				training_time_factor = 0.05		
+				army_org_factor = -0.02			
+			}
+		}
+	}
+}

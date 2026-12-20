@@ -10,7 +10,7 @@ characters = {
 		}
 		country_leader = {
 			ideology = tttt_small
-			traits = {  }
+			traits = { British_Factions KAS_Page_of_Honour }
 		}
 	}
 

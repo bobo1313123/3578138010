@@ -1,0 +1,17 @@
+characters = {
+	#领导人
+	#哈比布拉·卡拉卡尼
+	HER_Habibullah_Kalakani = {
+		name = HER_Habibullah_Kalakani
+		portraits = {
+			civilian = {
+				large = GFX_HER_Habibullah_Kalakani_large
+			}
+		}
+		country_leader = {
+			ideology = tttt_small
+			traits = { HER_Saqqaw }
+		}
+	}
+
+}

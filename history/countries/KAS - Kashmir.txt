@@ -89,6 +89,7 @@ recruit_character = KAS_Hari_Singh #哈里·辛格
 add_ideas = {
 	### 初始民族精神 ###
 	KAS_Uncontrollable_Key #失控的要冲
+	KAS_Disaster_of_DualTrack_Reform #二元改革之灾
 }
 
 set_politics = {

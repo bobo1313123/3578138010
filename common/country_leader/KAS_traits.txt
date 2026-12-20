@@ -1,0 +1,9 @@
+leader_traits ={
+	#领导人特质
+	#荣誉侍从
+	KAS_Page_of_Honour = { 
+		random = no
+		political_power_cost = -0.15
+		stability_factor = -0.05
+	}
+}

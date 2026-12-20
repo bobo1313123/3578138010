@@ -1,0 +1,6 @@
+leader_traits ={
+	#英国派
+	British_Factions = {
+        random = no
+    }
+}

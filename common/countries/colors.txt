@@ -6,6 +6,10 @@ PUK = {
 	color = rgb { 162 109 126 }
 	color_ui = rgb { 138 180 128 }
 }
+HER = {
+	color = rgb { 80 95 206 }
+	color_ui = rgb { 80 95 206 }
+}
 UGA = {
 	color = rgb { 139 0 0 }
 	color_ui = rgb { 139 0 0 }

@@ -1,4 +1,5 @@
 GER	= "countries/Germany.txt"
+HER = "countries/Herat.txt"
 EMZ = "countries/EMZ.txt"
 ENG = "countries/United Kingdom.txt"
 SOV = "countries/Soviet Union.txt"

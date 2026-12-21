@@ -48,6 +48,11 @@ HUN_Hungary_Kingdom = {
 	color = rgb { 171 165 150 }
 	color_ui = rgb { 158 151 137 }
 }
+#哈扎里斯坦
+AFG_Hazaristan = {
+    color = rgb { 22 46 83 }
+	color_ui = rgb { 22 46 83 }
+}
 
 bo_luo_di_sea = {
 	color = rgb { 159 173 141 }

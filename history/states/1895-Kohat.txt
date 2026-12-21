@@ -4,23 +4,23 @@ state = {
 
 	history = {
 		owner = AFG
-		add_core_of = AFG
-		add_core_of = NWF
 		add_core_of = PAK
-		add_core_of = KHL
+        add_core_of = NWF
+		add_claim_by = AFG
+        add_claim_by = KHL
 		victory_points = {
 			15998 5
 		}
 		buildings = {
 			infrastructure = 2
+			industrial_complex = 1
 		}
-		add_claim_by = AFG
 	}
 
 	provinces = {
 		15998 16000 16001 18868
 	}
-manpower = 632017
+    manpower = 632017
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

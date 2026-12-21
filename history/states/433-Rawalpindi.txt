@@ -3,6 +3,16 @@ state = {
 	name = "STATE_433"
 
 	history = {
+        owner = NWF
+		add_core_of = PAK
+        add_core_of = KHL
+        add_core_of = NWF
+		add_claim_by = AFG
+        add_claim_by = KHL
+        buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
 		victory_points = {
 			8022 20
 		}
@@ -12,14 +22,7 @@ state = {
 		victory_points = {
 			18989 4
 		}
-		owner = KHL
-		add_core_of = IND
-		add_core_of = KHL
-		add_core_of = PAK
-		add_extra_state_shared_building_slots = 1
-		buildings = {
-			infrastructure = 2
-		}
+        add_extra_state_shared_building_slots = 1
 	}
 
 	provinces = {

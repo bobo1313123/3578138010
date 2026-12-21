@@ -1,0 +1,52 @@
+ideas = {
+	country = {
+		### 初始民族精神 ###
+		#拉什卡尔
+		NWF_lashkar = {
+			on_add = { log = "[GetLogRoot]: add idea NWF_lashkar" }
+			picture = lashkar
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = 0.25
+				industrial_capacity_factory = -0.25
+				army_core_attack_factor = 0.10
+				army_core_defence_factor = 0.10
+				land_reinforce_rate = 0.005
+				army_non_core_attack_factor = -0.25
+				org_loss_when_moving = 0.10
+			}
+		}
+		#土法兵工厂
+		NWF_clandestine_armsfactory = {
+			on_add = { log = "[GetLogRoot]: add idea NWF_clandestine_armsfactory" }
+			picture = clandestine_armsfactory
+			allowed = { always = no }
+			modifier = {
+				consumer_goods_factor = -0.10
+				production_factory_max_efficiency_factor = -0.15
+				production_factory_efficiency_gain_factor = 0.20
+				experience_loss_factor = 0.15
+				attrition = 0.12
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.35
+					reliability = -0.30
+					instant = yes
+				}
+			}
+		}
+		#《加齐》
+		NWF_Ghazi = {
+			on_add = { log = "[GetLogRoot]: add idea NWF_Ghazi" }
+			picture = Ghazi
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.08
+				war_support_factor = 0.12
+				political_power_gain = 0.10
+				resistance_growth = -0.15
+			}
+		}
+	}
+}

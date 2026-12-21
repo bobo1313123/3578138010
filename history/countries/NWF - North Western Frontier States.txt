@@ -1,0 +1,53 @@
+﻿capital = 928
+oob = "NWF_1935"
+set_stability = 0.21
+set_war_support = 0.63
+starting_train_buffer = 0.45
+set_fuel_ratio = 0.40
+set_research_slots = 2
+set_cosmetic_tag = NWF_jihad #普什图圣战军
+
+### 初始科技 ###
+set_technology = {
+	infantry_weapons = 1
+	tech_support = 1		
+	tech_military_police = 1
+	tech_mountaineers = 1
+	gw_artillery = 1
+	camelry = 1
+	gwtank_chassis = 1
+
+	basic_train = 1
+}
+
+declare_war_on = {
+	target = AFG
+	type = civil_war
+}
+
+### 领导人 ###
+recruit_character = NWF_Mirza_Ali_Wazir #米尔扎里·维齐尔
+
+add_ideas = {
+    ### 初始法案 ###
+    war_economy
+    closed_economy
+    service_by_requirement
+	### 初始民族精神 ###
+	NWF_lashkar #拉什卡尔
+	NWF_clandestine_armsfactory #土法兵工厂
+	NWF_Ghazi #《加齐》
+}
+
+set_politics = {
+	ruling_party = fascism
+	last_election = "1933.2.11"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	tttt = 20
+	fascism = 80
+}
+
+

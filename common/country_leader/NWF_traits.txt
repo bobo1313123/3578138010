@@ -1,0 +1,9 @@
+leader_traits ={
+	#领导人特质
+	#伊皮的苦行僧
+	NWF_Faqir_of_Ipi ={
+		random = no
+		supply_consumption_factor = -0.05
+		no_supply_grace = 10
+	}
+}

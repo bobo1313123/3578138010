@@ -13,9 +13,9 @@ manpower = 314246
 		add_core_of = AFG
 		buildings = {
 			infrastructure = 3
-			air_base = 2
-	industrial_complex = 1
-	arms_factory = 1
+			air_base = 3
+			industrial_complex = 1
+			arms_factory = 1
 		}
 		victory_points = {
 			10737 20

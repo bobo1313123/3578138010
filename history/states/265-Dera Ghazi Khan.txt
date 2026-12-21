@@ -2,12 +2,15 @@ state = {
 	id = 265
 	name = "STATE_265"
 	history = {
-		owner = AFG
-		add_core_of = IND
-		add_core_of = AFG
+		owner = NWF
 		add_core_of = PAK
+        add_core_of = NWF
+		add_claim_by = AFG
+        add_claim_by = KHL
 		buildings = {
 			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
 		}
 		victory_points = {
 			10139 2
@@ -23,7 +26,7 @@ state = {
 	provinces = {
 		10139 7903 16028 1107 16029
 	}
-manpower = 1270294
+    manpower = 1270294
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 }

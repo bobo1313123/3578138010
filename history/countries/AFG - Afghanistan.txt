@@ -7,6 +7,9 @@ set_fuel_ratio = 0.55
 set_research_slots = 2
 load_focus_tree = generic_focus
 
+create_faction = Barakzai_Confederation #巴拉克宰联盟
+add_to_faction = KAN #坎大哈
+
 ### 初始科技 ###
 set_technology = {
 	infantry_weapons = 1

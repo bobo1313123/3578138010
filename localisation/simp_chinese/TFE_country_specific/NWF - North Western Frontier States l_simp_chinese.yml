@@ -11,8 +11,10 @@
 
  NWF_tttt_party: "传统主义伊斯兰运动"
  NWF_tttt_party_long: "传统主义伊斯兰运动"
- NWF_fascism_party: "古兰经仆众"
- NWF_fascism_party_long: "古兰经仆众"
+ NWF_fascism_party: "古兰经仆众（支尔格）"
+ NWF_fascism_party_long: "古兰经仆众（支尔格）"
+ NWF_nazism_party: "古兰经仆众（原教旨）"
+ NWF_nazism_party_long: "古兰经仆众（原教旨）"
 
  NWF_Mirza_Ali_Wazir: "米尔扎里·维齐尔"
  NWF_Mirza_Ali_Wazir_desc: "§Y领袖介绍\n生于：§!§L1897年；英属印度西北边境省北瓦济里斯坦§!\n§Y政治生涯：§L§!"

@@ -24,6 +24,10 @@ declare_war_on = {
 	target = AFG
 	type = civil_war
 }
+declare_war_on = {
+	target = KAN
+	type = civil_war
+}
 
 ### 领导人 ###
 recruit_character = NWF_Mirza_Ali_Wazir #米尔扎里·维齐尔
@@ -46,8 +50,9 @@ set_politics = {
 	elections_allowed = no
 }
 set_popularities = {
-	tttt = 20
-	fascism = 80
+	tttt = 15
+	fascism = 70
+	nazism = 15
 }
 
 

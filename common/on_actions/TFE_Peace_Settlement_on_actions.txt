@@ -167,27 +167,12 @@ on_actions = {
 					    add_core_of = NWF
 					    transfer_state_to = NWF
 				    }
-                    2193 = {
-						remove_core_of = AFG
-					    add_core_of = NWF
-					    transfer_state_to = NWF
-				    }
                     433 = {
 						remove_core_of = AFG
 					    add_core_of = NWF
 					    transfer_state_to = NWF
 				    }
                     1473 = {
-						remove_core_of = AFG
-					    add_core_of = NWF
-					    transfer_state_to = NWF
-				    }
-                    415 = {
-						remove_core_of = AFG
-					    add_core_of = NWF
-					    transfer_state_to = NWF
-				    }
-                    929 = { 
 						remove_core_of = AFG
 					    add_core_of = NWF
 					    transfer_state_to = NWF
@@ -221,6 +206,36 @@ on_actions = {
                         set_cosmetic_tag = AFG_Hazaristan #哈扎里斯坦
                     }
 					set_global_flag = skip_default_capitulation
+				}
+				if = {
+					#圣战军击败坎大哈
+					limit = {
+						FROM = {
+							original_tag = NWF
+						}
+						ROOT = {
+							original_tag = KAN
+						}
+					}
+
+					415 = {
+						remove_core_of = KAN
+						remove_claim_by = AFG
+					    add_core_of = NWF
+					    transfer_state_to = NWF
+				    }
+					929 = {
+						remove_core_of = KAN
+						remove_claim_by = AFG
+					    add_core_of = NWF
+					    transfer_state_to = NWF
+				    }
+					2193 = {
+						remove_core_of = KAN
+						remove_claim_by = AFG
+					    add_core_of = NWF
+					    transfer_state_to = NWF
+				    }
 				}
 				if = {
 					#海德拉巴战胜南印度各邦

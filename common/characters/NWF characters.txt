@@ -10,7 +10,7 @@ characters = {
 		}
 		country_leader = {
 			desc = NWF_Mirza_Ali_Wazir_desc
-			ideology = fascism_small
+			ideology = Islamism
 			traits = {
 				NWF_Faqir_of_Ipi
 			}

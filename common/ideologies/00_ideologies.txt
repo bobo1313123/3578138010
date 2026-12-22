@@ -513,6 +513,10 @@ ideologies = {
 			National_fascism = { #国家法西斯主义
 				can_be_randomly_selected = no
 			}
+			Islamism = { #伊斯兰主义
+				can_be_randomly_selected = no
+				color = { 0 102 0 }
+			}
 		}
 
 		dynamic_faction_names = {
@@ -551,6 +555,10 @@ ideologies = {
 			}
 			anarchism_spanish = { #无政府主义-西班牙
 				can_be_randomly_selected = no
+			}
+			Sufi_Imamism = { #苏菲派伊玛目主义
+				can_be_randomly_selected = no
+				color = { 71  113  97 }
 			}
 		}
 

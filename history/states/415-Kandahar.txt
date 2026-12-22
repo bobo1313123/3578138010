@@ -7,20 +7,24 @@ state = {
 	}
 
 	history = {
-		owner = AFG
-		add_core_of = AFG
+		owner = KAN
+        add_core_of = KAN
+		add_claim_by = AFG
 		victory_points = {
 			5064 10
 		}
 		buildings = {
-			infrastructure = 1
+			infrastructure = 2
+            industrial_complex = 1
+            arms_factory = 1
 		}
+        add_extra_state_shared_building_slots = 1
 	}
 
 	provinces = {
 		5020 5064 14757
 	}
-manpower = 193253
+    manpower = 193253
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

@@ -113,129 +113,54 @@ on_actions = {
 					}
 					set_global_flag = skip_default_capitulation
 				}
-                if = {
-					#圣战军击败阿富汗王国
+				if = {
+					#圣战军被击败
 					limit = {
-						FROM = {
+						ROOT = {
 							original_tag = NWF
 						}
+					}
+                    
+					set_global_flag = skip_default_capitulation
+				}
+                if = {
+					#喀布尔被击败
+					limit = {
 						ROOT = {
 							original_tag = AFG
 						}
 					}
-                    1889 = { 
-						remove_claim_by = AFG
-					    transfer_state_to = NWF
-				    }
-					1890 = { 
-						remove_claim_by = AFG
-					    transfer_state_to = NWF
-				    }
-                    442 = { 
-						remove_claim_by = AFG
-					    transfer_state_to = NWF
-				    }
-                    1895 = { 
-						remove_claim_by = AFG
-					    transfer_state_to = NWF
-				    }
-                    1896 = { 
-						remove_claim_by = AFG
-					    transfer_state_to = NWF
-				    }
-                    1897 = { 
-						remove_claim_by = AFG
-					    transfer_state_to = NWF
-				    }
-                    267 = {
-						remove_core_of = AFG
-					    add_core_of = NWF
-					    transfer_state_to = NWF
-				    }
-                    1883 = {
-						remove_core_of = AFG
-					    add_core_of = NWF
-					    transfer_state_to = NWF
-				    }
-                    1898 = {
-						remove_core_of = AFG
-					    add_core_of = NWF
-					    transfer_state_to = NWF
-				    }
-                    1469 = {
-						remove_core_of = AFG
-					    add_core_of = NWF
-					    transfer_state_to = NWF
-				    }
-                    433 = {
-						remove_core_of = AFG
-					    add_core_of = NWF
-					    transfer_state_to = NWF
-				    }
-                    1473 = {
-						remove_core_of = AFG
-					    add_core_of = NWF
-					    transfer_state_to = NWF
-				    }
-					FROM = {
-						white_peace = ROOT
-                        set_autonomy = {
-							target = ROOT
-							autonomous_state = autonomy_Indian_state
-							freedom_level = 0.3
+					if = {
+						limit = {
+							country_exists = KAN
 						}
-						set_capital = {
-							state = 1896
+						KAN = {
+							set_major = yes
+                        	set_faction_leader = yes
 						}
-                        set_cosmetic_tag = NWF_Pakhtunistan #普什图尼斯坦
+						AFG = {
+							set_major = no
+							leave_faction = yes
+						}
 					}
-                    ROOT = {
-                        add_popularity = {
-							ideology = tttt
-							popularity = 0.6
-						}
-						set_politics = {	
-							ruling_party = tttt
-							last_election = "1931.6.3"
-							election_frequency = 48
-							elections_allowed = no
-						}
-						set_capital = {
-							state = 1884
-						}
-                        set_cosmetic_tag = AFG_Hazaristan #哈扎里斯坦
-                    }
 					set_global_flag = skip_default_capitulation
 				}
 				if = {
-					#圣战军击败坎大哈
+					#坎大哈被击败
 					limit = {
-						FROM = {
-							original_tag = NWF
-						}
 						ROOT = {
 							original_tag = KAN
 						}
 					}
-
-					415 = {
-						remove_core_of = KAN
-						remove_claim_by = AFG
-					    add_core_of = NWF
-					    transfer_state_to = NWF
-				    }
-					929 = {
-						remove_core_of = KAN
-						remove_claim_by = AFG
-					    add_core_of = NWF
-					    transfer_state_to = NWF
-				    }
-					2193 = {
-						remove_core_of = KAN
-						remove_claim_by = AFG
-					    add_core_of = NWF
-					    transfer_state_to = NWF
-				    }
+                    if = {
+						limit = {
+							country_exists = AFG
+						}
+						KAN = {
+							leave_faction = yes
+						}
+					}
+					set_global_flag = skip_default_capitulation
 				}
 				if = {
 					#海德拉巴战胜南印度各邦

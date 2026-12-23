@@ -4,6 +4,7 @@ state = {
 
 	history = {
         owner = AFG
+		controller = NWF
 		add_core_of = PAK
         add_core_of = NWF
 		add_claim_by = AFG

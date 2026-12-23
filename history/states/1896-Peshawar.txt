@@ -1,14 +1,12 @@
 state = {
 	id = 1896
 	name = "STATE_1896"
-	provinces = {
-		12717
-	}
 	resources = {
 		chromium = 23
 	}
 	history = {
 		owner = AFG
+		controller = NWF	
 		add_core_of = NWF
 		add_core_of = PAK
         add_claim_by = AFG
@@ -20,6 +18,9 @@ state = {
 			infrastructure = 2
 			air_base = 2
 		}
+	}
+	provinces = {
+		12717
 	}
     manpower = 1310972
 	buildings_max_level_factor = 1.000

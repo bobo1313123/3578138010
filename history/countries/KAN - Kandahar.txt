@@ -6,6 +6,7 @@ starting_train_buffer = 0.45
 set_fuel_ratio = 0.50
 set_research_slots = 2
 load_focus_tree = generic_focus
+set_major = yes
 
 ### 初始科技 ###
 set_technology = {

@@ -112,7 +112,7 @@ units = {
     }
     division = {
     	name = "骆驼骑兵团"
-    	location = 15998
+    	location = 18993
     	division_template = "山地骑军"
     	start_experience_factor = 0.75
     	start_equipment_factor = 0.85

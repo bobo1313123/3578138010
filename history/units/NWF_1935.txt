@@ -1,0 +1,162 @@
+division_template = {
+	name = "拉什卡尔"
+	regiments = {
+		irregular_infantry = { x = 0 y = 0 }
+		irregular_infantry = { x = 0 y = 1 }
+		irregular_infantry = { x = 0 y = 2 }
+		irregular_infantry = { x = 1 y = 0 }
+		irregular_infantry = { x = 1 y = 1 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "山地骑军"
+	regiments = {
+		camelry = { x = 0 y = 0 }
+		camelry = { x = 0 y = 1 }
+		camelry = { x = 0 y = 2 }
+		camelry = { x = 1 y = 0 }
+		camelry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+division_template = {
+	name = "骆驼火炮队"
+	regiments = {
+		camelry = { x = 0 y = 0 }
+		camelry = { x = 0 y = 1 }
+		camelry = { x = 0 y = 2 }
+		camelry = { x = 1 y = 0 }
+		camelry = { x = 1 y = 1 }
+		camelry = { x = 1 y = 2 }
+		camelry = { x = 0 y = 3 }
+		mot_artillery_brigade = { x = 2 y = 0 }
+		mot_artillery_brigade = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		logistics_company = { x = 0 y = 1 }
+		artillery = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "山地团"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+	}
+	support = {
+		rangers_support = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "萨尔·特里"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+}
+units = {
+	division = {
+		name = "前锋"
+		location = 16003
+		division_template = "拉什卡尔"
+		start_experience_factor = 0.65
+		start_equipment_factor = 0.85
+	}
+    division = {
+		name = "前锋"
+		location = 4998
+		division_template = "拉什卡尔"
+		start_experience_factor = 0.65
+		start_equipment_factor = 0.85
+	}
+    division = {
+		name = "前锋"
+		location = 4990
+		division_template = "拉什卡尔"
+		start_experience_factor = 0.65
+		start_equipment_factor = 0.85
+	}
+    division = {
+		name = "前锋"
+		location = 8022
+		division_template = "拉什卡尔"
+		start_experience_factor = 0.65
+		start_equipment_factor = 0.85
+	}
+    division = {
+		name = "前锋"
+		location = 7847
+		division_template = "拉什卡尔"
+		start_experience_factor = 0.65
+		start_equipment_factor = 0.85
+	}
+    division = {
+    	name = "骆驼骑兵团"
+    	location = 13229
+    	division_template = "山地骑军"
+    	start_experience_factor = 0.75
+    	start_equipment_factor = 0.85
+    }
+    division = {
+    	name = "骆驼骑兵团"
+    	location = 18993
+    	division_template = "山地骑军"
+    	start_experience_factor = 0.75
+    	start_equipment_factor = 0.85
+    }
+    division = {
+    	name = "骆驼骑兵团"
+    	location = 18899
+    	division_template = "山地骑军"
+    	start_experience_factor = 0.70
+    	start_equipment_factor = 0.8
+    }
+    division = {
+	    name = "破阵骑"
+	    location = 15997
+	    division_template = "骆驼火炮队"
+	    start_experience_factor = 0.8
+	    start_equipment_factor = 1
+    }
+    division = {
+	    name = "破阵骑"
+	    location = 10173
+	    division_template = "骆驼火炮队"
+	    start_experience_factor = 0.8
+	    start_equipment_factor = 1
+    }
+    division = {
+    	name = "山地兵团"
+	    location = 16002
+    	division_template = "山地团"
+    	start_experience_factor = 0.8
+    	start_equipment_factor = 1
+    }
+    division = {
+    	name = "山地兵团"
+	    location = 1978
+    	division_template = "山地团"
+    	start_experience_factor = 0.8
+    	start_equipment_factor = 1
+    }
+    division = {
+    	name = "萨尔·特里"
+    	location = 12717
+    	division_template = "萨尔·特里"
+    	start_experience_factor = 0.9
+    	start_equipment_factor = 1
+    }
+}

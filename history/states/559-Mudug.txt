@@ -3,11 +3,11 @@ state = {
 	name = "STATE_559"
 
 	history = {
-		owner = BOG
-		add_core_of = IEA
+		owner = SOM
 		add_core_of = SOM
 		buildings = {
 			infrastructure = 1
+			industrial_complex = 1
 			air_base = 1
 		}
 		victory_points = {
@@ -18,7 +18,7 @@ state = {
 	provinces = {
 		1964 2020 5065 12840 15541 15542 17912
 	}
-manpower = 363256
+    manpower = 363256
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

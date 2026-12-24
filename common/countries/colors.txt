@@ -6,6 +6,14 @@ PUK = {
 	color = rgb { 162 109 126 }
 	color_ui = rgb { 138 180 128 }
 }
+HER = {
+	color = rgb { 80 95 206 }
+	color_ui = rgb { 80 95 206 }
+}
+UGA = {
+	color = rgb { 139 0 0 }
+	color_ui = rgb { 139 0 0 }
+}
 HYD = {
 	color = rgb { 132 157 149 }
 	color_ui = rgb { 117 145 136 }
@@ -58,14 +66,17 @@ LUX = {
 	color = rgb { 91 164 166 }
 	color_ui = rgb { 82 150 152 }
 }
-BEL = { color 	 = rgb { 181 143 77 }
-		color_ui = rgb { 166 130 69 }
-	  }
-HOL = {	color = rgb { 163 142 129 }
-		color_ui = rgb { 152 128 114 }
+BEL = {
+	color = rgb { 181 143 77 }
+	color_ui = rgb { 166 130 69 }
 }
-CZE = {	color = rgb { 171 165 153 }
-color_ui = rgb { 158 151 137 }
+HOL = {
+	color = rgb { 163 142 129 }
+	color_ui = rgb { 152 128 114 }
+}
+CZE = {	
+	color = rgb { 171 165 153 }
+	color_ui = rgb { 158 151 137 }
 }
 POL = {
 	color = rgb { 162 109 126 }
@@ -963,6 +974,16 @@ NMX = {
 	color_ui = rgb { 92 124 158 }
 }
 
+NAJ = {
+	color = rgb { 168 138 92 }
+	color_ui = rgb { 150 122 80 }
+}
+
+ACC = {
+	color = rgb { 120 138 96 }
+	color_ui = rgb { 105 122 84 }
+}
+
 SCF = {
 	color = rgb { 55 138 118 }
 	color_ui = rgb { 50 125 107 }
@@ -1055,8 +1076,8 @@ TWQ = {
 	color_ui = rgb { 164 100 116 }
 }
 BBR = {
-	color = rgb { 148 78 78 }
-	color_ui = rgb { 135 71 71 }
+	color = rgb { 0 0 0 }
+	color_ui = rgb { 0 0 0 }
 }
 FUJ = {
     color = rgb { 87 92 142 }

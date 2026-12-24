@@ -5,20 +5,20 @@ state = {
 		7847 4990
 	}
 	history = {
-		owner = AFG
-		add_core_of = AFG
-		add_core_of = NWF
+		owner = NWF
 		add_core_of = PAK
-		add_core_of = KHL
+        add_core_of = NWF
+		add_claim_by = AFG
+        add_claim_by = KHL
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+		}
 		victory_points = {
 			7847 1
 		}
-		buildings = {
-			infrastructure = 1
-		}
-		add_claim_by = AFG
 	}
-manpower = 32244
+    manpower = 32244
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 }

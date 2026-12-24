@@ -3,18 +3,18 @@ state = {
 	name = "STATE_442"
 
 	history = {
-		owner = AFG
-		add_core_of = AFG
-		add_core_of = NWF
+        owner = AFG
+		controller = NWF
 		add_core_of = PAK
-		add_core_of = KHL
+        add_core_of = NWF
+		add_claim_by = AFG
+        add_claim_by = KHL
 		buildings = {
 			infrastructure = 1
 		}
 		victory_points = {
 			16003 3
 		}
-		add_claim_by = AFG
 	}
 
 	resources = {
@@ -24,7 +24,7 @@ state = {
 	provinces = {
 		16003 4998
 	}
-manpower = 133815
+    manpower = 133815
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 }

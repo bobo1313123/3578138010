@@ -13,7 +13,6 @@ state = { #Population Done
 		owner = CZE
 		add_core_of = CZE
 		add_claim_by = AUS
-		add_claim_by = GER
 		victory_points = {
 			3583 4
 		}
@@ -38,5 +37,7 @@ state = { #Population Done
 		}
 	}
 
-	provinces = { 9555 424 6470 3585 3418 11432 469 11401 11414 421 3414 3583 6485 }
+	provinces = {
+		421 424 469 3414 3418 3583 3585 6470 6485 7857 9555 11401 11414 11432
+	}
 }

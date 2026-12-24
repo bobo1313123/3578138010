@@ -21,10 +21,13 @@ state = {
 		victory_points = {
 			15983 3
 		}
+		victory_points = {
+			11456 10
+		}
 	}
 
 	provinces = {
-		3262 6496 6500 11562 15983 18109
+		3262 6496 6500 11456 11562 15983 18109
 	}
 	manpower = 1876133
 	buildings_max_level_factor = 1.000

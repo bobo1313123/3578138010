@@ -1,0 +1,106 @@
+division_template = {
+	name = "兄弟军"
+	template_counter = 99
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		logistics_company = { x = 0 y = 1 }
+		field_hospital = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "奋战骑军"
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 0 y = 2 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "远征分队"
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		light_armor = { x = 2 y = 0 }
+		light_armor = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+units = {
+	division = {
+		name = "沙特兄弟"
+		location = 10789
+		division_template = "兄弟军"
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.75
+	}
+    division = {
+		name = "波斯兄弟"
+		location = 14757
+		division_template = "兄弟军"
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.75
+	}
+    division = {
+		name = "舍迈尔山兄弟"
+		location = 5020
+		division_template = "兄弟军"
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.75
+	}
+    division = {
+		name = "利比亚兄弟"
+		location = 5020
+		division_template = "兄弟军"
+		start_experience_factor = 0.45
+		start_equipment_factor = 0.75
+	}
+    division = {
+    	name = "伊拉克奋战"
+    	location = 15974
+    	division_template = "奋战骑军"
+    	start_experience_factor = 0.6
+    	start_equipment_factor = 0.60
+    }
+    division = {
+    	name = "埃及奋战"
+    	location = 18623
+    	division_template = "奋战骑军"
+    	start_experience_factor = 0.6
+    	start_equipment_factor = 0.60
+    }
+    division = {
+    	name = "教导部队"
+    	location = 18631
+    	division_template = "远征分队"
+    	start_experience_factor = 0.75
+    	start_equipment_factor = 0.55
+		force_equipment_variants = {
+			motorized_equipment_1 = {
+				owner = GER
+			}
+			support_equipment_1 = {
+				owner = SOV
+			}
+			light_tank_chassis_1 = {
+				owner = ENG version_name = "Light Tank Mk. IV"
+			}
+		}
+    }
+}

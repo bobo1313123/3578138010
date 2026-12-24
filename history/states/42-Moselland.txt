@@ -12,9 +12,7 @@ state = {
 		add_core_of = RHI
 		add_core_of = PRE
 		add_core_of = SPT
-		victory_points = {
-			529 3
-		}
+		
 		victory_points = {
 			9575 10
 		}
@@ -27,7 +25,7 @@ state = {
 	}
 
 	provinces = {
-		529 3423 9575 11435 11470 11494 15849 15852
+		3423 9575 11435 11470 11494 15849 15852
 	}
 	manpower = 1512732
 	buildings_max_level_factor = 1.000

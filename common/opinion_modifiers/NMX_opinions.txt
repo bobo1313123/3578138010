@@ -1,0 +1,8 @@
+opinion_modifiers = {
+	NMX_anti_mexico = { #根深蒂固的对外民族矛盾：对墨西哥的评价
+		value = -150
+	}
+	NMX_anti_usa = { #根深蒂固的对外民族矛盾：对美利坚联邦共和国的评价
+		value = -100
+	}
+}

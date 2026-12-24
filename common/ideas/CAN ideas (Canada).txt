@@ -1,0 +1,51 @@
+ideas = {
+	country = {
+		#贸易平衡政策
+		CAN_trade_balance_policy = {
+			on_add = { log = "[GetLogRoot]: add idea CAN_trade_balance_policy" }
+			picture = generic_foreign_capital
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.075
+				trade_laws_cost_factor = -0.15
+			}
+			targeted_modifier = {
+				tag = USA
+				trade_cost_for_target_factor = -0.10
+			}
+			targeted_modifier = {
+				tag = CSA
+				trade_cost_for_target_factor = -0.10
+			}
+		}
+		#新大陆斡旋者
+		CAN_new_world_mediator = {
+			on_add = { log = "[GetLogRoot]: add idea CAN_new_world_mediator" }
+			picture = generic_flexible_foreign_policy
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				trade_laws_cost_factor = -0.15	
+				mobilization_speed = -0.05
+				production_speed_bunker_factor = -0.12
+				production_speed_coastal_bunker_factor = -0.12
+				production_speed_anti_air_building_factor = -0.12
+				justify_war_goal_time = 0.15
+				stability_factor = 0.04
+			}
+		}
+		#新枫叶之军
+		CAN_new_maple_army = {
+			on_add = { log = "[GetLogRoot]: add idea CAN_new_maple_army" }
+			picture = generic_infantry_bonus
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.02
+				army_defence_factor = 0.02
+				experience_gain_army_factor = 0.05
+			}
+		}
+	}
+}

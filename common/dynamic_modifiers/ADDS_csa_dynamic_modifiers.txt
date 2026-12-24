@@ -6,3 +6,9 @@ CSA_west_slave_baodong_dm = {
 	state_production_speed_infrastructure_factor = -0.5
 	
 }
+
+CSA_northern_broadcast_dm = {
+	enable = { always = yes }
+	icon = GFX_modifier_generic_sabotage
+	war_support_weekly = -0.0035
+}

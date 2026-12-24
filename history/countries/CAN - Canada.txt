@@ -32,6 +32,13 @@ set_technology = {
 ### 领导人 ###
 recruit_character = CAN_Mackenzie_King #威廉·莱昂·麦肯齐·金
 
+### 初始民族精神 ###
+add_ideas = {
+	CAN_trade_balance_policy #贸易平衡政策
+	CAN_new_world_mediator #新大陆斡旋者
+	CAN_new_maple_army #新枫叶之军
+}
+
 set_politics = {
 	ruling_party = Liberalism
 	last_election = "1935.10.14"
@@ -53,7 +60,11 @@ set_popularities = {
 }
 
 
-
+set_autonomy = {
+	target = ACC
+	autonomous_state = Autonomous_state
+	freedom_level = 0.5
+}
 
 
 

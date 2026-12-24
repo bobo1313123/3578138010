@@ -1,0 +1,72 @@
+on_actions = { 
+	on_startup = {
+		effect = {
+			POL = { #波兰的开局执政联盟
+				set_temp_variable = { coalition_partner_var = token:Socialism }
+				add_to_coalition = yes
+				set_temp_variable = { coalition_partner_var = token:Liberalism }
+				add_to_coalition = yes
+				set_temp_variable = { coalition_partner_var = token:tttt }
+				add_to_coalition = yes
+			}
+			CAN = { #加拿大的开局执政联盟
+				set_temp_variable = { coalition_partner_var = token:Democracy }
+				add_to_coalition = yes
+			}
+			COL = { #大哥伦比亚联邦共和国的开局执政联盟
+				set_temp_variable = { coalition_partner_var = token:communism } 
+				add_to_coalition = yes
+				set_temp_variable = { coalition_partner_var = token:Socialism }
+				add_to_coalition = yes
+			}
+			DOM = { #多米尼加共和国的开局执政联盟 
+				set_temp_variable = { coalition_partner_var = token:Democracy } 
+				add_to_coalition = yes
+				set_temp_variable = { coalition_partner_var = token:Conservatism }
+				add_to_coalition = yes
+				set_temp_variable = { coalition_partner_var = token:Authoritarianism } 
+				add_to_coalition = yes
+				set_temp_variable = { coalition_partner_var = token:tttt } 
+				add_to_coalition = yes
+				set_temp_variable = { coalition_partner_var = token:nazism } 
+				add_to_coalition = yes
+			}
+			EGY = { #埃及的开局执政联盟
+				set_temp_variable = { coalition_partner_var = token:Liberalism }
+				add_to_coalition = yes
+				set_temp_variable = { coalition_partner_var = token:Democracy }
+				add_to_coalition = yes
+				set_temp_variable = { coalition_partner_var = token:Conservatism }
+				add_to_coalition = yes
+			}
+			JOR = { #约旦的开局执政联盟
+				set_temp_variable = { coalition_partner_var = token:Conservatism }
+				add_to_coalition = yes
+				set_temp_variable = { coalition_partner_var = token:Authoritarianism }
+				add_to_coalition = yes
+				set_temp_variable = { coalition_partner_var = token:fascism }
+				add_to_coalition = yes
+			}
+			SYR = { #叙利亚的开局执政联盟
+				set_temp_variable = { coalition_partner_var = token:Conservatism }
+				add_to_coalition = yes
+				set_temp_variable = { coalition_partner_var = token:Authoritarianism }
+				add_to_coalition = yes
+			}
+			FRM = { #自由人的开局执政联盟
+				set_temp_variable = { coalition_partner_var = token:communism }
+				add_to_coalition = yes
+				set_temp_variable = { coalition_partner_var = token:Progressivism }
+				add_to_coalition = yes
+				set_temp_variable = { coalition_partner_var = token:Liberalism }
+				add_to_coalition = yes
+			}
+			MEX = { #墨西哥的开局执政联盟
+				set_temp_variable = { coalition_partner_var = token:Progressivism }
+				add_to_coalition = yes
+				set_temp_variable = { coalition_partner_var = token:communism }
+				add_to_coalition = yes
+			}
+		}
+	}
+}

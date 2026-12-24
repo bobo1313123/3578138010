@@ -1,0 +1,9 @@
+leader_traits ={ 
+	#领导人特质
+	#萨卡维
+	HER_Saqqaw = { 
+		random = no
+		stability_factor = -0.10
+		industrial_capacity_factory = -0.05
+	}
+}

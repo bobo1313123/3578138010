@@ -26,6 +26,9 @@ state = {
 		victory_points = {
 			18141 5
 		}
+		victory_points = {
+			3512 20
+		}
 		buildings = {
 			infrastructure = 3
 	industrial_complex = 2
@@ -33,7 +36,7 @@ state = {
 	}
 
 	provinces = {
-		405 3355 6622 9509 11346 11431 15823 15853 15854 18141
+		405 3355 3512 6622 9509 11346 11431 15823 15853 15854 18141 18143
 	}
 	manpower = 2852753
 	buildings_max_level_factor = 1.000

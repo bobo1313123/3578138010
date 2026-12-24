@@ -1,38 +1,99 @@
 capital = 376
+oob = "NMX_1935"
 
 set_stability = 0.5
 set_war_support = 0.25
+
 # Starting tech
 set_technology = {
 	infantry_weapons = 1
 	gw_artillery = 1
 	interwar_antiair = 1
-	
-	
+
 	basic_train = 1
 }
+
 ### 领导人 ###
-recruit_character = NMX_Gilberto_Augusto_Abreu
+recruit_character = NMX_White_Parker #怀特·帕克
 
-
+### 初始民族精神 ###
 add_ideas = {
-	NMX_black_youxing
+	NMX_indian_war_tradition #印第安战魂传统
+	NMX_rooted_foreign_conflict #根深蒂固的对外民族矛盾
+	NMX_drug_flood #毒品严重泛滥
 }
 
 set_politics = {
-	ruling_party = nazism 
+	ruling_party = Conservatism
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	nazism = 84
-	Conservatism = 10
-	Authoritarianism = 6
+	communism = 4
+	Socialism = 3
+	Progressivism = 5
+	Liberalism = 6
+	Democracy = 5
+	Conservatism = 39
+	Authoritarianism = 8
+	tttt = 8
+	fascism = 11
+	nazism = 11
 }
 
+### 政党 ###
+set_party_name = {
+	ideology = communism_small
+	name = NMX_red_guerrillas
+	long_name = NMX_red_guerrillas
+}
+set_party_name = {
+	ideology = socialism_small
+	name = NMX_comanche_revolutionary_marxist
+	long_name = NMX_comanche_revolutionary_marxist
+}
+set_party_name = {
+	ideology = progressivism_small
+	name = NMX_comanche_revolutionary_parliamentary
+	long_name = NMX_comanche_revolutionary_parliamentary
+}
+set_party_name = {
+	ideology = liberalism_small
+	name = NMX_comanche_national_autonomy_committee
+	long_name = NMX_comanche_national_autonomy_committee
+}
+set_party_name = {
+	ideology = democracy_small
+	name = NMX_comanche_national_autonomy_committee
+	long_name = NMX_comanche_national_autonomy_committee
+}
+set_party_name = {
+	ideology = NMX_national_conservatism
+	name = NMX_comanche_autonomy_council
+	long_name = NMX_comanche_autonomy_council
+}
+set_party_name = {
+	ideology = authoritarianism_small
+	name = NMX_quanah_comanche_party_left
+	long_name = NMX_quanah_comanche_party_left
+}
+set_party_name = {
+	ideology = tttt_small
+	name = NMX_quanah_comanche_party_right
+	long_name = NMX_quanah_comanche_party_right
+}
+set_party_name = {
+	ideology = fascism_small
+	name = NMX_confederate_foreign_delegation
+	long_name = NMX_confederate_foreign_delegation
+}
+set_party_name = {
+	ideology = nazism_small
+	name = NMX_quanah_comanche_party_elders
+	long_name = NMX_quanah_comanche_party_elders
+}
 
 ### VARIANTS ###
 # 1936 Start #
-

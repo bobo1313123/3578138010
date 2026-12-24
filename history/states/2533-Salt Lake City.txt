@@ -1,0 +1,26 @@
+state = {
+	id = 2533
+	name = "STATE_2533"
+
+	history = {
+		owner = NAJ
+		add_core_of = NAJ
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 2
+		}
+		victory_points = {
+			4865 15
+		}
+		victory_points = {
+			10582 3
+		}
+	}
+
+	provinces = {
+		1663 4865 10582 10651 13153 17287
+	}
+	manpower = 120000
+	buildings_max_level_factor = 1.000
+	state_category = city
+}

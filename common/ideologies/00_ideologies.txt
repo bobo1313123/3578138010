@@ -300,6 +300,9 @@ ideologies = {
 		types = {
 			Conservatism_small = {
 			}
+			NMX_national_conservatism = { #民族保守主义
+				can_be_randomly_selected = no
+			}
 			Britain_Conservatism = {
 				can_be_randomly_selected = no
 			}
@@ -417,6 +420,12 @@ ideologies = {
 
 			tttt_small ={
 			}
+			NAJ_national_armed = { #民族武装
+				can_be_randomly_selected = no
+			}
+			ACC_colonial_military_junta = { #殖民军政府
+				can_be_randomly_selected = no
+			}
 			Wilhelm_II_ideologies = {
 				can_be_randomly_selected = no
 			}
@@ -466,10 +475,11 @@ ideologies = {
 		faction_impact_on_world_tension = 1.0
 
 		rules = {
-			can_force_government = yes
-			can_send_volunteers = yes
-			can_puppet = yes
+			can_force_government = no
+			can_puppet = no
 			can_join_factions = no
+			can_create_factions = no
+			can_send_volunteers = yes
 		}
 
 		can_collaborate = yes
@@ -503,6 +513,10 @@ ideologies = {
 			National_fascism = { #国家法西斯主义
 				can_be_randomly_selected = no
 			}
+			Islamism = { #伊斯兰主义
+				can_be_randomly_selected = no
+				color = { 0 102 0 }
+			}
 		}
 
 		dynamic_faction_names = {
@@ -519,10 +533,11 @@ ideologies = {
 		faction_impact_on_world_tension = 1.0
 
 		rules = {
-			can_force_government = yes
-			can_send_volunteers = yes
-			can_puppet = yes
+			can_force_government = no
+			can_puppet = no
 			can_join_factions = no
+			can_create_factions = no
+			can_send_volunteers = yes
 		}
 
 		can_collaborate = yes
@@ -540,6 +555,10 @@ ideologies = {
 			}
 			anarchism_spanish = { #无政府主义-西班牙
 				can_be_randomly_selected = no
+			}
+			Sufi_Imamism = { #苏菲派伊玛目主义
+				can_be_randomly_selected = no
+				color = { 71  113  97 }
 			}
 		}
 

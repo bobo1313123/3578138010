@@ -1,0 +1,27 @@
+division_template = {
+	name = "纳瓦霍步兵团"
+	is_locked = no
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	division = {
+		name = "纳瓦霍第1步兵团"
+		location = 4865
+		division_template = "纳瓦霍步兵团"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+	division = {
+		name = "纳瓦霍第2步兵团"
+		location = 4865
+		division_template = "纳瓦霍步兵团"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.6
+		start_manpower_factor = 0.6
+	}
+}

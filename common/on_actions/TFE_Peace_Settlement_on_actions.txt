@@ -45,10 +45,9 @@ on_actions = {
 				}
 				set_global_flag = war_won
 				if = {
-					#初始战争不显示
 					limit = {
 						FROM = {
-							original_tag = ARI
+							original_tag = UTA
 						}
 						ROOT = {
 							original_tag = BBR
@@ -78,13 +77,13 @@ on_actions = {
 						country_event = { 
 							id = tfe_norita_history.1 days = 3
 						}
-						if = {
-							limit = { 
-								NOT = { country_exists = ITA }
-							}
-							news_event = { 
-								id = news_norita.1 days = 2
-							}
+					}
+                    if = {
+						limit = { 
+							NOT = { country_exists = ITA }
+						}
+						news_event = { 
+							id = news_norita.1 days = 2
 						}
 					}
 					set_global_flag = skip_default_capitulation
@@ -103,13 +102,62 @@ on_actions = {
 						country_event = { 
 							id = tfe_norita_history.2 days = 3
 						}
-						if = {
-							limit = { 
-								NOT = { country_exists = TTS }
-							}
-							news_event = { 
-								id = news_norita.1 days = 2
-							}
+					}
+                    if = {
+						limit = { 
+							NOT = { country_exists = TTS }
+						}
+						news_event = { 
+							id = news_norita.1 days = 2
+						}
+					}
+					set_global_flag = skip_default_capitulation
+				}
+				if = {
+					#圣战军被击败
+					limit = {
+						ROOT = {
+							original_tag = NWF
+						}
+					}
+                    
+					set_global_flag = skip_default_capitulation
+				}
+                if = {
+					#喀布尔被击败
+					limit = {
+						ROOT = {
+							original_tag = AFG
+						}
+					}
+					if = {
+						limit = {
+							country_exists = KAN
+						}
+						KAN = {
+							set_major = yes
+                        	set_faction_leader = yes
+						}
+						AFG = {
+							set_major = no
+							leave_faction = yes
+						}
+					}
+					set_global_flag = skip_default_capitulation
+				}
+				if = {
+					#坎大哈被击败
+					limit = {
+						ROOT = {
+							original_tag = KAN
+						}
+					}
+                    if = {
+						limit = {
+							country_exists = AFG
+						}
+						KAN = {
+							leave_faction = yes
 						}
 					}
 					set_global_flag = skip_default_capitulation

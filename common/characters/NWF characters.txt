@@ -1,0 +1,20 @@
+characters = {
+	#领导人
+	#米尔扎里·维齐尔
+	NWF_Mirza_Ali_Wazir = {
+		name = NWF_Mirza_Ali_Wazir
+		portraits = {
+			civilian = {
+				large = GFX_NWF_Mirza_Ali_Wazir_large
+			}
+		}
+		country_leader = {
+			desc = NWF_Mirza_Ali_Wazir_desc
+			ideology = Islamism
+			traits = {
+				NWF_Faqir_of_Ipi
+			}
+		}
+	}
+
+}

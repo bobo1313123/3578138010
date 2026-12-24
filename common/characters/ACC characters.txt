@@ -1,0 +1,15 @@
+characters = {
+	#亨利·克里勒
+	ACC_Henry_Criller = {
+		name = ACC_Henry_Criller
+		#portraits = {
+		#	civilian = {
+		#		large = GFX_ACC_Henry_Criller_large
+		#	}
+		#}
+		country_leader = {
+			desc = ACC_Henry_Criller_desc
+			ideology = ACC_colonial_military_junta
+		}
+	}
+}

@@ -102,4 +102,20 @@ SpriteTypes = {
 		name = "GFX_goal_USA_Permanent_Readiness_Plan"
 		texturefile = "gfx/interface/goals/USA/USA_Permanent_Readiness_Plan.png"
 	}
+	spriteType = { #压制极端主义思潮
+		name = "GFX_goal_USA_Suppress_Extremist_Ideologies"
+		texturefile = "gfx/interface/goals/USA/USA_Suppress_Extremist_Ideologies.png"
+	}
+	spriteType = { #放松政治管制
+		name = "GFX_goal_USA_Relax_Political_Controls"
+		texturefile = "gfx/interface/goals/USA/USA_Relax_Political_Controls.png"
+	}
+	spriteType = { #扩大总统办公室
+		name = "GFX_goal_USA_Expand_the_Office_of_the_President"
+		texturefile = "gfx/interface/goals/USA/USA_Expand_the_Office_of_the_President.png"
+	}
+	spriteType = { #民主政治
+		name = "GFX_goal_USA_Democratic_Politics"
+		texturefile = "gfx/interface/goals/USA/USA_Democratic_Politics.png"
+	}
 }

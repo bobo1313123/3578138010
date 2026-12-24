@@ -520,11 +520,28 @@ spriteTypes = {
 		name = "GFX_HYD_Sarfaraz_Ali_Khan_large"
 		texturefile = "gfx/leaders/HYD/HYD_Sarfaraz_Ali_Khan.png"
 	}
+	#查谟和克什米尔王国
+	spriteType = { #哈里·辛格
+		name = "GFX_KAS_Hari_Singh_large"
+		texturefile = "gfx/leaders/KAS/KAS_Hari_Singh.png"
+	}
 	#阿富汗
 	#领导人
 	spriteType = { #哈比布拉汗·巴拉克扎伊
 		name = "GFX_AFG_Habibullah_Khan_large"
 		texturefile = "gfx/leaders/AFG/AFG_Habibullah_Khan.png"
+	}
+	#普什图尼斯坦
+	#领导人
+	spriteType = { #米尔扎里·维齐尔
+		name = "GFX_NWF_Mirza_Ali_Wazir_large"
+		texturefile = "gfx/leaders/NWF/NWF_Mirza_Ali_Wazir.png"
+	}
+	#坎大哈
+	#领导人
+	spriteType = { #纳斯鲁拉·汗
+		name = "GFX_KAN_Nasrullah_Khan_large"
+		texturefile = "gfx/leaders/KAN/KAN_Nasrullah_Khan.png"
 	}
 	### 中东大区 ###
 	#奥斯曼帝国
@@ -802,4 +819,19 @@ spriteTypes = {
 		name = "GFX_URG_Carlos_Domingo_Marx_large"
 		texturefile = "gfx/leaders/URG/URG_Carlos_Domingo_Marx.dds"
 	}
+	#科曼奇族自治国
+	#spriteType = { #怀特·帕克
+	#	name = "GFX_NMX_White_Parker_large"
+	#	texturefile = "gfx/leaders/NMX/NMX_White_Parker.png"
+	#}
+	#加属美利坚租界
+	#spriteType = { #亨利·克里勒
+	#	name = "GFX_ACC_Henry_Criller_large"
+	#	texturefile = "gfx/leaders/ACC/ACC_Henry_Criller.png"
+	#}
+	#纳瓦霍自治邦
+	#spriteType = { #切斯特·卡尔·琼斯
+	#	name = "GFX_NAJ_Chester_Carl_Jones_large"
+	#	texturefile = "gfx/leaders/NAJ/NAJ_Chester_Carl_Jones.png"
+	#}
 }

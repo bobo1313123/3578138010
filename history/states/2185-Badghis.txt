@@ -3,9 +3,9 @@ state = {
 	name = "STATE_2185"
 
 	history = {
-		owner = AFG
-		add_core_of = AFG
-		add_core_of = TMS
+		owner = HER
+        add_core_of = HER
+        add_claim_by = AFG
 		buildings = {
 			infrastructure = 1
 		}
@@ -14,7 +14,7 @@ state = {
 	provinces = {
 		7448 14755 10896 18649
 	}
-manpower = 97110
+    manpower = 97110
 	buildings_max_level_factor = 1.000
 	state_category = wasteland
 	local_supplies = 0.000

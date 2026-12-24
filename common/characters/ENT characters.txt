@@ -1,15 +1,17 @@
 characters = {
+	#领导人
 	#恩琴
-    ENT_Ungern_Sternberg = {
-        name = ENT_Ungern_Sternberg
-        portraits = {
-            civilian = {
+	ENT_Ungern_Sternberg = {
+		name = ENT_Ungern_Sternberg
+		portraits = {
+			civilian = {
 				large = GFX_ENT_Ungern_Sternberg_large
 			}
 		}
-        country_leader = {
+		country_leader = {
 			ideology = Theocracy
-            traits = {  }
+			traits = {  }
 		}
-    }
+	}
+
 }

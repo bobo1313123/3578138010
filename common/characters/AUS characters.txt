@@ -1,0 +1,60 @@
+characters = { 
+	#领导人
+	#弗朗茨·斐迪南
+	AUS_Franz_Ferdinand = {
+		name = AUS_Franz_Ferdinand
+		portraits = {
+			civilian = {
+				large = "GFX_Archduke_Franz_Ferdinand_of_Austria"
+			}
+		}
+		country_leader = {
+			ideology = christian_democracy
+			traits = {  }
+		}	
+	}
+	
+
+	AUS_parliament = {
+		name = AUS_parliament
+		portraits = {
+			civilian = {
+				large = "GFX_AUS_parliament"
+			}
+		}
+		country_leader = {
+			ideology = Austria_Hungary_ideologies
+			expire = "1965.1.1.1"
+			id = -1
+		}	
+	}
+	AUS_Charles_I = {
+		name = AUS_Charles_I
+
+		portraits = {
+			civilian = {
+				large = "GFX_AUS_Charles_I"
+			}
+		}
+		country_leader = {
+			ideology = Austria_Hungary_ideologies_Conservatism
+			expire = "1965.1.1.1"
+			id = -1
+		}	
+	}
+	AUS_OTTO_I = {
+		name = AUS_OTTO_I
+
+		portraits = {
+			civilian = {
+				large = "GFX_AUS_OTTO_I"
+			}
+		}
+		country_leader = {
+			ideology = Austria_Hungary_ideologies_Progressivism
+			expire = "1965.1.1.1"
+			id = -1
+		}	
+	}
+}
+

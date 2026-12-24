@@ -9,7 +9,6 @@ state = {
 	history = {
 		owner = AUS
 		add_core_of = AUS
-		add_claim_by = GER
 		victory_points = {
 			9648 15
 		}
@@ -21,7 +20,7 @@ state = {
 	}
 
 	provinces = {
-		653 6687 6690 6691 9646 9648 9650 9679 11630 18120
+		653 6687 6690 6691 9646 9648 9650 9679 18120
 	}
 	manpower = 864857
 	buildings_max_level_factor = 1.000

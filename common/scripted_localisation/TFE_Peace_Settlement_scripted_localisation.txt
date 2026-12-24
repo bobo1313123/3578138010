@@ -34,7 +34,6 @@ defined_text = {
 		}
 		localization_key = TFE_PEACE_POPUP_FLAVOR_HYD_RAS
 	}
-	name = GetFlavor
 	text = {
 		trigger = {
 			event_target:winning_country = {
@@ -67,6 +66,17 @@ defined_text = {
 			}
 		}
 		localization_key = TFE_PEACE_POPUP_FLAVOR_LBV_ITA
+	}
+	text = {
+		trigger = {
+			event_target:winning_country = {
+				tag = NWF
+			}
+			event_target:losing_country = {
+				tag = AFG
+			}
+		}
+		localization_key = TFE_PEACE_POPUP_FLAVOR_NWF_AFG
 	}
 	text = {
 		localization_key = TFE_PEACE_POPUP_FLAVOR_DEFAULT

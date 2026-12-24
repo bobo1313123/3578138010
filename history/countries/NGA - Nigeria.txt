@@ -17,7 +17,6 @@ set_technology = {
 	gw_artillery = 1
 	basic_train = 1
 	gwtank_chassis = 1
-	camelry = 1
 }
 
 ### 领导人 ###

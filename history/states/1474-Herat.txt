@@ -3,23 +3,23 @@ state = {
 	name = "STATE_1474"
 
 	history = {
-		owner = AFG
-		add_core_of = AFG
-		add_core_of = PER
-		victory_points = {
-			18633 10
-		}
+		owner = HER
+        add_core_of = HER
+		add_claim_by = AFG
 		buildings = {
 			infrastructure = 2
 			air_base = 1
-	industrial_complex = 1
+	        industrial_complex = 1
+		}
+		victory_points = {
+			18633 10
 		}
 	}
 
 	provinces = {
 		4893 10476 13617 14746 18630 18633
 	}
-manpower = 463851
+    manpower = 463851
 	buildings_max_level_factor = 1.000
 	state_category = rural
 	local_supplies = 0.000

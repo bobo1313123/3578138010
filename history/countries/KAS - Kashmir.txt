@@ -1,9 +1,13 @@
-capital = 441 
+capital = 1318 #查谟
+#oob = "KAS_1935"
+set_stability = 0.41
+set_war_support = 0.28
+starting_train_buffer = 0.65
+set_fuel_ratio = 0.70
+set_research_slots = 2
+set_cosmetic_tag = KAS_Jammu_and_Kashmir #查谟和克什米尔
 
-set_research_slots = 3
-add_political_power = 2000
-
-# Starting tech
+### 初始科技 ###
 set_technology = {
 	infantry_weapons = 1
 	infantry_weapons1 = 1
@@ -16,9 +20,8 @@ set_technology = {
 	motorised_infantry = 1
 	paratroopers = 1
 	gw_artillery = 1
-	
-	
 }
+
 if = {
 	limit = {
 		NOT = { has_dlc = "By Blood Alone" }
@@ -31,7 +34,6 @@ if = {
 		naval_bomber1 = 1
 	}
 }
-
 if = {
 	limit = {
 		NOT = { has_dlc = "No Step Back" }
@@ -80,31 +82,27 @@ if = {
 		basic_torpedo = 1
 	}
 }
-if = {
-	limit = {
-		has_dlc = "Graveyard of Empires"
-	}
-	recruit_character = RAJ_maharaja_hari_singh
+
+### 领导人 ###
+recruit_character = KAS_Hari_Singh #哈里·辛格
+
+add_ideas = {
+	### 初始民族精神 ###
+	KAS_Uncontrollable_Key #失控的要冲
+	KAS_Disaster_of_DualTrack_Reform #二元改革之灾
 }
 
 set_politics = {
 	ruling_party = tttt
-	last_election = "1934.2.11"
+	last_election = "1933.2.11"
 	election_frequency = 48
 	elections_allowed = no
 }
+
 set_popularities = {
-	tttt = 100
+	Conservatism = 12
+	Authoritarianism = 13
+	tttt = 73
+	fascism = 2
 }
 
-create_country_leader = {
-	
-	name = "Hari_Singh"
-	picture = "gfx//leaders//Portrait_Hari_Singh.png"
-	expire = "1965.1.1"
-	ideology = tttt_small
-	traits = {
-	}
-}
-
-######

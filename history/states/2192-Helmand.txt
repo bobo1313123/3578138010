@@ -3,20 +3,22 @@ state = {
 	name = "STATE_2192"
 
 	history = {
-		owner = AFG
-		add_core_of = AFG
+		owner = KAN
+        add_core_of = KAN
+		add_claim_by = AFG
 		victory_points = {
 			18631 3
 		}
 		buildings = {
 			infrastructure = 1
+			arms_factory = 1
 		}
 	}
 
 	provinces = {
 		4949 14747 18631 2078 18644
 	}
-manpower = 236812
+	manpower = 236812
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

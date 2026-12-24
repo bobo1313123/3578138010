@@ -15,16 +15,10 @@ state = {
 			infrastructure = 2
 		}
 		victory_points = {
-			4865 15
-		}
-		victory_points = {
 			7764 1
 		}
 		victory_points = {
-			10582 3
-		}
-		victory_points = {
-			10662 1
+			10662 5
 		}
 		victory_points = {
 			12699 1
@@ -35,7 +29,7 @@ state = {
 	}
 
 	provinces = {
-		1663 1740 1756 4668 4742 4865 7764 7818 10582 10651 10662 12573 12699 13153 15347 17287
+		850 1740 1756 4668 4742 7684 7764 7999 9792 10662 12573 12699 15347
 	}
 	manpower = 529078
 	buildings_max_level_factor = 1.000

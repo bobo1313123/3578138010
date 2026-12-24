@@ -373,6 +373,12 @@ defined_text = {
 		}
 		localization_key = National_fascism
     }
+	text = {
+		trigger = { #伊斯兰主义
+			has_country_leader_ideology = Islamism
+		}
+		localization_key = Islamism
+    }
 }
 defined_text = {
 	name = GetSubIdeologyLocFascist
@@ -392,6 +398,12 @@ defined_text = {
 			has_country_leader_ideology = anarchism_spanish
 		}
 		localization_key = anarchism_spanish
+	}
+	text = {
+		trigger = { #苏菲派伊玛目主义
+			has_country_leader_ideology = Sufi_Imamism
+		}
+		localization_key = Sufi_Imamism
 	}
 }
 	

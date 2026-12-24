@@ -1,18 +1,16 @@
 state = {
 	id = 1896
 	name = "STATE_1896"
-	provinces = {
-		12717
-	}
 	resources = {
 		chromium = 23
 	}
 	history = {
 		owner = AFG
-		add_core_of = AFG
+		controller = NWF	
 		add_core_of = NWF
 		add_core_of = PAK
-		add_core_of = KHL
+        add_claim_by = AFG
+		add_claim_by = KHL
 		victory_points = {
 			12717 15
 		}
@@ -20,9 +18,11 @@ state = {
 			infrastructure = 2
 			air_base = 2
 		}
-		add_claim_by = AFG
 	}
-manpower = 1310972
+	provinces = {
+		12717
+	}
+    manpower = 1310972
 	buildings_max_level_factor = 1.000
 	state_category = large_town
 }

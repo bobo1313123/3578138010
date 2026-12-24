@@ -12,12 +12,8 @@ state = {
 		add_core_of = HAN
 		add_core_of = PRE
 		add_claim_by = HOL
-		victory_points = {
-			3444 20
-		}
-		victory_points = {
-			6469 15
-		}
+		
+		
 		victory_points = {
 			15834 9
 		}
@@ -32,7 +28,7 @@ state = {
 	}
 
 	provinces = {
-		3444 6469 15834 18130
+		15834 18130
 	}
 	manpower = 2143516
 	buildings_max_level_factor = 1.000

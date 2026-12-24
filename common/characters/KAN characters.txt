@@ -1,0 +1,18 @@
+characters = {
+	#领导人
+	#纳斯鲁拉·汗
+	KAN_Nasrullah_Khan = {
+		name = KAN_Nasrullah_Khan
+		portraits = {
+			civilian = {
+				large = GFX_KAN_Nasrullah_Khan_large
+			}
+		}
+		country_leader = {
+			#desc = KAN_Nasrullah_Khan_desc
+			ideology = Theocracy
+			traits = {  }
+		}
+	}
+
+}

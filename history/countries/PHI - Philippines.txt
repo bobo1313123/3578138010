@@ -24,12 +24,12 @@ set_technology = {
 
 set_convoys = 5
 
-recruit_character = PHI_Emilio_Archinardo #埃米利奥·阿基纳尔多
+recruit_character = PHI_Emilio_Archinardo #艾米利奥·阿奎纳多
 
 
 set_cosmetic_tag = SPR_puppet_PHI
 add_ideas = {
-	PHI_bansang_isla#众岛之国
+	PHI_shattered_country #支离破碎之国
 	PHI_asian_outpost #亚洲前哨
 }
 set_politics = {
@@ -39,5 +39,7 @@ set_politics = {
 	elections_allowed = yes
 }
 set_popularities = {
-	Conservatism = 100
+	Conservatism = 50
+	tttt = 30
+	Authoritarianism = 20
 }

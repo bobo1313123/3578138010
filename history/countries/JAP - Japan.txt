@@ -148,6 +148,11 @@ set_popularities = {
 	nazism = 1
 }
 
+add_opinion_modifier = {
+	target = FPH
+	modifier = FPH_japanese_aid
+}
+
 
 IF = {
 	limit = {

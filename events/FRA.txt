@@ -91,6 +91,12 @@ country_event = {
 	option = {
 		name = FRA_TVE_EVENT.7.a	
 		mark_focus_tree_layout_dirty = yes
+		if = {
+			limit = {
+				NOT = { has_completed_focus = FRA_1_5 }
+			}
+			complete_national_focus = FRA_1_5
+		}
 	}
 }
 

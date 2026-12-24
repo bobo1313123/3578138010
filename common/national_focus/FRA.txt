@@ -52,7 +52,7 @@ focus_tree = {
 				ideology = Authoritarianism
 				popularity = 0.03
 			}
-			news_event = { id = FRA_TVE_EVENT.1 }
+			country_event = { id = FRA_TVE_EVENT.1 }
 		}
 	}
 
@@ -73,7 +73,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			news_event = { id = FRA_TVE_EVENT.2 }
+			country_event = { id = FRA_TVE_EVENT.2 }
 		}
 	}
 
@@ -94,7 +94,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			news_event = { id = FRA_TVE_EVENT.3 }
+			country_event = { id = FRA_TVE_EVENT.3 }
 		}
 	}
 
@@ -115,7 +115,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			news_event = { id = FRA_TVE_EVENT.4 }
+			country_event = { id = FRA_TVE_EVENT.4 }
 		}
 	}
 
@@ -143,15 +143,15 @@ focus_tree = {
 
 		completion_reward = {
 			custom_effect_tooltip = FRA_1_4_tt
-			news_event = {
+			country_event = {
 				id = FRA_TVE_EVENT.5
 				days = 10
 			}
-			news_event = {
+			country_event = {
 				id = FRA_TVE_EVENT.6
 				days = 20
 			}
-			news_event = {
+			country_event = {
 				id = FRA_TVE_EVENT.7
 				days = 30
 			}
@@ -168,6 +168,7 @@ focus_tree = {
 		relative_position_id = FRA_1_4
 
 		available = {
+			always = no
 		}
 
 		allow_branch = {
@@ -203,7 +204,7 @@ focus_tree = {
 		completion_reward = {
 			unlock_decision_category_tooltip = FRA_Algeria_category
 			add_political_power = 25
-			news_event = { id = FRA_TVE_EVENT.8 }
+			country_event = { id = FRA_TVE_EVENT.8 }
 		}	
 	}
 
@@ -276,7 +277,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			news_event = { id = FRA_TVE_EVENT.9 }
+			country_event = { id = FRA_TVE_EVENT.9 }
 			swap_ideas = {
 				remove_idea = FRA_French_Colonial_Office
 				add_idea = FRA_French_Colonial_Office_l
@@ -449,7 +450,7 @@ focus_tree = {
 
 		completion_reward = {
 			add_political_power = -50
-			news_event = { id = FRA_TVE_EVENT.10 }
+			country_event = { id = FRA_TVE_EVENT.10 }
 			custom_effect_tooltip = FRA_1_r2_5_tt
 		}
 	}
@@ -530,7 +531,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			news_event = { id = FRA_TVE_EVENT.11 }
+			country_event = { id = FRA_TVE_EVENT.11 }
 			add_timed_idea = {
 				idea = FRA_idea_focus_1
 				days = 100
@@ -581,7 +582,7 @@ focus_tree = {
 			unlock_decision_tooltip = FRA_Algeria_category_3 #整合阿尔及利亚
 			add_political_power = 100
 			add_stability = 0.05
-			news_event = { id = FRA_TVE_EVENT.12 }
+			country_event = { id = FRA_TVE_EVENT.12 }
 			if = {
 				limit = {
 					has_completed_focus = FRA_1_r2_1

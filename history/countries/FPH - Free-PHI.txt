@@ -1,3 +1,5 @@
+capital = 10241
+
 load_focus_tree = generic_focus
 
 set_research_slots = 3
@@ -6,8 +8,6 @@ set_research_slots = 3
 set_technology = {
 	synth_oil_experiments = 1
 }
-
-set_cosmetic_tag = TRS_color
 
 if = {
 	limit = {
@@ -139,18 +139,32 @@ if = {
 	}
 }
 
+recruit_character = FPH_Manuel_Luis_Quezon #曼努埃尔·路易·奎松
+
+add_ideas = {
+	FPH_liberty_or_death #不自由，毋宁死
+	FPH_shadow_of_rising_sun #旭日之影
+}
+
 set_politics = {
-	ruling_party = Conservatism
+	ruling_party = Progressivism
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = yes
 }
 
 set_popularities = {
-	Conservatism = 33
-	Liberalism = 22
-	fascism = 3
-	Socialism = 20
-	communism = 20
+	communism = 15
+	Socialism = 10
+	Progressivism = 5
+	Liberalism = 15
+	Democracy = 5
+	Conservatism = 5
+	Authoritarianism = 20
+	tttt = 25
 }
 
+add_opinion_modifier = {
+	target = JAP
+	modifier = FPH_japanese_aid
+}

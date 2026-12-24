@@ -1,0 +1,19 @@
+﻿l_simp_chinese:
+      PHI_asian_outpost:0 "亚洲前哨"
+      PHI_asian_outpost_desc:0 "在西班牙帝国失去了经营已久的美洲大陆之后，保全剩余的殖民地便成了帝国唯一的选择。于是，菲律宾从一个太平洋之上的贸易节点，摇身一变，成为帝国在亚洲的前哨。为了捍卫这片苦心经营的群岛，西班牙将精锐的太平洋舰队驻扎于此。当然一旦发生任何变动，远在天边的伊比利亚本土绝不会为菲律宾掏出最后一枚金币。而东印度群岛的命运只能看当地人民自己了。"
+      PHI_asian_outpost_tt:0 "西班牙国向我国派遣志愿军数量+3"
+      PHI_shattered_country:0 "支离破碎之国"
+      PHI_shattered_country_desc:0 "东印度联邦是由七千多个大小不一的岛屿被西班牙人强行拼凑而成的政治实体。而这先天的缺陷，早已为后来的悲剧埋下了伏笔。软弱的中央根本无法抗衡地方豪强，起义军盘踞于吕宋岛北部，并且还在持续对其他地方施加影响，而政府的行政范围却仅局限于那几座大城市。联邦议院形同虚设，沦为笑柄；更加可悲的是政府还得仰仗西班牙本土的接济才得以继续苟延残喘。"
+
+      PHI_Emilio_Archinardo:0 "艾米利奥·阿奎纳多"
+
+      PHI_Conservatism_party:0 "自治联邦党"
+      PHI_Conservatism_party_long:0 "自治联邦党"
+      PHI_tttt_party:0 "联邦军队"
+      PHI_tttt_party_long:0 "联邦军队"
+      PHI_Authoritarianism_party:0 "东印度国民党"
+      PHI_Authoritarianism_party_long:0 "东印度国民党"
+
+      SPR_puppet_PHI:0 "东印度自治邦联"
+      SPR_puppet_PHI_DEF:0 "东印度自治邦联"
+      SPR_puppet_PHI_ADJ:0 "东印度自治邦联"

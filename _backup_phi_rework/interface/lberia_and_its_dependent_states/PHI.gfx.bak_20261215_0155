@@ -1,0 +1,54 @@
+spriteTypes = {
+	spriteType = { #埃米利奥·阿基纳尔多
+		name = "GFX_idea_PHI_Emilio_Archinardo"
+		texturefile = "gfx/leaders/PHI/TVE_PHI_Emilio_Archinardo.dds"
+	}
+	spriteType = { #艾米利奥·阿奎纳多
+		name = "GFX_PHI_Emilio_Aguinaldo_large"
+		texturefile = "gfx/leaders/PHI/PHI_Emilio_Aguinaldo.png"
+		legacy_lazy_load = no
+	}
+
+
+	spriteType = { #众岛之国
+		name = "GFX_idea_PHI_bansang_isla"
+		texturefile = "gfx/interface/ideas/PHI/TVE_PHI_bansang_isla.dds"
+	}
+	spriteType = { #亚洲前哨
+		name = "GFX_idea_PHI_asian_outpost"
+		texturefile = "gfx/interface/ideas/PHI/asian_outpost.png"
+	}
+	spriteType = { #支离破碎之国
+		name = "GFX_idea_PHI_shattered_country"
+		texturefile = "gfx/interface/ideas/PHI/shattered_country.png"
+	}
+	#菲律宾共和军
+	spriteType = { #曼努埃尔·路易·奎松
+		name = "GFX_FPH_Manuel_Quezon_large"
+		texturefile = "gfx/leaders/FPH/FPH_Manuel_Quezon.png"
+		legacy_lazy_load = no
+	}
+	spriteType = { #本间雅田
+		name = "GFX_FPH_Honma_Masayoshi_large"
+		texturefile = "gfx/leaders/FPH/FPH_Honma_Masayoshi.png"
+		legacy_lazy_load = no
+	}
+	spriteType = { #不自由，毋宁死
+		name = "GFX_idea_FPH_liberty_or_death"
+		texturefile = "gfx/interface/ideas/FPH/liberty_or_death.png"
+	}
+	spriteType = { #不自由，毋宁死
+		name = "GFX_idea_FPH_liberty_or_death_desc"
+		texturefile = "gfx/interface/ideas/FPH/liberty_or_death_desc.png"
+		legacy_lazy_load = no
+	}
+	spriteType = { #旭日之影
+		name = "GFX_idea_FPH_shadow_of_rising_sun"
+		texturefile = "gfx/interface/ideas/FPH/shadow_of_rising_sun.png"
+	}
+	spriteType = { #旭日之影
+		name = "GFX_idea_FPH_shadow_of_rising_sun_desc"
+		texturefile = "gfx/interface/ideas/FPH/shadow_of_rising_sun_desc.png"
+		legacy_lazy_load = no
+	}
+}

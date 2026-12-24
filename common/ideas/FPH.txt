@@ -1,0 +1,24 @@
+ideas = {
+	country = {
+		FPH_liberty_or_death = { #不自由，毋宁死
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FPH_liberty_or_death"}
+			modifier = {
+				stability_factor = -0.05
+				war_support_factor = 0.20
+				army_attack_factor = 0.10
+				army_defence_factor = -0.05
+			}
+		}
+		FPH_shadow_of_rising_sun = { #旭日之影
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FPH_shadow_of_rising_sun"}
+			modifier = {
+				army_org_factor = 0.05
+				custom_modifier_tooltip = FPH_shadow_of_rising_sun_tt
+			}
+			targeted_modifier = {
+				tag = JAP
+				extra_trade_to_target_factor = 0.10
+			}
+		}
+	}
+}

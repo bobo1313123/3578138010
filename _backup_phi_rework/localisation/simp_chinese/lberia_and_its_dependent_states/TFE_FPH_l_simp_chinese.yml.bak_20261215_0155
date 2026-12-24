@@ -1,0 +1,18 @@
+﻿l_simp_chinese:
+      FPH_liberty_or_death:0 "不自由，毋宁死"
+      FPH_liberty_or_death_desc:0 "时至1935年，菲律宾已被西班牙殖民三百余年。尽管名义上是殖民体系中的自治领，但所谓“自治权”并未让处境有任何实质改善。贫民窟里的人依旧一贫如洗，种植园里的农民仍受伊比利亚农场主的压榨，本地商人根本竞争不过那些拿着政府一路绿灯的外国富商。于是，从城市街头的贫民窟到种植园里的奴隶，从民族资产阶级到被剥削的工人，所有人积压已久的怒火在曼努埃尔·路易·奎松的号召之下爆发——在吕宋岛的甘蔗田到马尼拉的码头，农民、工人、民族资产者放下了彼此的分歧，拿起武器。而在这股浪潮之中，起义军迅速攻占了吕宋岛北部大片领土，并与马尼拉政府划河对峙。\n\n此刻，他们面前只有两种结局：要么建立一个真正自由的菲律宾共和国，要么在西班牙人的枪炮下灰飞烟灭。\n\n\n\n\n£GFX_idea_FPH_liberty_or_death_desc\n\n\n\n§!"
+      FPH_shadow_of_rising_sun:0 "旭日之影"
+      FPH_shadow_of_rising_sun_desc:0 "\n\n\n§Y本间雅田§!\n\n\n\n\n\n\n\n£GFX_FPH_Honma_Masayoshi_large\n\n\n\n\n\n\n\n\n§Y顾问§!\n\n当我们正全力指导菲律宾人民展开英勇斗争时，北边的一位不速之客却突然上门拜访——日本帝国。他们打着泛亚解放主义的旗号，在与我们接触之后，日本人便大方的慷慨相助：不但派出军官指导战斗，还向我们输送了大批的军火。起义军的战力因此飞速提升。但天下没有免费的午餐。日本人也在借机悄然扩张自己在起义军中的影响力。\n当前日本影响力：低\n\n\n\n\n£GFX_idea_FPH_shadow_of_rising_sun_desc\n\n\n\n§!"
+
+      FPH_Manuel_Luis_Quezon:0 "曼努埃尔·路易·奎松"
+
+      FPH_Progressivism_party:0 "菲律宾临时议会"
+      FPH_Progressivism_party_long:0 "菲律宾临时议会"
+      FPH_Democracy_party:0 "菲律宾人民力量党"
+      FPH_Democracy_party_long:0 "菲律宾人民力量党"
+      FPH_Socialism_party:0 "菲律宾工人社会党"
+      FPH_Socialism_party_long:0 "菲律宾工人社会党"
+      FPH_communism_party:0 "菲律宾共产党"
+      FPH_communism_party_long:0 "菲律宾共产党"
+      FPH_Liberalism_party:0 "基督教与穆斯林民主自由党"
+      FPH_Liberalism_party_long:0 "基督教与穆斯林民主自由党"

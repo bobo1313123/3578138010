@@ -1,0 +1,15 @@
+characters={
+	FPH_Manuel_Luis_Quezon = { #曼努埃尔·路易·奎松
+		name = FPH_Manuel_Luis_Quezon
+		portraits = {
+			civilian = {
+				large = GFX_FPH_Manuel_Quezon_large
+			}
+		}
+		country_leader = {
+			ideology = progressivism_small
+			traits = {
+			}
+		}
+	}
+}

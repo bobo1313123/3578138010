@@ -1,22 +1,39 @@
 ideas = {
 	country = {
-		PHI_bansang_isla= { #众岛之国
-			on_add = {log = "[GetDateText]: [Root.GetName]: add idea PHI_bansang_isla"}
-			modifier = {
-			war_support_factor = -0.05
-			stability_factor = -0.03
-			production_speed_buildings_factor = -0.05
-		}
-		}
 		PHI_asian_outpost = { #亚洲前哨
-			on_add = {log = "[GetDateText]: [Root.GetName]: add idea PHI_asian_outpost"}
-
-			modifier = {
-				production_speed_bunker_factor = 0.3
-				production_speed_coastal_bunker_factor = 0.3
-				state_naval_base_max_level_terrain_limit = 2
+			on_add = {
+				log = "[GetDateText]: [Root.GetName]: add idea PHI_asian_outpost"
+				SPR = { add_ideas = PHI_spain_volunteers }
 			}
-			
+			on_remove = {
+				SPR = { remove_ideas = PHI_spain_volunteers }
+			}
+			modifier = {
+				production_speed_bunker_factor = 0.2
+				production_speed_coastal_bunker_factor = 0.2
+				army_defence_factor = 0.1
+				custom_modifier_tooltip = PHI_asian_outpost_tt
+			}
+			targeted_modifier = {
+				tag = SPR
+				extra_trade_to_target_factor = 0.20
+			}
+		}
+		PHI_shattered_country = { #支离破碎之国
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea PHI_shattered_country"}
+			modifier = {
+				war_support_factor = -0.10
+				weekly_manpower = -100
+				stability_factor = -0.05
+			}
+		}
+	}
+
+	hidden_ideas = {
+		PHI_spain_volunteers = { #西班牙志愿军
+			modifier = {
+				send_volunteer_size = 3
+			}
 		}
 	}
 }

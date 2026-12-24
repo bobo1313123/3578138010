@@ -1,11 +1,19 @@
 ﻿l_simp_chinese:
-      PHI_bansang_isla:0 "众岛之国"
-      PHI_bansang_isla_desc:0 "菲律宾，这片由七千余座岛屿缀成的群岛国度，其历史脉络与地理现实一样破碎而曲折。星罗棋布的岛屿不仅塑造了多样的语言与文化，也埋下了根深蒂固的地方主义与分离倾向的种子。西班牙近三百年的殖民统治，并未真正将其熔铸为一个整体，其治理往往依赖天主教会的渗透与地方精英的间接管理，这种“分而治之”的策略，在客观上保留了各地巨大的差异性。这也为菲律宾政府构建统一的菲律宾价值观造成了严重的困难，使得分离主义犹如一条毒蛇一般死死缠绕在这个岛国的脊梁上。"
       PHI_asian_outpost:0 "亚洲前哨"
-      PHI_asian_outpost_desc:0 "当十九世纪初的独立浪潮席卷美洲，西班牙苦心经营三百年的庞大海外帝国分崩离析，其全球战略的支点便发生了根本性的转移。在失去了墨西哥的银矿与美洲大陆的广袤腹地后，偏居远东的菲律宾群岛，其战略意义从“跨太平洋贸易的利润中心”被重新定义为“帝国最后的尊严与前哨”，装备精良的西班牙海军太平洋舰队便驻扎于此。"
+      PHI_asian_outpost_desc:0 "在西班牙帝国失去了经营已久的美洲大陆之后，保全剩余的殖民地便成了帝国唯一的选择。于是，菲律宾从一个太平洋之上的贸易节点，摇身一变，成为帝国在亚洲的前哨。为了捍卫这片苦心经营的群岛，西班牙将精锐的太平洋舰队驻扎于此。当然一旦发生任何变动，远在天边的伊比利亚本土绝不会为菲律宾掏出最后一枚金币。而东印度群岛的命运只能看当地人民自己了。"
+      PHI_asian_outpost_tt:0 "西班牙国向我国派遣志愿军数量+3"
+      PHI_shattered_country:0 "支离破碎之国"
+      PHI_shattered_country_desc:0 "东印度联邦是由七千多个大小不一的岛屿被西班牙人强行拼凑而成的政治实体。而这先天的缺陷，早已为后来的悲剧埋下了伏笔。软弱的中央根本无法抗衡地方豪强，起义军盘踞于吕宋岛北部，并且还在持续对其他地方施加影响，而政府的行政范围却仅局限于那几座大城市。联邦议院形同虚设，沦为笑柄；更加可悲的是政府还得仰仗西班牙本土的接济才得以继续苟延残喘。\n\n\n\n\n£GFX_idea_PHI_shattered_country_desc\n\n\n\n§!"
 
-      PHI_Emilio_Archinardo:0 "埃米利奥·阿基纳尔多"
+      PHI_Emilio_Archinardo:0 "艾米利奥·阿奎纳多"
 
-      SPR_puppet_PHI:0 "东印度自治联邦"
-      SPR_puppet_PHI_DEF:0 "东印度自治联邦"
-      SPR_puppet_PHI_ADJ:0 "东印度自治联邦"
+      PHI_Conservatism_party:0 "自治联邦党"
+      PHI_Conservatism_party_long:0 "自治联邦党"
+      PHI_tttt_party:0 "联邦军队"
+      PHI_tttt_party_long:0 "联邦军队"
+      PHI_Authoritarianism_party:0 "东印度国民党"
+      PHI_Authoritarianism_party_long:0 "东印度国民党"
+
+      SPR_puppet_PHI:0 "东印度自治邦联"
+      SPR_puppet_PHI_DEF:0 "东印度自治邦联"
+      SPR_puppet_PHI_ADJ:0 "东印度自治邦联"

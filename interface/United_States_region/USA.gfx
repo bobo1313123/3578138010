@@ -118,4 +118,16 @@ SpriteTypes = {
 		name = "GFX_goal_USA_Democratic_Politics"
 		texturefile = "gfx/interface/goals/USA/USA_Democratic_Politics.png"
 	}
+	spriteType = { #强化联邦安全局
+		name = "GFX_goal_USA_Strengthen_the_Federal_Security_Agency"
+		texturefile = "gfx/interface/goals/USA/USA_Strengthen_the_Federal_Security_Agency.png"
+	}
+	spriteType = { #沉默的联邦秩序
+		name = "GFX_goal_USA_Silent_Federal_Order"
+		texturefile = "gfx/interface/goals/USA/USA_Silent_Federal_Order.png"
+	}
+	spriteType = { #防止权力固化
+		name = "GFX_goal_USA_Prevent_Power_Consolidation"
+		texturefile = "gfx/interface/goals/USA/USA_Prevent_Power_Consolidation.png"
+	}
 }

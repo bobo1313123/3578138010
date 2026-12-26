@@ -141,9 +141,6 @@ ideas = {
 
 
 
-
-
-
 		#国际贸易恢复
 		USA_Recovery_of_international_trade = {
 			on_add = { log = "[GetLogRoot]: add idea USA_Recovery_of_international_trade" }

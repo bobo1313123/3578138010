@@ -7,14 +7,14 @@ focus_tree={
 			tag = USA
 		}
 	}
-	continuous_focus_position = { x = 50 y = 1880 }
+	continuous_focus_position = { x = 50 y = 3880 }
 
 	#政治轮换结束
 	focus = {
 		id = USA_Political_rotation_end
 		icon = GFX_goal_USA_Political_rotation_end
 		cost = 3
-		x = 12
+		x = 15
 		y = 0
 		ai_will_do = { 
 			base = 1
@@ -432,7 +432,7 @@ focus_tree={
 		icon = GFX_goal_USA_Strengthen_the_Federal_Security_Agency
 		relative_position_id = USA_Expand_the_Office_of_the_President
 		prerequisite = { focus = USA_Expand_the_Office_of_the_President }
-		x = -1
+		x = -1.2
 		y = 1
 		cost = 2
 		ai_will_do = { 
@@ -453,7 +453,7 @@ focus_tree={
 		icon = GFX_goal_USA_Silent_Federal_Order
 		relative_position_id = USA_Expand_the_Office_of_the_President
 		prerequisite = { focus = USA_Expand_the_Office_of_the_President }
-		x = 1
+		x = 1.2
 		y = 1
 		cost = 3
 		ai_will_do = { 
@@ -473,7 +473,7 @@ focus_tree={
 		icon = GFX_goal_USA_Prevent_Power_Consolidation
 		relative_position_id = USA_Democratic_Politics
 		prerequisite = { focus = USA_Democratic_Politics }
-		x = 1
+		x = 1.3
 		y = 1
 		cost = 3
 		ai_will_do = { 
@@ -554,7 +554,7 @@ focus_tree={
 		relative_position_id = USA_Silent_Federal_Order
 		prerequisite = { focus = USA_Strengthen_the_Federal_Security_Agency }
 		prerequisite = { focus = USA_Prevent_Power_Consolidation focus = USA_Silent_Federal_Order}
-		x = 0.8
+		x = 0.6
 		y = 1
 		cost = 2
 		ai_will_do = { 
@@ -645,7 +645,258 @@ focus_tree={
 		}
 		search_filters = {}
 		completion_reward = { 
+			hidden_effect = {
+				mark_focus_tree_layout_dirty = yes
+			}
+		}
+	}
+	#战时美利坚
+	focus = {
+		id = USA_Wartime_America
+		icon = GFX_goal_USA_Wartime_America
+		relative_position_id = USA_Washington_National_Address
+		prerequisite = { focus = USA_Washington_National_Address }
+		allow_branch = {
+			has_completed_focus = USA_Washington_National_Address
+		}
+		x = -4
+		y = 1
+		cost = 2
+		ai_will_do = { 
+			base = 1
+		}
+		available = {
+		}
+		search_filters = {}
+		completion_reward = { 
 			
+		}
+	}
+	#耻辱未报
+	focus = {
+		id = USA_Unavenged_Disgrace
+		icon = GFX_goal_USA_Unavenged_Disgrace
+		relative_position_id = USA_Washington_National_Address
+		prerequisite = { focus = USA_Washington_National_Address }
+		allow_branch = {
+			has_completed_focus = USA_Washington_National_Address
+		}
+		x = 0
+		y = 2
+		cost = 2
+		ai_will_do = { 
+			base = 1
+		}
+		available = {
+		}
+		search_filters = {}
+		completion_reward = { 
+			
+		}
+	}
+	#集结军队
+	focus = {
+		id = USA_Rally_the_Army
+		icon = GFX_goal_USA_Rally_the_Army
+		relative_position_id = USA_Washington_National_Address
+		prerequisite = { focus = USA_Washington_National_Address }
+		allow_branch = {
+			has_completed_focus = USA_Washington_National_Address
+		}
+		x = 4
+		y = 1
+		cost = 2
+		ai_will_do = { 
+			base = 1
+		}
+		available = {
+		}
+		search_filters = {}
+		completion_reward = { 
+			
+		}
+	}
+	#开动民主战争机器
+	focus = {
+		id = USA_Start_the_Democratic_War_Machine
+		icon = GFX_goal_USA_Start_the_Democratic_War_Machine
+		relative_position_id = USA_Wartime_America
+		prerequisite = { focus = USA_Wartime_America }
+		x = -1.5
+		y = 1
+		cost = 2
+		ai_will_do = { 
+			base = 1
+		}
+		available = {
+		}
+		search_filters = {}
+		completion_reward = { 
+			
+		}
+	}
+	#联邦海军向前进
+	focus = {
+		id = USA_Federal_Navy_Moves_Forward
+		icon = GFX_goal_USA_Federal_Navy_Moves_Forward
+		relative_position_id = USA_Wartime_America
+		prerequisite = { focus = USA_Wartime_America }
+		x = 1.5
+		y = 1
+		cost = 2
+		ai_will_do = { 
+			base = 1
+		}
+		available = {
+		}
+		search_filters = {}
+		completion_reward = { 
+			
+		}
+	}
+	#联邦之利刃
+	focus = {
+		id = USA_Federal_Blade
+		icon = GFX_goal_USA_Federal_Blade
+		relative_position_id = USA_Rally_the_Army
+		prerequisite = { focus = USA_Rally_the_Army }
+		x = -1.5
+		y = 1
+		cost = 2
+		ai_will_do = { 
+			base = 1
+		}
+		available = {
+		}
+		search_filters = {}
+		completion_reward = { 
+			
+		}
+	}
+	#装甲洪流后勤
+	focus = {
+		id = USA_Armored_Flood_Logistics
+		icon = GFX_goal_USA_Armored_Flood_Logistics
+		relative_position_id = USA_Rally_the_Army
+		prerequisite = { focus = USA_Rally_the_Army }
+		x = 1.5
+		y = 1
+		cost = 2
+		ai_will_do = { 
+			base = 1
+		}
+		available = {
+		}
+		search_filters = {}
+		completion_reward = { 
+			
+		}
+	}
+	#战争债券义务法
+	focus = {
+		id = USA_War_Bonds_Obligation_Act
+		icon = GFX_goal_USA_War_Bonds_Obligation_Act
+		relative_position_id = USA_Wartime_America
+		prerequisite = { focus = USA_Start_the_Democratic_War_Machine }
+		prerequisite = { focus = USA_Federal_Navy_Moves_Forward }
+		x = 0
+		y = 2
+		cost = 2
+		ai_will_do = { 
+			base = 1
+		}
+		available = {
+		}
+		search_filters = {}
+		completion_reward = { 
+			
+		}
+	}
+	#铸造自由之剑
+	focus = {
+		id = USA_Forge_the_Sword_of_Freedom
+		icon = GFX_goal_USA_Forge_the_Sword_of_Freedom
+		relative_position_id = USA_Rally_the_Army
+		prerequisite = { focus = USA_Federal_Blade }
+		prerequisite = { focus = USA_Armored_Flood_Logistics }
+		x = 0
+		y = 2
+		cost = 2
+		ai_will_do = { 
+			base = 1
+		}
+		available = {
+		}
+		search_filters = {}
+		completion_reward = { 
+			
+		}
+	}
+	#为了统一美利坚!
+	focus = {
+		id = USA_For_a_United_America
+		icon = GFX_goal_USA_For_a_United_America
+		relative_position_id = USA_Unavenged_Disgrace
+		prerequisite = { focus = USA_Unavenged_Disgrace }
+		prerequisite = { focus = USA_War_Bonds_Obligation_Act focus = USA_Forge_the_Sword_of_Freedom }
+		x = 0
+		y = 2
+		cost = 2
+		ai_will_do = { 
+			base = 1
+		}
+		available = {
+		}
+		search_filters = {}
+		completion_reward = { 
+			
+		}
+	}
+	#终结分裂之耻
+	focus = {
+		id = USA_End_the_Shame_of_Division
+		icon = GFX_goal_USA_End_the_Shame_of_Division
+		relative_position_id = USA_For_a_United_America
+		prerequisite = { focus = USA_For_a_United_America }
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = { 
+			base = 1
+		}
+		available = {
+		}
+		search_filters = {}
+		completion_reward = { 
+			
+		}
+	}
+	#“谢尔曼”行动
+	focus = {
+		id = USA_Operation_Sherman
+		icon = GFX_goal_USA_Operation_Sherman
+		relative_position_id = USA_End_the_Shame_of_Division
+		prerequisite = { focus = USA_End_the_Shame_of_Division }
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = { 
+			base = 1
+		}
+		available = {
+		}
+		search_filters = {}
+		completion_reward = { 
+			declare_war_on = {
+				target = CSA
+				type = civil_war
+			}
+			add_civil_war_target = CSA
+			hidden_effect = {
+				CSA = {
+					mark_focus_tree_layout_dirty = yes #刷新CSA国策树，使它的战时国策分支出现
+				}
+			}
 		}
 	}
 }

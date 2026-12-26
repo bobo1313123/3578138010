@@ -12,7 +12,7 @@ focus_tree = {
 
 	default = no
 
-	continuous_focus_position = { x = 30 y = 2000 }
+	continuous_focus_position = { x = 30 y = 5000 }
 
 		#allow_branch = {
 		#	not = {
@@ -477,6 +477,161 @@ focus_tree = {
 		y = 1
 		relative_position_id = CSA_Large_scale_assault_mode
 		prerequisite = { focus = CSA_Large_scale_assault_mode focus = CSA_gun_synergy_mode }
+		available = {
+		}
+
+		completion_reward = {
+
+		}
+	}
+
+
+	#二次内战时用
+	focus = { #打倒杨基霸权
+		id = CSA_Down_with_Yankee_Hegemony
+		icon = GFX_focus_CSA_Down_with_Yankee_Hegemony
+		cost = 2
+		x = 3
+		y = 10
+		allow_branch = {
+			has_war_with = USA
+		}
+		available = {
+		}
+
+		completion_reward = {
+
+		}
+	}
+	focus = { #战时赦令
+		id = CSA_Wartime_Amnesty
+		icon = GFX_focus_CSA_Wartime_Amnesty
+		cost = 2
+		x = 0
+		y = 1
+		relative_position_id = CSA_Down_with_Yankee_Hegemony
+		prerequisite = { focus = CSA_Down_with_Yankee_Hegemony }
+		available = {
+		}
+
+		completion_reward = {
+
+		}
+	}
+	focus = { #号召国民
+		id = CSA_Call_on_the_Nation
+		icon = GFX_focus_CSA_Call_on_the_Nation
+		cost = 2
+		x = 4.2
+		y = 1
+		relative_position_id = CSA_Down_with_Yankee_Hegemony
+		prerequisite = { focus = CSA_Down_with_Yankee_Hegemony }
+		available = {
+		}
+
+		completion_reward = {
+
+		}
+	}
+	focus = { #利用社会力量
+		id = CSA_Utilize_Social_Forces
+		icon = GFX_focus_CSA_Utilize_Social_Forces
+		cost = 2
+		x = 1.8
+		y = 1
+		relative_position_id = CSA_Wartime_Amnesty
+		prerequisite = { focus = CSA_Wartime_Amnesty }
+		available = {
+		}
+
+		completion_reward = {
+
+		}
+	}
+	focus = { #组建敌后武装
+		id = CSA_Organize_Underground_Forces
+		icon = GFX_focus_CSA_Organize_Underground_Forces
+		cost = 2
+		x = 0
+		y = 1
+		relative_position_id = CSA_Call_on_the_Nation
+		prerequisite = { focus = CSA_Call_on_the_Nation }
+		available = {
+		}
+
+		completion_reward = {
+
+		}
+	}
+	focus = { #开动邦联宣传机器
+		id = CSA_Start_Confederate_Propaganda_Machine
+		icon = GFX_focus_CSA_Start_Confederate_Propaganda_Machine
+		cost = 2
+		x = 6.7
+		y = 1
+		relative_position_id = CSA_Wartime_Amnesty
+		prerequisite = { focus = CSA_Wartime_Amnesty }
+		available = {
+		}
+
+		completion_reward = {
+
+		}
+	}
+	focus = { #紧急战时生产
+		id = CSA_Emergency_Wartime_Production
+		icon = GFX_focus_CSA_Emergency_Wartime_Production
+		cost = 2
+		x = 0
+		y = 2
+		relative_position_id = CSA_Wartime_Amnesty
+		prerequisite = { focus = CSA_Wartime_Amnesty }
+		available = {
+		}
+
+		completion_reward = {
+
+		}
+	}
+	focus = { #鳗鱼计划
+		id = CSA_Project_Eel
+		icon = GFX_focus_CSA_Project_Eel
+		cost = 2
+		x = 0
+		y = 1
+		relative_position_id = CSA_Organize_Underground_Forces
+		prerequisite = { focus = CSA_Organize_Underground_Forces }
+		available = {
+		}
+
+		completion_reward = {
+
+		}
+	}
+	focus = { #拉拢极端教徒
+		id = CSA_Win_Over_Extremist_Zealots
+		icon = GFX_focus_CSA_Win_Over_Extremist_Zealots
+		cost = 2
+		x = 2.5
+		y = 1
+		relative_position_id = CSA_Organize_Underground_Forces
+		prerequisite = { focus = CSA_Organize_Underground_Forces }
+		available = {
+		}
+
+		completion_reward = {
+
+		}
+	}
+	focus = { #雄狮出笼
+		id = CSA_The_Lion_Is_Unleashed
+		icon = GFX_focus_CSA_The_Lion_Is_Unleashed
+		cost = 2
+		x = 0
+		y = 1
+		relative_position_id = CSA_Project_Eel
+		prerequisite = { focus = CSA_Project_Eel }
+		prerequisite = { focus = CSA_Win_Over_Extremist_Zealots }
 		available = {
 		}
 

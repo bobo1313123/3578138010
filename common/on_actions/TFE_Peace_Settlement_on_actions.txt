@@ -114,52 +114,24 @@ on_actions = {
 					set_global_flag = skip_default_capitulation
 				}
 				if = {
-					#圣战军被击败
+					#阿富汗内战势力跳过
 					limit = {
+						FROM = {
+							OR = {
+								original_tag = NWF
+								original_tag = AFG
+								original_tag = KAN
+							}
+						}
 						ROOT = {
-							original_tag = NWF
+							OR = {
+								original_tag = NWF
+								original_tag = AFG
+								original_tag = KAN
+							}
 						}
 					}
                     
-					set_global_flag = skip_default_capitulation
-				}
-                if = {
-					#喀布尔被击败
-					limit = {
-						ROOT = {
-							original_tag = AFG
-						}
-					}
-					if = {
-						limit = {
-							country_exists = KAN
-						}
-						KAN = {
-							set_major = yes
-                        	set_faction_leader = yes
-						}
-						AFG = {
-							set_major = no
-							leave_faction = yes
-						}
-					}
-					set_global_flag = skip_default_capitulation
-				}
-				if = {
-					#坎大哈被击败
-					limit = {
-						ROOT = {
-							original_tag = KAN
-						}
-					}
-                    if = {
-						limit = {
-							country_exists = AFG
-						}
-						KAN = {
-							leave_faction = yes
-						}
-					}
 					set_global_flag = skip_default_capitulation
 				}
 				if = {

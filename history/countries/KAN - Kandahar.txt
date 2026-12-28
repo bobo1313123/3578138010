@@ -6,7 +6,6 @@ starting_train_buffer = 0.45
 set_fuel_ratio = 0.50
 set_research_slots = 2
 load_focus_tree = generic_focus
-set_major = yes
 
 ### 初始科技 ###
 set_technology = {
@@ -49,6 +48,8 @@ add_ideas = {
 	KAN_Militaryaid_from_brotherly_nations #来自兄弟们的军援
 	KAN_Hanafi_Madhhab #哈乃斐学派
 }
+
+give_guarantee = AFG
 
 set_politics = {
 	ruling_party = tttt

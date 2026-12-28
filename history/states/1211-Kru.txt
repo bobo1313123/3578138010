@@ -6,10 +6,8 @@ state = {
 	}
 
 	history = {
-		owner = FWA
+		owner = LIB
 		add_core_of = LIB
-		add_core_of = FWA
-		add_core_of = IVO
 		buildings = {
 			infrastructure = 1
 		}

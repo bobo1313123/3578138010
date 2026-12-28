@@ -1,4 +1,4 @@
-﻿capital = 1211
+﻿capital = 298
 oob = "LIB_1935"
 set_stability = 0.42
 set_war_support = 0.42

@@ -43,7 +43,7 @@ add_ideas = {
 	### 初始民族精神 ###
 }
 
-give_guarantee = KAN
+give_military_access = KAN
 
 set_politics = {
 	ruling_party = tttt

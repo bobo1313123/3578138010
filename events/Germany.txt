@@ -111,6 +111,59 @@ country_event = { #选举
 		name = germany.9.a
 	}
 }
+country_event = { #白雪
+	immediate = {log = "[GetDateText]: [Root.GetName]: event germany.10"}
+	id = germany.10
+	title = germany.10.t
+	desc = germany.10.d
+	picture = GFX_report_event_germany_snow
+	is_triggered_only = yes
+
+	option = {
+		name = germany.10.a
+		country_event = { id = germany.11 days = 5 }
+	}
+}
+country_event = { #初春
+	immediate = {log = "[GetDateText]: [Root.GetName]: event germany.11"}
+	id = germany.11
+	title = germany.11.t
+	desc = germany.11.d
+	picture = GFX_report_event_germany_early_spring
+	is_triggered_only = yes
+
+	option = {
+		name = germany.11.a
+		country_event = { id = germany.12 days = 30 }
+	}
+}
+country_event = { #夏日
+	immediate = {log = "[GetDateText]: [Root.GetName]: event germany.12"}
+	id = germany.12
+	title = germany.12.t
+	desc = germany.12.d
+	picture = GFX_report_event_germany_summer
+	is_triggered_only = yes
+
+	option = {
+		name = germany.12.a
+		country_event = { id = germany.13 days = 1 }
+	}
+}
+country_event = { #仲夏
+	immediate = {log = "[GetDateText]: [Root.GetName]: event germany.13"}
+	id = germany.13
+	title = germany.13.t
+	desc = germany.13.d
+	picture = GFX_report_event_germany_midsummer
+	is_triggered_only = yes
+
+	option = {
+		name = germany.13.a
+		add_stability = -0.1
+		52 = { set_demilitarized_zone = yes }
+	}
+}
 news_event = { #布吕宁赢得大选
 	immediate = {log = "[GetDateText]: [Root.GetName]: event germany_news.1"}
 	id = germany_news.1

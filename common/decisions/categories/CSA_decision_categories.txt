@@ -1,3 +1,12 @@
+CSA_constitutional_convention = { #里士满“杰斐逊”国家立宪会议
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		original_tag = CSA
+	}
+	visible_when_empty = yes
+	priority = 100
+}
+
 CSA_balance_of_rights = { #联盟国发展
 	allowed = {
 		original_tag = CSA
@@ -30,6 +39,7 @@ CSA_Recruiting_Cowboys = { #招募牛仔
 
 CSA_Southern_Rise_Again = { #南方再崛起
 	icon = GFX_decision_category_generic_political_actions
+	priority = 90
 	allowed = {
 		original_tag = CSA
 	}

@@ -10,6 +10,8 @@ state = { #Population Done
 		add_claim_by = POL
 		victory_points = {
 			17 3
+		}
+		victory_points = {
 			6558 10
 		}
 		

@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_CSA_Southern_Rise_Again_picture"
+		texturefile = "gfx/texticons/banners/CSA/CSA_Southern_Rise_Again_picture.png"
+		legacy_lazy_load = no
+	}
+}

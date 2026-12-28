@@ -99,6 +99,7 @@ focus_tree={
 		completion_reward={
 			log = "[GetDateText]: [Root.GetName]: Focus GER_workers_riot"
 			custom_effect_tooltip = event_completed
+			country_event = { id = germany.10 }
 		}
 	}
 	focus={ #寂静的夜晚

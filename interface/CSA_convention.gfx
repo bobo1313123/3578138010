@@ -1,0 +1,32 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_CSA_convention_picture"
+		texturefile = "gfx/texticons/banners/CSA/CSA_convention_picture.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CSA_convention_divider"
+		texturefile = "gfx/interface/decisions/CSA/CSA_convention_divider.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_texticon_csa_earl_lang"
+		texturefile = "gfx/texticons/CSA/CSA_convention_earl_lang_advisor_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_texticon_csa_mccarthy_king"
+		texturefile = "gfx/texticons/CSA/CSA_convention_mccarthy_king_advisor_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_texticon_csa_hiram_evans"
+		texturefile = "gfx/texticons/CSA/CSA_convention_hiram_evans_advisor_texticon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_texticon_csa_charles_coughlin"
+		texturefile = "gfx/texticons/CSA/CSA_convention_charles_coughlin_advisor_texticon.dds"
+		legacy_lazy_load = no
+	}
+}

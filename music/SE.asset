@@ -11,7 +11,7 @@ music = {
 
 music = {
 	name = "maintheme"
-	file = "maintheme_xuehe.ogg"
+	file = "maintheme_guangrongri.ogg"
 	volume = 0.60
 }
 

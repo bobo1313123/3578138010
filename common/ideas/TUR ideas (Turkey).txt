@@ -11,7 +11,7 @@ ideas = {
 				consumer_goods_factor = -0.10
 			}
 		}
-		#暗流涌动
+		#旧梦沉疴
 		TUR_undercurrents = {
 			on_add = { log = "[GetLogRoot]: add idea TUR_undercurrents" }
 			picture = undercurrents

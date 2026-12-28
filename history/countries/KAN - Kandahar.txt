@@ -49,7 +49,7 @@ add_ideas = {
 	KAN_Hanafi_Madhhab #哈乃斐学派
 }
 
-give_guarantee = AFG
+give_military_access = AFG
 
 set_politics = {
 	ruling_party = tttt

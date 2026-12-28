@@ -50,6 +50,11 @@ ideas = {
 				
 			}
 		}
+		FAR_Mohammad_Daoud_Khan = { #穆罕默德·达乌德汗
+			modifier = {
+				army_morale_factor = 0.05
+			}
+		}
 	}
 
 }

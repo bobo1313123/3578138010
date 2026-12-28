@@ -55,6 +55,12 @@ defined_text = {
         localization_key = "POR_antonio_de_oliveira_salazar_sl_desc"
     }
     text = {
+        trigger = { #穆罕默德·达乌德汗
+            has_idea = FAR_Mohammad_Daoud_Khan
+        }
+        localization_key = "FAR_Mohammad_Daoud_Khan_sl_desc"
+    }
+    text = {
         trigger = { #阿方索十三世
             has_idea = SPR_Alfonso_XIII
         }

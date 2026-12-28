@@ -1,0 +1,9 @@
+leader_traits ={
+    #领导人特质
+	#台前学者
+    FAR_scholar_on_stage = {
+        random = no
+        political_power_cost = 0.1
+        stability_factor = 0.05
+    }
+}

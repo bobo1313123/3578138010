@@ -1,0 +1,31 @@
+characters = {
+	#领导人
+	#米尔·戈巴尔
+	FAR_Mir_Ghubar = {
+		name = FAR_Mir_Ghubar
+		portraits = {
+			civilian = {
+				large = GFX_FAR_Mir_Ghubar_large
+			}
+		}
+		country_leader = {
+			desc = FAR_Mir_Ghubar_desc
+			ideology = Conservatism_small
+			traits = { FAR_scholar_on_stage }
+		}
+	}
+	#穆罕默德·达乌德汗
+	FAR_Mohammad_Daoud_Khan = {
+		name = FAR_Mohammad_Daoud_Khan
+		portraits = {
+			civilian = {
+				large = GFX_FAR_Mohammad_Daoud_Khan_large
+			}
+		}
+		country_leader = {
+			desc = FAR_Mohammad_Daoud_Khan_desc
+			ideology = authoritarianism_small
+			traits = {  }
+		}
+	}
+}

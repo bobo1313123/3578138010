@@ -333,10 +333,11 @@ ideologies = {
 		color = { 0 93 149 }
 
 		rules = {
-			can_force_government = yes
-			can_send_volunteers = yes
-			can_puppet = yes
+			can_force_government = no
+			can_puppet = no
 			can_join_factions = no
+			can_create_factions = no
+			can_send_volunteers = yes
 		}
 
 		can_host_government_in_exile = yes
@@ -400,10 +401,11 @@ ideologies = {
 		faction_impact_on_world_tension = 0.1
 
 		rules = {
-			can_force_government = yes
-			can_send_volunteers = yes
-			can_puppet = yes
+			can_force_government = no
+			can_puppet = no
 			can_join_factions = no
+			can_create_factions = no
+			can_send_volunteers = yes
 		}
 		faction_modifiers = {
 		}

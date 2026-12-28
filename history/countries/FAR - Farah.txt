@@ -1,0 +1,89 @@
+capital = 2187
+oob = "FAR_1935"
+set_stability = 0.38
+set_war_support = 0.24
+starting_train_buffer = 0.45
+set_fuel_ratio = 0.50
+set_research_slots = 2
+load_focus_tree = generic_focus
+set_country_flag = tfe_second_leader #副领导人
+
+### 初始科技 ###
+set_technology = {
+	infantry_weapons = 1
+	tech_support = 1
+    tech_engineers = 1
+    tech_maintenance_company = 1
+	tech_military_police = 1
+	tech_mountaineers = 1
+	gw_artillery = 1
+
+	basic_train = 1
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1
+	}
+}
+
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = { 
+		gwtank_chassis = 1
+	}
+}
+
+add_offsite_building = {
+	type = arms_factory
+	level = 1
+}
+
+add_offsite_building = {
+	type = industrial_complex
+	level = 3
+}
+
+declare_war_on = {
+	target = KAN
+	type = civil_war
+}
+
+### 领导人 ###
+recruit_character = FAR_Mir_Ghubar #米尔·戈巴尔
+
+add_ideas = {
+	### 初始法案 ###
+    war_economy
+    closed_economy
+    service_by_requirement
+	### 初始民族精神 ###
+	FAR_gun_commands_Party #枪指挥党
+	FAR_Struggling_to_survive #困兽犹斗
+	FAR_realize_ideals_with_blood #实现理想，只唯有浴血
+
+	### 初始副领袖 ###
+	FAR_Mohammad_Daoud_Khan #穆罕默德·达乌德汗
+}
+
+set_politics = {
+	ruling_party = Conservatism
+	last_election = "1934.9.15"
+	election_frequency = 36
+	elections_allowed = no
+}
+
+set_popularities = {
+	Progressivism = 2
+	Liberalism = 8
+	Democracy = 12
+	Conservatism = 32
+	Authoritarianism = 40
+	tttt = 1
+	fascism = 5
+}

@@ -1,0 +1,50 @@
+ideas = {
+	country = {
+		### 初始民族精神 ###
+		#枪指挥党
+		FAR_gun_commands_Party = {
+			on_add = { log = "[GetLogRoot]: add idea FAR_gun_commands_Party" }
+			picture = gun_commands_Party
+			allowed = { always = no }			
+			modifier = {
+				political_power_factor = -0.15
+				mobilization_laws_cost_factor = -0.20
+				trade_laws_cost_factor = 0.20
+				economy_cost_factor = 0.20
+				war_support_factor = 0.10
+				conscription = 0.0125
+				command_power_gain = 0.15
+				experience_gain_army = 0.2
+			}
+		}
+		#困兽犹斗
+		FAR_Struggling_to_survive = {
+			on_add = { log = "[GetLogRoot]: add idea FAR_Struggling_to_survive" }
+			picture = Struggling_to_survive
+			allowed = { always = no }			
+			modifier = {
+				army_org = 8
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.15
+				army_defence_factor = 0.10
+				equipment_capture_factor = 0.30
+				experience_loss_factor = 0.10
+				industrial_capacity_factory = -0.20
+				research_speed_factor = -0.25
+			}
+		}
+		#实现理想，只唯有浴血
+		FAR_realize_ideals_with_blood = {
+			on_add = { log = "[GetLogRoot]: add idea FAR_realize_ideals_with_blood" }
+			picture = realize_ideals_with_blood
+			allowed = { always = no }			
+			modifier = {
+				surrender_limit = 0.15
+				conscription_factor = 0.25
+				minimum_training_level = -0.15
+				combat_width_factor = -0.10
+				out_of_supply_factor = -0.15
+			}
+		}
+	}
+}

@@ -1,0 +1,37 @@
+remove_claim_by_ROOT_and_add_core_of_ROOT = {
+	if = {
+		limit = { is_claimed_by = ROOT }
+		remove_claim_by = ROOT
+	}
+	if = {
+		limit = { NOT = { is_core_of = ROOT } }
+		add_core_of = ROOT
+	}
+}
+
+remove_claim_by_ROOT_and_add_core_of_ROOT_for_NWF = {
+	if = {
+		limit = { is_claimed_by = ROOT }
+		remove_claim_by = ROOT
+	}
+	if = {
+		limit = { is_claimed_by = AFG }
+		remove_claim_by = AFG
+	}
+	if = {
+		limit = { is_core_of = AFG }
+		remove_core_of = AFG
+	}
+	if = {
+		limit = { is_claimed_by = KAN }
+		remove_claim_by = KAN
+	}
+	if = {
+		limit = { is_core_of = KAN }
+		remove_core_of = KAN
+	}
+	if = {
+		limit = { NOT = { is_core_of = ROOT } }
+		add_core_of = ROOT
+	}
+}

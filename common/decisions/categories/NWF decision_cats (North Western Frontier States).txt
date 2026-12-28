@@ -1,0 +1,9 @@
+NWF_Afghanistan_collapse_war_decisions = { #内战决议
+	icon = GFX_decision_category_generic_formable_nations
+	allowed = { original_tag = NWF }
+	visible = {
+		NOT = {
+			has_country_flag = NWF_not_form_Pakhtunistan_yet
+		}
+	}
+}

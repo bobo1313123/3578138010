@@ -1,0 +1,46 @@
+#内战（普什图尼斯坦部分）
+NWF_Afghanistan_collapse_war_decisions = {
+    ### 初始决议 ###
+    #核心化普什图尼斯坦本土
+    #重组北普什图聚居区
+    NWF_Reorganize_Northern_Pashtuninhabited_areas = {
+        icon = GFX_decision_generic_form_nation
+        highlight_states = {
+            highlight_state_targets = {
+                state = 1897
+                state = 1895
+                state = 1469
+            }
+        }
+        available = {
+            has_full_control_of_state = 1897
+            has_full_control_of_state = 1895
+            has_full_control_of_state = 1469
+        }
+        cost = 25
+        fire_only_once = yes
+        modifier = {
+			political_power_gain = -0.05
+		}
+        days_remove = 30
+        remove_effect = {
+            1897 = { remove_claim_by_ROOT_and_add_core_of_ROOT = yes }
+            1895 = { remove_claim_by_ROOT_and_add_core_of_ROOT = yes }
+            1469 = { remove_claim_by_ROOT_and_add_core_of_ROOT = yes }
+            hidden_effect = {
+				every_country = {
+					limit = {
+						is_Afghanistan_tag = yes
+						exists = no
+					}
+					remove_state_core = 1897
+					remove_state_core = 1895
+					remove_state_core = 1469
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 1
+        }
+    }
+}

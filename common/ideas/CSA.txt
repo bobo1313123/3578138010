@@ -63,10 +63,11 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
-				stability_factor = -0.1
-				resistance_target = 0.25
-				industrial_capacity_factory = -0.1
-				consumer_goods_factor = -0.15
+				stability_factor = -0.25
+				resistance_target = 0.35
+				industrial_capacity_factory = -0.25
+				consumer_goods_factor = 0.2
+				conscription_factor = -0.1
 				custom_modifier_tooltip = CSA_west_slave_baodong_tt
 			}
 		}
@@ -85,11 +86,13 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
-				political_power_gain = 0.15
+				political_power_gain = 0.1
 				war_support_factor = 0.05
-				stability_weekly = 0.02
-				monthly_population = 0.1
-				production_speed_industrial_complex_factor = -0.1
+				stability_weekly = 0.0015
+				monthly_population = 0.05
+				production_speed_industrial_complex_factor = -0.2
+				production_speed_arms_factory_factor = -0.15
+				research_speed_factor = -0.15
 			}
 		}
 
@@ -107,12 +110,13 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
-				military_leader_cost_factor = -0.2
-				max_dig_in = 0.045
-				army_defence_factor =  0.04
-				army_core_defence_factor =  0.2
+				military_leader_cost_factor = -0.15
+				max_dig_in = 5
+				army_core_defence_factor = 0.15
 				cavalry_attack_factor = 0.1
-
+				land_doctrine_cost_factor = 0.25
+				planning_speed = -0.15
+				army_attack_factor = -0.1
 			}
 		}
 

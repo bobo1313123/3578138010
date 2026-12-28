@@ -1,3 +1,286 @@
+CSA_constitutional_convention = { #里士满“杰斐逊”国家立宪会议
+	CSA_convention_policy_divider = { #国家命令与政策平衡
+		icon = GFX_CSA_convention_divider
+		allowed = {
+			original_tag = CSA
+		}
+		visible = {
+			always = yes
+		}
+		available = {
+			always = no
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	CSA_convention_cmd_1 = { #修建利农工程
+		icon = GFX_decision_generic_construction
+		cost = 30
+		days_remove = 60
+		allowed = {
+			original_tag = CSA
+		}
+		visible = {
+			event_target:CSA_convention_farm_target = {
+				is_owned_and_controlled_by = ROOT
+				NOT = { has_state_flag = CSA_convention_farm_works_done }
+				infrastructure < 5
+			}
+		}
+		available = {
+			always = yes
+		}
+		modifier = {
+			civilian_factory_use = 1
+		}
+		remove_effect = {
+			event_target:CSA_convention_farm_target = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			hidden_effect = {
+				event_target:CSA_convention_farm_target = {
+					set_state_flag = CSA_convention_farm_works_done
+				}
+				random_owned_controlled_state = {
+					limit = {
+						NOT = { has_state_flag = CSA_convention_farm_works_done }
+						infrastructure < 5
+					}
+					save_global_event_target_as = CSA_convention_farm_target
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	CSA_convention_cmd_2 = { #修订新州法
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		days_remove = 45
+		fire_only_once = yes
+		allowed = {
+			original_tag = CSA
+		}
+		visible = {
+			always = yes
+		}
+		remove_effect = {
+			TEX = {
+				add_political_power = 15
+				add_stability = 0.07
+			}
+			NMX = {
+				add_political_power = 15
+				add_stability = 0.07
+			}
+			NAJ = {
+				add_political_power = 15
+				add_stability = 0.07
+			}
+			COO = {
+				add_political_power = 15
+				add_stability = 0.07
+			}
+			UTA = {
+				add_political_power = 15
+				add_stability = 0.07
+			}
+			ARI = {
+				add_political_power = 15
+				add_stability = 0.07
+			}
+			NEV = {
+				add_political_power = 15
+				add_stability = 0.07
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	CSA_convention_cmd_3 = { #加强军队训练
+		icon = GFX_decision_generic_military
+		cost = 20
+		days_remove = 60
+		days_re_enable = 180
+		allowed = {
+			original_tag = CSA
+		}
+		visible = {
+			always = yes
+		}
+		modifier = {
+			political_power_gain = -0.05
+			experience_gain_army = 0.2
+			training_time_factor = -0.1
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	CSA_convention_cmd_4 = { #特别科研拨款
+		icon = GFX_decision_generic_research
+		cost = 55
+		days_remove = 60
+		days_re_enable = 365
+		allowed = {
+			original_tag = CSA
+		}
+		visible = {
+			always = yes
+		}
+		modifier = {
+			research_speed_factor = 0.1
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	CSA_convention_cmd_5 = { #密布行政眼线
+		icon = GFX_decision_generic_intelligence_operation
+		cost = 15
+		days_remove = 60
+		days_re_enable = 90
+		allowed = {
+			original_tag = CSA
+		}
+		visible = {
+			always = yes
+		}
+		modifier = {
+			political_power_gain = -0.05
+		}
+		remove_effect = {
+			custom_effect_tooltip = CSA_convention_cmd_5_tt
+			hidden_effect = {
+				add_to_variable = { CSA_president_authority = 5 }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	CSA_convention_cmd_6 = { #贿买狱中要犯
+		icon = GFX_decision_generic_arrest
+		cost = 15
+		days_remove = 30
+		days_re_enable = 120
+		allowed = {
+			original_tag = CSA
+		}
+		visible = {
+			always = yes
+		}
+		modifier = {
+			fascism_drift = -0.1
+			Conservatism_drift = -0.1
+		}
+		complete_effect = {
+			custom_effect_tooltip = CSA_convention_cmd_6_tt
+			hidden_effect = {
+				add_to_variable = { CSA_legislature_voice = 5 }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	CSA_convention_cmd_7 = { #团结说服州政府
+		icon = GFX_decision_generic_political_rally
+		cost = 15
+		days_remove = 60
+		days_re_enable = 120
+		allowed = {
+			original_tag = CSA
+		}
+		visible = {
+			always = yes
+		}
+		targeted_modifier = {
+			tag = TEX
+			stability_factor = -0.03
+			production_speed_infrastructure_factor = -0.05
+			mobilization_speed = -0.1
+		}
+		targeted_modifier = {
+			tag = NMX
+			stability_factor = -0.03
+			production_speed_infrastructure_factor = -0.05
+			mobilization_speed = -0.1
+		}
+		targeted_modifier = {
+			tag = NAJ
+			stability_factor = -0.03
+			production_speed_infrastructure_factor = -0.05
+			mobilization_speed = -0.1
+		}
+		targeted_modifier = {
+			tag = COO
+			stability_factor = -0.03
+			production_speed_infrastructure_factor = -0.05
+			mobilization_speed = -0.1
+		}
+		targeted_modifier = {
+			tag = UTA
+			stability_factor = -0.03
+			production_speed_infrastructure_factor = -0.05
+			mobilization_speed = -0.1
+		}
+		targeted_modifier = {
+			tag = ARI
+			stability_factor = -0.03
+			production_speed_infrastructure_factor = -0.05
+			mobilization_speed = -0.1
+		}
+		targeted_modifier = {
+			tag = NEV
+			stability_factor = -0.03
+			production_speed_infrastructure_factor = -0.05
+			mobilization_speed = -0.1
+		}
+		remove_effect = {
+			custom_effect_tooltip = CSA_convention_cmd_7_tt
+			add_popularity = { ideology = Progressivism popularity = -0.03 }
+			add_popularity = { ideology = Socialism popularity = -0.03 }
+			add_popularity = { ideology = communism popularity = -0.03 }
+			hidden_effect = {
+				add_to_variable = { CSA_state_loyalty = 5 }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	CSA_convention_cmd_8 = { #纵容私刑惩戒
+		icon = GFX_decision_generic_nationalism
+		cost = 15
+		days_re_enable = 120
+		allowed = {
+			original_tag = CSA
+		}
+		visible = {
+			always = yes
+		}
+		complete_effect = {
+			add_stability = -0.05
+			custom_effect_tooltip = CSA_convention_cmd_8_tt
+			hidden_effect = {
+				add_to_variable = { CSA_president_authority = -8 }
+				add_to_variable = { CSA_kkk_influence = 6 }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}
+
 CSA_Richmond_Confederation = { # 里士满邦联大会
 	
 	CSA_mobilize_people = { #利用民众
@@ -40,6 +323,13 @@ CSA_western_affairs_decision = { #西部事宜
 }
 
 CSA_Southern_Rise_Again = { #南方再崛起
+	CSA_Southern_Rise_Again_divider = { #分隔条
+		icon = GFX_CSA_convention_divider
+		allowed = { original_tag = CSA }
+		visible = { always = yes }
+		available = { always = no }
+		ai_will_do = { factor = 0 }
+	}
 	#国有化农田
 	CSA_nationalize_farmland = {
 		icon = GFX_decision_generic_confiscation

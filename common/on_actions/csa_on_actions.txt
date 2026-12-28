@@ -12,7 +12,48 @@ on_actions = {
 				set_variable = { CSA_army_support = 30 }
 				set_variable = { CSA_intellectual_support = 29 }
 				set_variable = { CSA_broadcast_count = 0 }
+				#立宪会议：总统权威、立法团话语权、州政府忠诚度、三K党影响力初值
+				set_variable = { CSA_president_authority = 71 }
+				set_variable = { CSA_legislature_voice = 49 }
+				set_variable = { CSA_state_loyalty = 50 }
+				set_variable = { CSA_kkk_influence = 32 }
+				#立宪会议：修建利农工程预先锁定目标州
+				random_owned_controlled_state = {
+					limit = {
+						NOT = { has_state_flag = CSA_convention_farm_works_done }
+						infrastructure < 5
+					}
+					save_global_event_target_as = CSA_convention_farm_target
+				}
 			}			
+		}
+	}
+
+	on_monthly_CSA = {
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_decision = CSA_convention_cmd_1 }
+					NOT = {
+						event_target:CSA_convention_farm_target = {
+							is_owned_and_controlled_by = ROOT
+							NOT = { has_state_flag = CSA_convention_farm_works_done }
+							infrastructure < 5
+						}
+					}
+					any_owned_controlled_state = {
+						NOT = { has_state_flag = CSA_convention_farm_works_done }
+						infrastructure < 5
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						NOT = { has_state_flag = CSA_convention_farm_works_done }
+						infrastructure < 5
+					}
+					save_global_event_target_as = CSA_convention_farm_target
+				}
+			}
 		}
 	}
 }

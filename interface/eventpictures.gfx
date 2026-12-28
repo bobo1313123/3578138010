@@ -16,6 +16,26 @@ spriteTypes = {
 	}
 
 	spriteType = {
+		name = "GFX_report_event_germany_snow"
+		texturefile = "gfx/event_pictures/report_event_germany_snow.png"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_germany_early_spring"
+		texturefile = "gfx/event_pictures/report_event_germany_early_spring.png"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_germany_summer"
+		texturefile = "gfx/event_pictures/report_event_germany_summer.png"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_germany_midsummer"
+		texturefile = "gfx/event_pictures/report_event_germany_midsummer.png"
+	}
+
+	spriteType = {
 		name = "GFX_report_event_canada_ronnie"
 		texturefile = "gfx/event_pictures/report_event_canada_ronnie.dds"
 	}

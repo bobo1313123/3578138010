@@ -807,7 +807,7 @@ bitmapfonts = {
 		A = { 56 56 56 } #Authoritarianism
 		p = { 24 24 24 } #tttt
 		f = { 102 51 0 } #fascism
-		n = { 51 25 0 } #nazism
+		n = { 124 67 36 } #nazism
 
 		u = { 72 194 239 } #Federal blue
 		k = { 140 142 146 } #Confederate grey

@@ -158,7 +158,7 @@ guiTypes = {
 			font = "hoi_16mbs"
 			borderSize = { x = 0 y = 0 }
 			text = ""
-			maxWidth = 470
+			maxWidth = 492
 		}
 		
 		instantTextboxType = {
@@ -416,6 +416,22 @@ guiTypes = {
 			spriteType = "GFX_decision_item_progress_bad"
 		}
 
+		buttonType = {
+			name = "track_decision_checkbox"
+			position = { x = 437 y = 7 }
+			quadTextureSprite = "GFX_checkbox_small4"
+			clicksound = decisions_ui_button
+			frame = 2
+		}
+
+		buttonType = {
+			name = "btn_select"
+			position = {x=465 y=6}
+			spriteType = "GFX_decision_select_icon_strip"
+			clicksound = decisions_ui_checkbox
+			frame = 2
+		}
+
 		iconType = {
 			name = "icon"
 			position = {x=30 y=19}
@@ -460,22 +476,6 @@ guiTypes = {
 			maxWidth = 320
 			maxHeight = 32
 			format = right
-		}
-		
-		buttonType = {
-			name = "track_decision_checkbox"
-			position = { x = 437 y = 7 }
-			quadTextureSprite = "GFX_checkbox_small4"
-			clicksound = decisions_ui_button
-			frame = 2
-		}
-
-		buttonType = {
-			name = "btn_select"
-			position = {x=465 y=6}
-			spriteType = "GFX_decision_select_icon_strip"
-			clicksound = decisions_ui_checkbox
-			frame = 2
 		}
 	}
 

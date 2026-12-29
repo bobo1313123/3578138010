@@ -405,5 +405,11 @@ defined_text = {
 		}
 		localization_key = Sufi_Imamism
 	}
+	text = {
+		trigger = { #松散部族
+			has_country_leader_ideology = Decentralized_Nations
+		}
+		localization_key = Decentralized_Nations
+	}
 }
 	

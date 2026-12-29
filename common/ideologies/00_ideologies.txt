@@ -562,6 +562,10 @@ ideologies = {
 				can_be_randomly_selected = no
 				color = { 71  113  97 }
 			}
+			Decentralized_Nations = { #松散部族
+				can_be_randomly_selected = no
+				color = rgb { 205 194 174 }
+			}
 		}
 
 		dynamic_faction_names = {

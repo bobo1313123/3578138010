@@ -554,6 +554,11 @@ spriteTypes = {
 		texturefile = "gfx/leaders/FAR/FAR_Mohammad_Daoud_Khan.dds"
 		legacy_lazy_load = no
 	}
+	#卡菲里斯坦
+	spriteType = { #迪扎内神侍·科里
+		name = "GFX_KAF_Dizane_Kori_large"
+		texturefile = "gfx/leaders/KAF/KAF_Dizane_Kori.dds"
+	}
 	### 中东大区 ###
 	#奥斯曼帝国
 	#领导人

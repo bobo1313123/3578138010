@@ -6,10 +6,10 @@ state = {
 	}
 	history = {
 		owner = AFG
-		add_core_of = NWF
 		add_core_of = PAK
 		add_claim_by = KHL
         add_claim_by = AFG
+        add_claim_by = NWF
 		victory_points = {
 			15995 1
 		}

@@ -1,4 +1,6 @@
 ﻿l_simp_chinese:
+ autonomy_Autonomous_Province: "民族自治省"
+ 
  NWF: "普什图"
  NWF_ADJ: "普什图"
  NWF_DEF: "普什图"
@@ -8,6 +10,10 @@
  NWF_Pakhtunistan: "普什图尼斯坦"
  NWF_Pakhtunistan_ADJ: "普什图尼斯坦"
  NWF_Pakhtunistan_DEF: "普什图尼斯坦"
+
+ KAN_Balochistan_Province: "西坎大哈俾路支自治省"
+ KAN_Balochistan_Province_ADJ: "西坎大哈自治省"
+ KAN_Balochistan_Province_DEF: "西坎大哈自治省"
 
  NWF_tttt_party: "传统主义伊斯兰运动"
  NWF_tttt_party_long: "传统主义伊斯兰运动"
@@ -28,4 +34,14 @@
  NWF_Ghazi_desc: "“加齐”原意指参与“加兹瓦”（早期伊斯兰教的远征或突袭）的战士，在传统语境中，与非穆斯林作战并凯旋归来的穆斯林战士被称为“加齐”。而苦行僧将创办的普什图语官方报纸冠以这个名字，正是为用“圣战勇士”的尊称以维持各部落的士气与政治动员。"
 
  NWF_Afghanistan_collapse_war_decisions: "普什图尼斯坦统一梦"
- NWF_Reorganize_Northern_Pashtuninhabited_areas: "重组北普什图聚居区"
+ NWF_Reorganize_Northern_Pashtuninhabited_areas: "重组北普什图传统聚居区"
+ NWF_Reorganize_Western_Pashtuninhabited_areas: "重组西普什图传统聚居区"
+ NWF_Integrating_Pashtuns_of_Kabul: "整合喀布尔普什图族"
+ NWF_Integrating_Kandahar_of_Kabul: "整合坎大哈普什图族"
+ NWF_Ethnic_Issues_in_Nimruz: "尼姆鲁兹民族问题"
+
+ tfe_pak_puppet.1.t: "为俾路支建立自治区？"
+ tfe_pak_puppet.1.d: ""
+ tfe_pak_puppet.a: "建立西坎大哈自治省"
+ tfe_pak_puppet.b: "应当组织此地普什图人"
+ 

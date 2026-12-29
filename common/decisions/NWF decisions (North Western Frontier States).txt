@@ -2,7 +2,7 @@
 NWF_Afghanistan_collapse_war_decisions = {
     ### 初始决议 ###
     #核心化普什图尼斯坦本土
-    #重组北普什图聚居区
+    #重组北普什图传统聚居区
     NWF_Reorganize_Northern_Pashtuninhabited_areas = {
         icon = GFX_decision_generic_form_nation
         highlight_states = {
@@ -17,12 +17,12 @@ NWF_Afghanistan_collapse_war_decisions = {
             has_full_control_of_state = 1895
             has_full_control_of_state = 1469
         }
-        cost = 25
+        cost = 10
         fire_only_once = yes
         modifier = {
 			political_power_gain = -0.05
 		}
-        days_remove = 30
+        days_remove = 20
         remove_effect = {
             1897 = { remove_claim_by_ROOT_and_add_core_of_ROOT = yes }
             1895 = { remove_claim_by_ROOT_and_add_core_of_ROOT = yes }
@@ -40,7 +40,164 @@ NWF_Afghanistan_collapse_war_decisions = {
 			}
 		}
 		ai_will_do = {
-			factor = 1
+			factor = 20
         }
     }
+    #重组西普什图传统聚居区
+    NWF_Reorganize_Western_Pashtuninhabited_areas = {
+        icon = GFX_decision_generic_form_nation
+        highlight_states = {
+            highlight_state_targets = {
+                state = 1883
+                state = 442
+                state = 1473
+                state = 1889
+            }
+        }
+        available = {
+            has_full_control_of_state = 1883
+            has_full_control_of_state = 442
+            has_full_control_of_state = 1473
+            has_full_control_of_state = 1889
+        }
+        cost = 10
+        fire_only_once = yes
+        modifier = {
+			political_power_gain = -0.05
+		}
+        days_remove = 20
+        remove_effect = {
+            1883 = { remove_claim_by_ROOT_and_add_core_of_ROOT = yes }
+            442 = { remove_claim_by_ROOT_and_add_core_of_ROOT = yes }
+            1473 = { remove_claim_by_ROOT_and_add_core_of_ROOT = yes }
+            1889 = { remove_claim_by_ROOT_and_add_core_of_ROOT = yes }
+            hidden_effect = {
+				every_country = {
+					limit = {
+						is_Afghanistan_tag = yes
+						exists = no
+					}
+					remove_state_core = 1883
+                    remove_state_claim = 442
+					remove_state_core = 442
+                    remove_state_core = 1473
+                    remove_state_claim = 1889
+					remove_state_core = 1889
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 20
+        }
+    }
+    #整合喀布尔普什图族
+    NWF_Integrating_Pashtuns_of_Kabul = {
+        icon = GFX_decision_generic_form_nation
+        highlight_states = {
+            highlight_state_targets = {
+                state = 2190
+                state = 267
+            }
+        }
+        available = {
+            has_full_control_of_state = 2190
+            has_full_control_of_state = 267
+        }
+        cost = 15
+        fire_only_once = yes
+        modifier = {
+			political_power_gain = -0.08
+		}
+        days_remove = 30
+        remove_effect = {
+            2190 = { remove_claim_by_ROOT_and_add_core_of_ROOT = yes }
+            267 = { remove_claim_by_ROOT_and_add_core_of_ROOT = yes }
+            hidden_effect = {
+				every_country = {
+					limit = {
+						is_Afghanistan_tag = yes
+						exists = no
+					}
+					remove_state_core = 2190
+					remove_state_core = 267
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+        }
+    }
+    #整合坎大哈普什图族
+    NWF_Integrating_Kandahar_of_Kabul = {
+        icon = GFX_decision_generic_form_nation
+        highlight_states = {
+            highlight_state_targets = {
+                state = 2192
+                state = 2193
+                state = 929
+                state = 415
+            }
+        }
+        available = {
+            has_full_control_of_state = 2192
+            has_full_control_of_state = 2193
+            has_full_control_of_state = 929
+            has_full_control_of_state = 415
+        }
+        cost = 15
+        fire_only_once = yes
+        modifier = {
+			political_power_gain = -0.10
+		}
+        days_remove = 25
+        remove_effect = {
+            2192 = { remove_claim_by_ROOT_and_add_core_of_ROOT = yes }
+            2193 = { remove_claim_by_ROOT_and_add_core_of_ROOT = yes }
+            929 = { remove_claim_by_ROOT_and_add_core_of_ROOT = yes }
+            415 = { remove_claim_by_ROOT_and_add_core_of_ROOT = yes }
+            hidden_effect = {
+				every_country = {
+					limit = {
+						is_Afghanistan_tag = yes
+						exists = no
+					}
+                    remove_state_claim = 2192
+					remove_state_core = 2192
+                    remove_state_claim = 2193
+					remove_state_core = 2193
+                    remove_state_claim = 929
+					remove_state_core = 929
+                    remove_state_claim = 415
+                    remove_state_core = 415
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+        }
+    }
+    #异教徒之地的结局
+    
+    #尼姆鲁兹民族问题
+    NWF_Ethnic_Issues_in_Nimruz = {
+        icon = GFX_decision_generic_form_nation
+        visible = {
+            NOT = { country_exists = KAN }
+        }
+        available = {
+            has_full_control_of_state = 1472
+        }
+        cost = 15
+        fire_only_once = yes
+        complete_effect = {
+            country_event = {
+                id = tfe_pak_puppet.1
+                days = 3
+            }
+        }
+		ai_will_do = {
+			factor = 10
+        }
+    }
+
 }

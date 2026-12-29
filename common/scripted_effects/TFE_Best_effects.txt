@@ -8,6 +8,15 @@ remove_claim_by_ROOT_and_add_core_of_ROOT = {
 		add_core_of = ROOT
 	}
 }
+add_claim_by_ROOT_if_has_no_core = {
+	if = {
+		limit = {
+			not = { is_core_of = ROOT }
+			not = { is_claimed_by = ROOT }
+		}
+		add_claim_by = ROOT
+	}
+}
 
 remove_claim_by_ROOT_and_add_core_of_ROOT_for_NWF = {
 	if = {

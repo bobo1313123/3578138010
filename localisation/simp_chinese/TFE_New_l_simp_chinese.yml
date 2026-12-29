@@ -2,12 +2,6 @@
       #傀儡类型
       Autonomous_state:0 "自治邦"
 
-      #顺从度造核
-      territorial_integration: "整合"
-      territorial_integration_tt: "§H顺从度达到50%§!（所需的顺从度因地区而异）时获得地区核心。"
-      state_integration_alert_title: "地区整合完成"
-      state_integration_alert_message: "§Y[?integrated_state.GetName]§!现在是§Y[ROOT.GetNameWithFlag]§!的核心地区。"
-
       #执政联盟
       add_to_coalition: "§Y[?coalition_partner_var.GetTokenLocalizedKey]§!党派将加入联盟。"
       remove_from_coalition: "§Y[?coalition_partner_var.GetTokenLocalizedKey]§!党派将离开联盟。"

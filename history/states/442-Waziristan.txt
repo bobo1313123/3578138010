@@ -6,9 +6,9 @@ state = {
         owner = AFG
 		controller = NWF
 		add_core_of = PAK
-        add_core_of = NWF
 		add_claim_by = AFG
         add_claim_by = KHL
+        add_claim_by = NWF
 		buildings = {
 			infrastructure = 1
 		}

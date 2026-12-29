@@ -2,6 +2,10 @@ NRO = {
 	color = rgb { 84 140 107 }
 	color_ui = rgb { 76 127 97 }
 }
+FAR = {
+	color = rgb { 28 165 105 }
+	color_ui = rgb { 28 165 105 }
+}
 PUK = {
 	color = rgb { 162 109 126 }
 	color_ui = rgb { 138 180 128 }

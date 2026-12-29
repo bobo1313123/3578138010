@@ -1,0 +1,66 @@
+add_namespace = tfe_pak_puppet
+
+#为俾路支建立自治区？
+country_event = {
+	id = tfe_pak_puppet.1
+	title = tfe_pak_puppet.1.t
+	desc = tfe_pak_puppet.1.d
+	is_triggered_only = yes
+	immediate = { log = "[GetDateText]: [Root.GetName]: event tfe_pak_puppet.1" }
+	option = {
+		name = tfe_pak_puppet.a #建立西坎大哈自治省
+		ai_chance = { 
+			base = 20
+			modifier = {
+				has_war = no
+				factor = 0
+			}
+			modifier = {
+				surrender_progress > 0.20
+				factor = 1.5
+			}
+		}
+		set_autonomy = {
+			target = KAN
+			autonomy_state = autonomy_Autonomous_Province
+		}
+		hidden_effect = {
+			KAN = {
+        		every_core_state = {
+					remove_core_of = KAN
+				}
+				transfer_state = 1472
+				add_state_core = 1472
+				set_popularities = {
+					Authoritarianism = 10
+					tttt = 10
+					fascism = 80
+				}
+				set_cosmetic_tag = KAN_Balochistan_Province #西坎大哈自治省
+			}
+			add_offsite_building = {
+				type = industrial_complex
+				level = 1
+			}
+		}
+	}
+	option = {
+		name = tfe_pak_puppet.b #应当组织此地普什图人
+		ai_chance = { 
+			base = 20
+			modifier = {
+				surrender_progress > 0.20
+				factor = 1.5
+			}
+			modifier = {
+				has_stability > 0.35
+				factor = 1.5
+			}
+		}
+		add_political_power = -50
+		1472 = {
+			add_claim_by_ROOT_if_has_no_core = yes
+			enable_state_integration_80_compliance = yes
+		}
+	}
+}

@@ -38,10 +38,14 @@
  NWF_Reorganize_Western_Pashtuninhabited_areas: "重组西普什图传统聚居区"
  NWF_Integrating_Pashtuns_of_Kabul: "整合喀布尔普什图族"
  NWF_Integrating_Kandahar_of_Kabul: "整合坎大哈普什图族"
+ NWF_Consequences_of_Heathens_Land: "异教徒之地的归宿"
  NWF_Ethnic_Issues_in_Nimruz: "尼姆鲁兹民族问题"
 
  tfe_pak_puppet.1.t: "为俾路支建立自治区？"
  tfe_pak_puppet.1.d: ""
- tfe_pak_puppet.a: "建立西坎大哈自治省"
- tfe_pak_puppet.b: "应当组织此地普什图人"
+ tfe_pak_puppet.1.a: "建立西坎大哈自治省"
+ tfe_pak_puppet.1.b: "应当组织此地普什图人"
+ tfe_pak_puppet.2.t: "重建卡菲里斯坦？"
+ tfe_pak_puppet.2.d: ""
+ tfe_pak_puppet.2.a: "根本不需要穷山恶水"
  

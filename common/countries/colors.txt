@@ -6,6 +6,10 @@ FAR = {
 	color = rgb { 28 165 105 }
 	color_ui = rgb { 28 165 105 }
 }
+KAF = {
+	color = rgb { 199 110 0 }
+	color_ui = rgb { 199 110 0 }
+}
 PUK = {
 	color = rgb { 162 109 126 }
 	color_ui = rgb { 138 180 128 }

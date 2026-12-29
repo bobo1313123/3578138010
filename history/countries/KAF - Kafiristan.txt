@@ -1,0 +1,65 @@
+capital = 415
+set_stability = 0.15
+set_war_support = 0.05
+starting_train_buffer = 0.05
+set_fuel_ratio = 0
+set_research_slots = 1
+load_focus_tree = generic_focus
+
+### 初始科技 ###
+set_technology = {
+	infantry_weapons = 1
+	tech_support = 1
+    tech_engineers = 1
+	tech_military_police = 1
+	tech_mountaineers = 1
+	gw_artillery = 1
+
+	basic_train = 1
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1
+	}
+}
+
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = { 
+		gwtank_chassis = 1
+	}
+}
+add_offsite_building = {
+	type = industrial_complex
+	level = 2
+}
+
+### 领导人 ###
+recruit_character = KAF_Dizane_Kori #迪扎内神侍·科里
+
+add_ideas = {
+	### 初始法案 ###
+    closed_economy
+	volunteer_only
+	### 初始民族精神 ###
+	KAF_Animistic_Vedism #泛灵吠陀教
+	KAF_Valley_Tribe #山谷部族
+}
+
+
+set_politics = {
+	ruling_party = nazism
+	last_election = "1934.9.15"
+	election_frequency = 36
+	elections_allowed = no
+}
+
+set_popularities = {
+	nazism = 100
+}

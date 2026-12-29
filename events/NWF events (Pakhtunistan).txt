@@ -8,7 +8,7 @@ country_event = {
 	is_triggered_only = yes
 	immediate = { log = "[GetDateText]: [Root.GetName]: event tfe_pak_puppet.1" }
 	option = {
-		name = tfe_pak_puppet.a #建立西坎大哈自治省
+		name = tfe_pak_puppet.1.a #建立西坎大哈自治省
 		ai_chance = { 
 			base = 20
 			modifier = {
@@ -36,6 +36,8 @@ country_event = {
 					tttt = 10
 					fascism = 80
 				}
+				remove_ideas = KAN_Militaryaid_from_brotherly_nations
+				remove_ideas = KAN_Hanafi_Madhhab
 				set_cosmetic_tag = KAN_Balochistan_Province #西坎大哈自治省
 			}
 			add_offsite_building = {
@@ -45,7 +47,7 @@ country_event = {
 		}
 	}
 	option = {
-		name = tfe_pak_puppet.b #应当组织此地普什图人
+		name = tfe_pak_puppet.1.b #应当组织此地普什图人
 		ai_chance = { 
 			base = 20
 			modifier = {
@@ -62,5 +64,33 @@ country_event = {
 			add_claim_by_ROOT_if_has_no_core = yes
 			enable_state_integration_80_compliance = yes
 		}
+	}
+}
+
+#重建卡菲里斯坦？
+country_event = {
+	id = tfe_pak_puppet.2
+	title = tfe_pak_puppet.2.t
+	desc = tfe_pak_puppet.2.d
+	is_triggered_only = yes
+	immediate = { log = "[GetDateText]: [Root.GetName]: event tfe_pak_puppet.2" }
+	option = {
+		name = tfe_pak_puppet.2.a #根本不需要穷山恶水
+		ai_chance = { 
+			base = 25
+		}
+		hidden_effect = {
+			1898 = {
+				if = {
+					limit = { is_claimed_by = AFG }
+					remove_claim_by = AFG
+				}
+				if = {
+					limit = { is_core_of = AFG }
+					remove_core_of = AFG
+				}
+			}
+		}
+		release = KAF
 	}
 }

@@ -176,8 +176,27 @@ NWF_Afghanistan_collapse_war_decisions = {
 			factor = 10
         }
     }
-    #异教徒之地的结局
-    
+    #异教徒之地的归宿
+    NWF_Consequences_of_Heathens_Land = {
+        icon = GFX_decision_generic_form_nation
+        visible = {
+            NOT = { country_exists = AFG }
+        }
+        available = {
+            has_full_control_of_state = 1898
+        }
+        cost = 15
+        fire_only_once = yes
+        complete_effect = {
+            country_event = {
+                id = tfe_pak_puppet.2
+                days = 3
+            }
+        }
+		ai_will_do = {
+			factor = 10
+        }
+    }
     #尼姆鲁兹民族问题
     NWF_Ethnic_Issues_in_Nimruz = {
         icon = GFX_decision_generic_form_nation

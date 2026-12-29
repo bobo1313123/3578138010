@@ -7,8 +7,9 @@ state = {
 
 	history = {
 		owner = AFG
-		add_core_of = PAK
-		add_core_of = KHL
+		add_core_of = KAF
+		add_claim_by = KHL
+		add_claim_by = AFG
 		victory_points = {
 			16005 3
 		}
@@ -18,7 +19,7 @@ state = {
 		buildings = {
 			infrastructure = 1
 		}
-		add_claim_by = AFG
+		
 	}
 
 	provinces = {

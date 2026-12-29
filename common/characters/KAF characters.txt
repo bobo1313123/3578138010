@@ -1,0 +1,16 @@
+characters = {
+	#领导人
+	#迪扎内神侍·科里
+	KAF_Dizane_Kori = {
+		name = KAF_Dizane_Kori
+		portraits = {
+			civilian = {
+				large = GFX_KAF_Dizane_Kori_large
+			}
+		}
+		country_leader = {
+			ideology = Decentralized_Nations
+			traits = { KAF_leader }
+		}
+	}
+}

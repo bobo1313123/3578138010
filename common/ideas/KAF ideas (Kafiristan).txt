@@ -1,0 +1,30 @@
+ideas = {
+	country = {
+		### 初始民族精神 ###
+		#泛灵吠陀教
+		KAF_Animistic_Vedism = {
+			on_add = { log = "[GetLogRoot]: add idea KAF_Animistic_Vedism" }
+			picture = Animistic_Vedism
+			allowed = { always = no }
+			modifier = {
+				stability_factor = -0.15
+				political_power_gain = -0.10
+				compliance_growth = -0.30
+				army_attack_factor = -0.40
+			}
+		}
+		#山谷部族
+		KAF_Valley_Tribe = {
+			on_add = { log = "[GetLogRoot]: add idea KAF_Valley_Tribe" }
+			picture = Valley_Tribe
+			allowed = { always = no }
+			modifier = {
+				research_speed_factor = -1.5
+				industrial_capacity_factory = -1.2
+				mobilization_laws_cost_factor = 3.00
+				trade_laws_cost_factor = 3.00
+				economy_cost_factor = 3.00
+			}
+		}
+	}
+}

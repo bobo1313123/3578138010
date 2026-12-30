@@ -26,5 +26,36 @@ ideas = {
 				economy_cost_factor = 3.00
 			}
 		}
+		### 被普什图征服 ###
+		#泛灵齐米
+		KAF_Animistic_Dhimmi = {
+			on_add = { log = "[GetLogRoot]: add idea KAF_Animistic_Dhimmi" }
+			picture = Animistic_Dhimmi
+			allowed = { always = no }
+			modifier = {
+				stability_factor = -0.05
+				compliance_growth = -0.15
+				local_resources_factor = 0.15
+				local_building_slots_factor = 0.15
+				cic_to_overlord_factor = 0.20
+				mic_to_overlord_factor = 0.10
+				extra_trade_to_overlord_factor = 0.25
+			}
+		}
+		#伊克塔
+		KAF_Iqta = {
+			on_add = { log = "[GetLogRoot]: add idea KAF_Iqta" }
+			picture = Iqta
+			allowed = { always = no }
+			modifier = {
+				stability_factor = -0.05
+				compliance_growth = -0.15
+				local_resources_factor = 0.15
+				local_building_slots_factor = 0.15
+				cic_to_overlord_factor = 0.20
+				mic_to_overlord_factor = 0.10
+				extra_trade_to_overlord_factor = 0.25
+			}
+		}
 	}
 }

@@ -564,7 +564,7 @@ ideologies = {
 			}
 			Decentralized_Nations = { #松散部族
 				can_be_randomly_selected = no
-				color = rgb { 205 194 174 }
+				color = { 248 248 248 }
 			}
 		}
 

@@ -555,6 +555,10 @@ spriteTypes = {
 		legacy_lazy_load = no
 	}
 	#卡菲里斯坦
+	spriteType = { #艾哈迈德·汗
+		name = "GFX_KAF_Ahmed_Khan_large"
+		texturefile = "gfx/leaders/KAF/KAF_Ahmed_Khan.dds"
+	}
 	spriteType = { #迪扎内神侍·科里
 		name = "GFX_KAF_Dizane_Kori_large"
 		texturefile = "gfx/leaders/KAF/KAF_Dizane_Kori.dds"

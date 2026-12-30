@@ -1,5 +1,18 @@
 characters = {
 	#领导人
+	#艾哈迈德·汗
+	KAF_Ahmed_Khan = {
+		name = KAF_Ahmed_Khan
+		portraits = {
+			civilian = {
+				large = GFX_KAF_Ahmed_Khan_large
+			}
+		}
+		country_leader = {
+			ideology = Islamism
+			traits = { KAF_muqti }
+		}
+	}
 	#迪扎内神侍·科里
 	KAF_Dizane_Kori = {
 		name = KAF_Dizane_Kori

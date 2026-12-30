@@ -93,4 +93,68 @@ country_event = {
 		}
 		release = KAF
 	}
+	option = {
+		name = tfe_pak_puppet.2.b #建立受我们控制的努里斯坦
+		ai_chance = { 
+			base = 10
+		}
+		hidden_effect = {
+			KAF = {
+				transfer_state = 1898
+			}
+			1898 = {
+				if = {
+					limit = { is_claimed_by = AFG }
+					remove_claim_by = AFG
+				}
+				if = {
+					limit = { is_core_of = AFG }
+					remove_core_of = AFG
+				}
+			}
+		}
+		set_autonomy = {
+			target = KAF
+			autonomy_state = autonomy_Autonomous_Province
+		}
+		hidden_effect = {
+			KAF = {
+				set_stability = 0.25
+				set_war_support = 0.20
+				set_popularities = {
+					fascism = 35
+					nazism = 65
+				}
+				remove_ideas = KAF_Animistic_Vedism
+				remove_ideas = KAF_Valley_Tribe
+				add_ideas = KAF_Animistic_Dhimmi
+				add_ideas = KAF_Iqta
+				set_cosmetic_tag = KAF_Nuristan #努里斯坦
+			}
+		}
+	}
+	option = {
+		name = tfe_pak_puppet.2.c #这里依然是战略要地
+		ai_chance = { 
+			base = 3
+			modifier = {
+				has_war = no
+				factor = 0
+			}
+		}
+		hidden_effect = {
+			1898 = {
+				if = {
+					limit = { is_claimed_by = AFG }
+					remove_claim_by = AFG
+				}
+				if = {
+					limit = { is_core_of = AFG }
+					remove_core_of = AFG
+				}
+			}
+		}
+		add_political_power = -25
+		add_state_claim = 1898
+	}
 }

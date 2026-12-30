@@ -14,6 +14,9 @@
  KAN_Balochistan_Province: "西坎大哈俾路支自治省"
  KAN_Balochistan_Province_ADJ: "西坎大哈自治省"
  KAN_Balochistan_Province_DEF: "西坎大哈自治省"
+ KAF_Nuristan: "努里斯坦"
+ KAF_Nuristan_ADJ: "努里斯坦"
+ KAF_Nuristan_DEF: "努里斯坦"
 
  NWF_tttt_party: "传统主义伊斯兰运动"
  NWF_tttt_party_long: "传统主义伊斯兰运动"
@@ -48,4 +51,6 @@
  tfe_pak_puppet.2.t: "重建卡菲里斯坦？"
  tfe_pak_puppet.2.d: ""
  tfe_pak_puppet.2.a: "根本不需要穷山恶水"
- 
+ tfe_pak_puppet.2.b: "建立受我们控制的努里斯坦"
+ tfe_pak_puppet.2.c: "这里依然是战略要地"
+

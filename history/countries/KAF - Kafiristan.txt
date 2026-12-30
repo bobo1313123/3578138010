@@ -41,6 +41,7 @@ add_offsite_building = {
 }
 
 ### 领导人 ###
+recruit_character = KAF_Ahmed_Khan #艾哈迈德·汗
 recruit_character = KAF_Dizane_Kori #迪扎内神侍·科里
 
 add_ideas = {

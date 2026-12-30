@@ -1,5 +1,11 @@
 leader_traits ={
 	#领导人特质
+	#穆克提
+	KAF_muqti = {
+		random = no
+		political_power_cost = -0.12
+		stability_factor = 0.08
+	}
 	#头人
 	KAF_leader = { 
 		random = no

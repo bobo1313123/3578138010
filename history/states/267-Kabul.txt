@@ -1,12 +1,14 @@
 state = {
 	id = 267
 	name = "STATE_267" # Kabul
-manpower = 314246
+    manpower = 314246
 
 	state_category = large_town
 
 	resources = {
-		chromium = 2
+		chromium = 4
+		tungsten = 3
+		steel = 4
 	}
 	history = {
 		owner = AFG

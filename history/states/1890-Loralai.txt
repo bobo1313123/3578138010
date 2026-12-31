@@ -1,9 +1,12 @@
 state = {
 	id = 1890
 	name = "STATE_1890"
-	provinces = {
-		7847 4990
+    resources = {
+		chromium = 5
+		coal = 3
+		oil = 3
 	}
+	
 	history = {
 		owner = NWF
 		add_core_of = PAK
@@ -15,8 +18,12 @@ state = {
 			arms_factory = 1
 		}
 		victory_points = {
-			7847 1
+			7847 2
 		}
+	}
+
+    provinces = {
+		7847 4990
 	}
     manpower = 32244
 	buildings_max_level_factor = 1.000

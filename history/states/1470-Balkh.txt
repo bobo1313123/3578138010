@@ -1,6 +1,12 @@
 state = {
 	id = 1470
 	name = "STATE_1470"
+    resources = {
+		oil = 11
+		steel = 4
+		tungsten = 4
+		coal = 2
+	}
 
 	history = {
 		owner = AFG
@@ -12,13 +18,14 @@ state = {
 		}
 		buildings = {
 			infrastructure = 2
+			industrial_complex = 1
 		}
 	}
 
 	provinces = {
 		10852 12248 18660
 	}
-manpower = 322798
+    manpower = 322798
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

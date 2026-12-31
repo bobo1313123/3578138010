@@ -1,6 +1,11 @@
 state = {
 	id = 265
 	name = "STATE_265"
+    resources = {
+		chromium = 3
+		coal = 4
+		oil = 4
+	}
 	history = {
 		owner = NWF
 		add_core_of = PAK

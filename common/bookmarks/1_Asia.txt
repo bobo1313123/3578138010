@@ -47,6 +47,16 @@ bookmarks = {
 				
 			}
 		}
+		"NWF" = {
+			history = "TFE_NWF_DESC"
+			ideology = fascism
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
 		effect = {
 			randomize_weather = 22345
 		}

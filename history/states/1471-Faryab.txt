@@ -1,24 +1,30 @@
 state = {
 	id = 1471
 	name = "STATE_1471"
+    resources = {
+		steel = 6
+		tungsten = 4
+		oil = 8
+		coal = 2
+	}
 
 	history = {
 		owner = AFG
 		add_core_of = AFG
-		add_core_of = TRS
 		add_core_of = TMS
 		victory_points = {
-			14753 1
+			14753 5
 		}
 		buildings = {
 			infrastructure = 1
+			arms_factory = 1
 		}
 	}
 
 	provinces = {
 		12877 14748 14753 18666
 	}
-manpower = 177243
+    manpower = 177243
 	buildings_max_level_factor = 1.000
 	state_category = pastoral
 	local_supplies = 0.000

@@ -1,5 +1,5 @@
 capital = 1884
-#oob = "KUN_1935"
+oob = "KUN_1935"
 set_stability = 0.19
 set_war_support = 0.42
 starting_train_buffer = 0.25
@@ -16,11 +16,25 @@ set_technology = {
 	camelry = 1
 }
 
+declare_war_on = {
+	target = AFG
+	type = civil_war
+}
+
 ### 领导人 ###
+recruit_character = KUN_Ibrahim_Bek #易卜拉欣·贝克
 recruit_character = KUN_Habibullah_Kalakani #哈比布拉·卡拉卡尼
+recruit_character = KUN_Purdil_Khan #普尔迪尔·汗
 
 add_ideas = {
+	### 初始法案 ###
+    war_economy
+    closed_economy
+    service_by_requirement
 	### 初始民族精神 ###
+	KUN_Bandit_rule #盗贼统治
+	KUN_Basmachi_revolt #巴斯玛奇运动
+	KUN_Fundamentalist_bandits #原教旨的劫匪
 }
 
 set_politics = {
@@ -31,6 +45,7 @@ set_politics = {
 }
 
 set_popularities = {
-	Authoritarianism = 2
-	tttt = 98
+	Authoritarianism = 21
+	tttt = 64
+	fascism = 15
 }

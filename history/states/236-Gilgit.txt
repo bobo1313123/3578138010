@@ -6,9 +6,10 @@ state = {
 	}
 
 	history = {
-		owner = KAS
-		add_core_of = KAS
+		owner = CHT
 		add_core_of = PAK
+        add_core_of = CHT
+        add_claim_by = KAS
 		victory_points = {
 			16009 4
 		}

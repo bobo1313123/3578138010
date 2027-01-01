@@ -10,6 +10,10 @@ KAF = {
 	color = rgb { 199 110 0 }
 	color_ui = rgb { 199 110 0 }
 }
+CHT = {
+    color = rgb { 115 147 158 }
+	color_ui = rgb { 115 147 158 }
+}
 PUK = {
 	color = rgb { 162 109 126 }
 	color_ui = rgb { 138 180 128 }
@@ -17,6 +21,10 @@ PUK = {
 HER = {
 	color = rgb { 80 95 206 }
 	color_ui = rgb { 80 95 206 }
+}
+KUN = {
+	color = rgb { 110 63 59 }
+	color_ui = rgb { 110 63 59 }
 }
 UGA = {
 	color = rgb { 139 0 0 }

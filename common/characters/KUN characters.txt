@@ -1,5 +1,18 @@
 characters = {
 	#领导人
+	#易卜拉欣·贝克
+	KUN_Ibrahim_Bek = {
+		name = KUN_Ibrahim_Bek
+		portraits = {
+			civilian = {
+				#large = GFX_KUN_Ibrahim_Bek_large
+			}
+		}
+		country_leader = {
+			ideology = authoritarianism_small
+			traits = {  }
+		}
+	}
 	#哈比布拉·卡拉卡尼
 	KUN_Habibullah_Kalakani = {
 		name = KUN_Habibullah_Kalakani
@@ -9,9 +22,22 @@ characters = {
 			}
 		}
 		country_leader = {
+			desc = KUN_Habibullah_Kalakani_desc
 			ideology = tttt_small
 			traits = { KUN_King_of_Bandits }
 		}
 	}
-
+	#普尔迪尔·汗
+	KUN_Purdil_Khan = {
+		name = KUN_Purdil_Khan
+		portraits = {
+			civilian = {
+				#large = GFX_KUN_Purdil_Khan_large
+			}
+		}
+		country_leader = {
+			ideology = fascism_small
+			traits = {  }
+		}
+	}
 }

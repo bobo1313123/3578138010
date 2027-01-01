@@ -1,0 +1,18 @@
+characters = {
+	#领导人
+	#舒贾·乌尔·穆尔克
+	CHT_Shuja_ul_Mulk = {
+		name = CHT_Shuja_ul_Mulk
+		portraits = {
+			civilian = {
+				large = GFX_CHT_Shuja_ul_Mulk_large
+			}
+		}
+		country_leader = {
+			desc = CHT_Shuja_ul_Mulk_desc
+			ideology = tttt_small
+			traits = { British_Factions }
+		}
+	}
+
+}

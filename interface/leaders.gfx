@@ -554,7 +554,14 @@ spriteTypes = {
 		texturefile = "gfx/leaders/FAR/FAR_Mohammad_Daoud_Khan.dds"
 		legacy_lazy_load = no
 	}
+	#昆都士
+	#领导人
+	spriteType = { #哈比布拉·卡拉卡尼
+		name = "GFX_KUN_Habibullah_Kalakani_large"
+		texturefile = "gfx/leaders/KUN/KUN_Habibullah_Kalakani.dds"
+	}
 	#卡菲里斯坦
+	#领导人
 	spriteType = { #艾哈迈德·汗
 		name = "GFX_KAF_Ahmed_Khan_large"
 		texturefile = "gfx/leaders/KAF/KAF_Ahmed_Khan.dds"

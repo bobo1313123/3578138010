@@ -1,0 +1,114 @@
+division_template = {
+	name = "匪军"
+	regiments = {
+		irregular_infantry = { x = 0 y = 0 }
+		irregular_infantry = { x = 0 y = 1 }
+		irregular_infantry = { x = 0 y = 2 }
+		irregular_infantry = { x = 1 y = 0 }
+		irregular_infantry = { x = 1 y = 1 }
+		irregular_infantry = { x = 1 y = 2 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "乌兹别克军"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+division_template = {
+	name = "快速部队"
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 0 y = 2 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+	}
+	support = {
+	}
+}
+units = {
+	division = {
+		name = "“运水夫”武装部队"
+		location = 14752
+		division_template = "匪军"
+		start_experience_factor = 0.8
+		start_equipment_factor = 0.9
+	}
+    division = {
+		name = "“运水夫”武装部队"
+		location = 18637
+		division_template = "匪军"
+		start_experience_factor = 0.8
+		start_equipment_factor = 0.9
+	}
+    division = {
+		name = "“运水夫”武装部队"
+		location = 18690
+		division_template = "匪军"
+		start_experience_factor = 0.8
+		start_equipment_factor = 0.9
+	}
+    division = {
+		name = "“运水夫”武装部队"
+		location = 15976
+		division_template = "匪军"
+		start_experience_factor = 0.8
+		start_equipment_factor = 0.9
+	}
+    division = {
+		name = "“运水夫”武装部队"
+		location = 12314
+		division_template = "匪军"
+		start_experience_factor = 0.8
+		start_equipment_factor = 0.9
+	}
+    division = {
+		name = "“运水夫”武装部队"
+		location = 18690
+		division_template = "匪军"
+		start_experience_factor = 0.8
+		start_equipment_factor = 0.9
+	}
+    division = {
+    	name = "乌兹别克部队"
+    	location = 14752
+    	division_template = "乌兹别克军"
+    	start_experience_factor = 0.70
+    	start_equipment_factor = 0.8
+    }
+    division = {
+    	name = "乌兹别克部队"
+    	location = 18637
+    	division_template = "乌兹别克军"
+    	start_experience_factor = 0.70
+    	start_equipment_factor = 0.8
+    }
+    division = {
+    	name = "骑兵队"
+    	location = 14749
+    	division_template = "快速部队"
+    	start_experience_factor = 0.5
+    	start_equipment_factor = 1
+    }
+    division = {
+    	name = "骑兵队"
+    	location = 12653
+    	division_template = "快速部队"
+    	start_experience_factor = 0.6
+    	start_equipment_factor = 1
+    }
+}
